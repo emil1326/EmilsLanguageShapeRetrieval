@@ -27,19 +27,25 @@ The brief in [`../brief.md`](../brief.md) frames the study as a confirmatory cor
 
 9. **Layout: keep the root to front-door essentials.** `EXPERIMENT.md → docs/brief.md`, `ROADMAP.md → docs/roadmap.md`. Root now holds only `README` / `LICENSE` / `CITATION` / `.gitignore` + working folders. `design/` = the frozen study contract; `docs/` = everything explanatory/planning. This intentionally diverges from the sibling repo (which keeps `EXPERIMENT.md` at root) per Emil's cleanup direction.
 
-10. **Claude generation runs on Emil's subscription, not an API key.** Access modes: current tiers via a subagent `model` override (`opus`/`sonnet`/`haiku`/`fable`); specific/older versions via a session `/model` switch (Emil's action) with the batch generated as the switched-in version; a *possible* subagent version-pin is to be tested in Phase 1. The version ladder therefore stays in scope (contra an earlier over-correction that removed it). Consequences: no cost gate but a "small batches, save incrementally" operating rule; the fidelity judge must be a **held-out local** model (no external API to reach GPT/Gemini). See [`../../design/preregistration.md`](../../design/preregistration.md) §1, §3, §7.
+10. **Claude generation runs on Emil's subscription, not an API key.** Access modes: current tiers via a subagent `model` override; specific/older versions via a session `/model` switch (Emil's action) with the batch generated as the switched-in main model. **Tested 2026-07-02 (settled): subagents CANNOT be version-pinned** — the `model` param accepts only `sonnet`/`opus`/`haiku`/`fable`; `claude-opus-4-7` returns a hard `InputValidationError`. Versions therefore run only in the main loop after a `/model` switch. The version ladder stays in scope (contra an earlier over-correction that removed it). Operating rule: small batches, save incrementally.
 
-## Resolved by Emil
+11. **K ≈ 500 facts derived from the sibling vault (2026-07-02).** Emil flagged 60–120 as too low. Facts are stripped from `EmilsRecallIndexModelTest/corpus/vault/` (~687 real notes across his clusters), giving domain-authentic content at scale — the brief's "draw from real note content, strip the phrasing." Skeletons carry a `cluster` field matching the sibling convention. (Replaces the study-meta placeholder facts I first drafted.)
 
-- **Claude authors on the subscription (2026-07-02)** — see decision 10. Within-Claude axes: version (via `/model` switch) + tier/size; local models are the cross-family contrast; human is the far anchor.
-- **Phase 1 pilot slice (2026-07-02):** Claude tiers `opus`/`sonnet`/`haiku` (subagents) + `llama3.2:3b` + the human query row — deliberately the always-available tiers so the pilot needs no `/model` switching. The version ladder + Fable + remaining locals join the full run.
-- **Human query row = Emil hand-writes the queries** (2026-07-02) — a genuinely different-shape source, the honest ceiling; not model-drafted.
-- **Public repo name = `EmilsLanguageShapeRetrieval`** (2026-07-02), branded to match the sibling repo; folder renamed.
+12. **Judgment uses a strong Claude model, not a small local one (2026-07-02, Emil's rule).** Fidelity judge = **Fable 5, reserved (not an author), blinded to author identity, entailment-framed, spot-checked** — see §7 for why blinding closes the same-family self-preference gap. Reverses the earlier "held-out local judge."
+
+13. **Human query row = two variants (2026-07-02):** a terse recall query and a full prompt-as-query, both reformulated by Emil from Claude-drafted leads into his real voice (franglais welcome). Gives a free terse-vs-verbose axis.
+
+## Resolved by Emil (2026-07-02)
+
+- **Claude authors on the subscription** (decision 10); **K≈500 from the vault** (11); **Fable-as-judge, blinded** (12); **two human query variants** (13).
+- **Phase 1 pilot slice:** Claude tiers `opus`/`sonnet`/`haiku` (subagents) + `llama3.2:3b` + the two human query rows — always-available tiers, no `/model` switching. Version ladder + Qwen/Gemma join the full run.
+- **GitHub: local commits only** — Emil pushes when ready; do not push.
+- **Public repo name = `EmilsLanguageShapeRetrieval`**, folder renamed.
 
 ## Still to settle in Phase 1 (small; nothing blocks scaffolding)
 
-- Which Claude versions `/model` offers on the plan; whether subagents accept a version override.
-- The exact **held-out local** judge model to pull.
+- Which Claude versions `/model` offers on the plan.
+- Skeleton language: neutral English (default) vs franglais-neutral.
 
 ## Consequences
 

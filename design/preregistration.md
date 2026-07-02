@@ -6,23 +6,24 @@ Status: **draft, pre-data.** Finalize the Open decision, then tag this file's co
 
 ## 1. Models — authors (N)
 
-Decision (2026-07-02): the Claude authors are generated **on Emil's Claude subscription — no metered API key**. Two access modes, both subscription:
+Decision (2026-07-02): the Claude authors are generated **on Emil's Claude subscription — no metered API key**. Two access modes:
 
-- **Tiers (parallel, no coordination):** spawn a subagent with a `model` override — `opus` (Opus 4.8), `sonnet` (Sonnet 5), `haiku` (Haiku 4.5), `fable` (Fable 5). Fan these out in one Workflow.
-- **Specific versions incl. older (the migration ladder):** Emil switches the *session* model with `/model claude-opus-4-7` (etc.); the main loop — and any inherit-model subagents — then run as that version, and generate that version's batch. **Sequential: one version per `/model` switch**, which fits the "small batches, save as you go" constraint. This is how the Opus 4.5→4.6→4.7→4.8 ladder and Sonnet 4.6→5 get authored.
+- **Tiers (parallel):** spawn a subagent with a `model` override — `opus` (Opus 4.8), `sonnet` (Sonnet 5), `haiku` (Haiku 4.5). Fan out in one Workflow.
+- **Specific versions incl. older (the migration ladder):** Emil switches the *session* model with `/model claude-opus-4-7` (etc.); the batch is then generated **directly as the switched-in main model**. **Sequential: one version per `/model` switch.** Availability of a given version = whatever Emil's `/model` picker offers (confirm the set in Phase 1).
 
-So the version ladder **is** available (I wrongly removed it once) — it just costs a manual `/model` switch per version-batch instead of a per-subagent override. Availability of any given version = whatever Emil's `/model` picker offers on his plan (confirm the set in Phase 1).
+> **Tested 2026-07-02 (settled):** the subagent `model` parameter accepts **only** the tier aliases `sonnet`/`opus`/`haiku`/`fable` — a version string like `claude-opus-4-7` is rejected with a hard `InputValidationError`. So **subagents cannot be version-pinned**; the version ladder is reachable only via the session `/model` switch (generated in the main loop, not a subagent).
 
 **Claude authors.**
 
 | Author | Access | Notes |
 |--------|--------|-------|
-| Opus 4.8 | tier `opus`, or session | current base — the "new query" end of migration |
-| Opus 4.7 / 4.6 / 4.5 | session `/model` switch | the version ladder (older = "old notes" end) |
-| Sonnet 5 | tier `sonnet`, or session | mid tier |
+| Opus 4.8 | tier `opus` / session | current base |
+| Opus 4.7 / 4.6 / 4.5 | session `/model` switch | the version ladder |
+| Sonnet 5 | tier `sonnet` / session | mid tier |
 | Sonnet 4.6 | session `/model` switch | version step → Sonnet 5 |
 | Haiku 4.5 | tier `haiku` | small tier |
-| Fable 5 | tier `fable` | most-capable tier |
+
+**Fable 5 is reserved as the fidelity judge (§7), not used as an author** — the judge is a strong Claude model deliberately held out of the author set (per Emil: use Claude, not small local models, for anything requiring judgment).
 
 **Local cross-family contrast (via Ollama).** The far-shape points — a null within Claude but a signal here (or vice-versa) is itself informative.
 
@@ -37,7 +38,12 @@ Within-family axes available: **version** (Claude, via session-switch), **tier/s
 
 **Cost / operating limits.** Marginal cost is ~$0 (subscription), but generation runs on Emil's plan, so: **small batches, save incrementally to `corpus/`, don't fan out huge** (Emil's instruction). A pilot of ~12 skeletons × 4 authors × (note+query) ≈ ~96 generations is fine; the full run is chunked **per author/version, with a checkpoint after each** — and each older Claude version is one `/model` switch (Emil's action), so those batches are naturally sequential.
 
-**Phase 1 pilot slice (decided 2026-07-02).** note-authors = `opus`, `sonnet`, `haiku`, `llama3.2:3b`; query-authors = those four **plus a human row** (Emil hand-writes the ~10–12 recall queries). Deliberately uses the **always-available tiers** (no `/model` switching needed), so the pilot runs in one low-coordination pass. It spans big/mid/small Claude, a cross-family local, and the human — the widest contrasts, which is where signal is most detectable (see "where the signal lives" below). The **version ladder** (Opus 4.5/4.6/4.7, Sonnet 4.6 — each via a `/model` switch) and the other locals (Qwen 4B/9B, Gemma, Fable) enter the full run only after Phases 1–2 pass. We may test one version-switch batch in the pilot just to confirm the mechanism.
+**Query design (decided 2026-07-02).** Each *model* query-author writes one natural recall query per fact. The *human* row is **two variants per fact**, because they are two genuinely different ways a person hits a memory:
+  - **(a) recall query** — terse, search-style, how you'd type into a search box (real queries are documented to be terser than synthetic ones; brief §7.1).
+  - **(b) prompt-as-query** — a full natural-language request fed *directly* as the retrieval query, how you'd actually ask the assistant.
+  Workflow: **Claude drafts a "lead" (a rough candidate) for each; Emil reformulates both into his own real voice** (franglais welcome — it's part of his shape) so they read as genuinely his. Stored as two distinct query rows (`human-recall`, `human-prompt`). This also gives a free terse-vs-verbose query axis to look at.
+
+**Phase 1 pilot slice (decided 2026-07-02).** note-authors = `opus`, `sonnet`, `haiku`, `llama3.2:3b`; query-authors = those four **plus the two human rows** (Emil rewrites the ~12 leads for each variant). Deliberately uses the **always-available tiers** (no `/model` switching needed), so the pilot runs in one low-coordination pass. It spans big/mid/small Claude, a cross-family local, and the human — the widest contrasts, which is where signal is most detectable (see "where the signal lives" below). The **version ladder** (Opus 4.5/4.6/4.7, Sonnet 4.6 — each via a `/model` switch) and the other locals (Qwen 4B/9B, Gemma) enter the full run only after Phases 1–2 pass.
 
 **Where the signal lives (expectation, stated before data).** e5-small is a tiny (~118M) paraphrase-invariant model, so the residual shape effect is small to begin with, and it should be **largest at the widest shape gap** (human vs model, cross-family) and **smallest between adjacent Claude versions** (Opus 4.5 vs 4.8) — the migration axis is the real-world-relevant scenario but likely the *lowest-signal* region. The preliminary numbers agree: human→Opus dropped ~0.45 at top-1 while Sonnet→Opus dropped only ~0.07. So the diagonal-vs-widest-contrast gap is the detectable headline; a flat version ladder is a legitimate (and interpretable) result *only if* the pilot first shows the instrument resolves the wide contrast. Design the pilot to prove detectability before betting on version gradients.
 
@@ -49,7 +55,7 @@ Within-family axes available: **version** (Claude, via session-switch), **tier/s
 
 ## 3. Corpus
 
-- **K ≈ 60–120 fact skeletons.** Neutral, style-free (entities + relation + detail). Hand-authored and/or drawn from real note *content* with the phrasing stripped. Committed as a versioned artifact.
+- **K ≈ 500 fact skeletons.** Neutral, style-free — `fact_id`, `cluster`, `fact` (entities + relation), `detail`. **Derived from the sibling repo's real vault** (`EmilsRecallIndexModelTest/corpus/vault/`, ~687 notes across Emil's real clusters: `rocm-gpu`, `work-habits`, `unity-tooling`, `feature-checker`, `performance`, `identity-values`, `side-projects`, …) by stripping each note's franglais first-person phrasing down to a neutral skeleton. This is exactly the brief's "draw from real note content, strip the phrasing," and it gives domain-authentic content at scale (~500 after dropping notes too thin/duplicative to strip cleanly). Skeletons are written in neutral English; each author then adds its own shape (models mostly English; the human row may be franglais — that language choice is a *real* part of the human's shape, not a confound to remove). Committed as a versioned artifact. The pilot uses ~12 vault-derived skeletons (`corpus/pilot/skeletons.jsonl`, drafted).
 - **Distractor pool:** a fixed set of unrelated notes, held constant across every cell. **Hardness calibrated in Phase 2** so the diagonal is not at ceiling — semantic adjacency tuned until the task genuinely discriminates. Size and construction locked after Phase 2 and recorded here.
 - **Blind generation:** no model sees another model's output. Full provenance per item: `fact_id`, `author_model`, `kind` (note|query), generation params.
 - **Generation mechanism (subscription, two modes — see §1).** Current tiers via **subagents** with a `model` override (`opus`/`sonnet`/`haiku`/`fable`), fanned out in a Workflow; specific/older versions via a **session `/model` switch** (Emil's action) with the batch generated as the switched-in version. Local authors via **Ollama**. Small batches, incremental saves to `corpus/` after each author/version.
@@ -79,7 +85,11 @@ If axes disagree on the model ordering, the **primary (stylometry)** axis is the
 ## 7. Content-fidelity check (guarding the pivot)
 
 - **Primary check:** per-item fidelity *against the skeleton* — does this note/query still assert the skeleton's entities + relation + detail, adding nothing that changes the fact? (More defensible than pairwise "is A equivalent to B", and it sidesteps part of the judge-family collision.)
-- **Judge:** a model that is **not** among the author models. With no external API (subscription-only) and the Claude tiers + several locals all serving as authors, the judge is a **held-out local model** pulled specifically for judging and never used as an author (e.g. a Mistral or Phi via Ollama). Fixed for the whole study and named in Phase 1. A held-out local is a weaker judge than a frontier model, but the fidelity task (does this text assert the skeleton's entities + relation + detail?) is simple enough for a mid local model; the drop rate is reported so the check's strictness is visible. (Using a Claude tier as judge is disallowed — it would be judging its own family's authors.)
+- **Judge:** a strong Claude model — **Fable 5, reserved and never used as an author** (per Emil: judgment tasks use Claude, not small local models). Fable rates every generated note/query for fidelity to its skeleton. Because Fable is the same *family* as the Claude authors, two mitigations close the self-preference gap the guard-rail warns about:
+  - **Blinding.** The judge sees only `{skeleton, candidate text}` and answers a factual-entailment question (does the text assert the skeleton's entities + relation + detail, adding nothing that changes the fact?) — it **never sees the author's identity**, so it cannot preferentially pass its own family.
+  - **It's an entailment check, not a quality/preference judgment.** Self-preference operates by equating quality with own-token-likelihood; a yes/no fidelity check barely exposes that pathway.
+  - **Validated.** Emil (or a spot-check) reviews a sample of Fable's pass/drop calls to confirm it is calling fidelity correctly. The residual limitation (a model may still *implicitly* recognize its own family's style) is reported.
+  - Perfect non-family independence isn't reachable subscription-only (no GPT/Gemini), so a blinded, reserved, validated Fable is the strongest defensible judge within the constraints. The **drop rate is reported per author** so the check's strictness stays visible.
 - **Drop rule:** items failing fidelity are dropped; the **drop rate is reported** in the paper, per author.
 
 ## 8. Metrics tracked (do not collapse to one)
@@ -94,13 +104,15 @@ The effect is **null** if the diagonal-gap CI crosses zero at every rank. That i
 
 ## Resolved (2026-07-02, Emil)
 
-- **Claude as author — YES**, generated **on the subscription, not an API key** (§1). Two access modes: current tiers via subagent `model` override; specific/older versions via a session `/model` switch. So the within-Claude axes are **both** version (Opus 4.5→4.8, via session-switch) **and** tier/size — the migration ladder stays in scope.
-- **Fidelity judge = a held-out local model** (§7) — no external API, so a Mistral/Phi-class Ollama model pulled just for judging; exact model picked in Phase 1.
-- **Phase 1 pilot** (§1): note-authors `opus`, `sonnet`, `haiku`, `llama3.2:3b` + the human query row. Expand (add `fable`, Qwen, Gemma) only after Phases 1–2 pass.
-- **Human query row = Emil hand-writes the ~10–12 pilot recall queries.** A genuinely different-shape source, the honest ceiling — not model-drafted. Real labor; gates the pilot's most informative row.
+- **Claude as author — YES**, generated **on the subscription, not an API key** (§1). Tiers via subagent `model` override; older versions via a session `/model` switch. **Tested & settled:** subagents can't be version-pinned (tier aliases only) — versions run in the main loop after a `/model` switch.
+- **K ≈ 500 facts, derived from the sibling vault** (`EmilsRecallIndexModelTest/corpus/vault/`) by stripping real notes to neutral skeletons (§3). Replaces the earlier 60–120 and the study-meta placeholder facts. `cluster` field matches the sibling's convention.
+- **Fidelity judge = Fable 5, reserved (not an author), blinded, entailment-framed, spot-checked** (§7) — per Emil, judgment tasks use a strong Claude model, not a small local one.
+- **Query design:** models write one recall query each; the **human writes two variants** (terse recall + full prompt-as-query) that Emil reformulates from Claude-drafted leads into his real voice (§ Query design).
+- **Phase 1 pilot** (§1): note-authors `opus`, `sonnet`, `haiku`, `llama3.2:3b` + the two human rows. Expand (version ladder, Qwen, Gemma) after Phases 1–2 pass.
+- **GitHub: local commits only** — Emil pushes when ready; do not push. Stay ready.
 - **Public repo name = `EmilsLanguageShapeRetrieval`** (folder rename applied).
 
 ## Open (small, settle in Phase 1 — nothing blocks scaffolding)
 
-1. **Exact held-out judge model** (which Ollama model to pull for fidelity judging).
-2. **Distractor pool source + hardness** — calibrated empirically in Phase 2.
+1. **Skeleton language** — neutral English (current default) vs franglais-neutral to match the real domain register. Flagged; leaning English for a clean content/language hold.
+2. **Distractor pool source + hardness** — calibrated empirically in Phase 2 (candidate: unused vault notes as semantically-adjacent distractors).

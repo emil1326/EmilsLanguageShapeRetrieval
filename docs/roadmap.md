@@ -30,7 +30,7 @@ Paths below (`design/…`, `corpus/…`, `paper/…`) are written relative to th
 
 ## Phase 3 — Build the full content-fixed corpus ☐
 **Goal.** The real dataset.
-**Small experiment.** Scale to K ≈ 60–120 skeletons × the full N-author roster (adds the Claude version ladder — one `/model` switch per older version — plus Fable and the remaining locals). Blind generation (no model sees another's output), the §3 generation recipe (subscription generation, text-only capture), full provenance (`fact_id`, `author_model`, `kind`). Chunk per author/version with a checkpoint after each.
+**Small experiment.** Scale to **K ≈ 500 vault-derived skeletons** (`design/preregistration.md` §3) × the full N-author roster (adds the Claude version ladder — one `/model` switch per older version — plus Qwen 4B/9B and Gemma; Fable is reserved as the judge, not an author). Blind generation (no model sees another's output), the §3 generation recipe (subscription generation, text-only capture), full provenance (`fact_id`, `author_model`, `kind`). Chunk per author/version with a checkpoint after each.
 **Deliverable.** `corpus/` committed as a versioned artifact + a content-fidelity report with the **drop rate** (pairs discarded for drift) stated up front.
 **Gate.** Corpus committed with provenance; drop rate reported, not hidden.
 
@@ -70,4 +70,4 @@ Paths below (`design/…`, `corpus/…`, `paper/…`) are written relative to th
 
 - **De-risk before scale.** Phases 1–2 are deliberately tiny and can both fail fast. Most of the cost (Phases 3–4) only happens after the pivot and the task discrimination are proven.
 - **The diagonal is the spine.** Phases 4–6 all interrogate the same object (the self-retrieval advantage): measure it, decompose it, then try to explain it away. If Phase 4 shows no diagonal, Phases 5–6 change from "explain the effect" to "confirm the null and understand why the pilot suggested otherwise."
-- **Small things to settle in Phase 1** (nothing blocks scaffolding): which Claude versions `/model` offers on the plan, whether subagents accept a version override, and the exact held-out local judge model. See `design/preregistration.md` §Open. The big calls (subscription generation, the pilot slice, the human query row, the repo name) are decided; see the decision log.
+- **Small things to settle in Phase 1** (nothing blocks scaffolding): which Claude versions `/model` offers on the plan, and the skeleton language (English vs franglais). See `design/preregistration.md` §Open. The big calls — subscription generation, the pilot slice, the two human query variants, K≈500 from the vault, Fable-as-judge, the repo name — are decided; see the decision log. (Settled by test: subagents can't be version-pinned — tier aliases only.)
