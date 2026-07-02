@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "Language-Shape and Retrieval: Does a Model Retrieve Its Own Writing Better, and What Is That Made Of?"
+message: "If you use this work, please cite it."
+type: software
+authors:
+  - family-names: Devauchelle
+    given-names: Emilien
+    alias: emil1326
+repository-code: "https://github.com/emil1326/AiLangShapeInRetreival"
+abstract: >-
+  A reproducible experiment testing whether retrieval by a fixed third-party embedder
+  (multilingual-e5-small) succeeds more when the note-author and the query-author are the
+  same model (or same family), holding semantic content fixed across authors via neutral fact
+  skeletons. The primary estimand is the same-author vs cross-author retrieval gap (the
+  "diagonal"); further arms decompose which surface features carry the advantage (normalization
+  ladder), separate genuine surface-shape alignment from same-mind facet re-selection, and
+  quantify the continuity cost of author-model migration for a persistent personal-memory system.
+  Includes preregistered hypotheses, fact-level paired-bootstrap significance, an independent
+  (non-embedder) stylometric shape axis, and an honest null-reporting protocol.
+keywords:
+  - retrieval
+  - embedding retrieval
+  - personal memory
+  - stylometry
+  - language shape
+  - author-model bias
+  - evaluation confound
+  - model migration
+license: CC-BY-NC-4.0
+date-released: 2026-07-02
+version: "0.1-scaffold"

@@ -1,0 +1,100 @@
+# Language-Shape and Retrieval
+
+*A model that writes a note and later asks for it back seems to find it more easily than a different model asking for the same thing. This paper tests whether that is real, and if so, what it is made of.*
+
+**Status: living draft, pre-data.** Sections 1–5 are written; Sections 6–8 (results, discussion, verdict) fill in as the phases in [`../ROADMAP.md`](../ROADMAP.md) complete. Every result carries the phase it came from and a bootstrap CI. Provisional text is marked *(pending)*.
+
+---
+
+## Abstract *(pending — one paragraph, written once results exist)*
+
+We will state: the setup in one sentence, the primary diagonal-gap number with its CI, whether the decomposition localized the effect to specific surface features, the outcome of the shape-vs-facet test, the migration cost, and the honest bottom line — including if it's null.
+
+---
+
+## 1. Motivation
+
+This did not start as a hypothesis. It started as something noticed while running a persistent memory for an AI assistant. Notes get written into that memory by one model over time. Later, something queries the memory to recall the right note. When the model doing the asking is the *same* model that wrote the notes, recall is visibly better than when a different model — or a person — asks for the very same thing. The stored notes are identical. The retriever is identical. The only thing that changed is who phrased the request, and the one who phrased it in the same "voice" the notes were written in gets better results.
+
+The first numbers were small and all from one model family, so they prove nothing on their own. They are only the reason to look. Written down honestly, they were: a note asked for by its own author landed at the very top most of the time; the same note asked for by a nearby model of the same family landed at the top less often; and a human asking in plain words did worst of all. The drop was sharpest at the tightest rank — top-1 — and softened as you allowed more results through. Suggestive, not conclusive. This study is the controlled version.
+
+Why it matters beyond curiosity, for anyone building a memory that has to last:
+
+- **Evaluation honesty.** If you measure a memory system's retrieval using queries written *by the same model that wrote the notes*, you may be measuring an upper bound — the same mind on both sides — not what real use looks like. The honest measurement needs a differently-shaped query source, ultimately a human.
+- **Continuity across model upgrades.** A memory whose notes were all written by model *M* is, on this theory, coupled to *M*'s way of phrasing things. Swap *M* for its successor and the old notes stay *M*-shaped while new queries arrive in a new shape. If the effect is real, the accumulated memory retrieves worse *precisely because* the base model improved. For a system whose entire point is continuity across versions, that is a structural problem, and it is not the same as the well-known cost of swapping the *embedder* (Section 7) — re-embedding fixes that; it does not fix this, because the text itself carries the old shape.
+
+## 2. The idea: a "shape" of language
+
+The informal claim is that every model has a characteristic way of expressing an idea — not *what* it says but *how*: which words it reaches for, how it orders a sentence, its rhythm and punctuation, whether it runs terse or elaborated, how it hedges. Call that its **shape**. Humans have shapes too, more spread out and idiosyncratic. The strong version ("AI writes in a tight blob, humans in a spinning top") is not settled by the literature and we do not need it. The weak, defensible version is enough: text from a given model family is *separable* in embedding space from human text and from other families (Section 7). If that separability exists, then two texts that share a shape can sit closer together than their meaning alone would put them.
+
+The retriever here, `e5-small`, is *trained* to ignore surface phrasing — it is a paraphrase/semantic-similarity model, built so that "the build breaks on accented paths" and "gradle fails when the user directory has an é in it" land in nearly the same place. So if a shape effect survives *that*, it is a **residual** surface sensitivity, not crude word-overlap. That makes it easy to miss and easy to mismeasure, which is why the design below is so careful.
+
+## 3. The question, made precise
+
+Three roles are usually blurred, and separating them is the whole method:
+
+- **note-author** — the model that wrote the stored note.
+- **query-author** — the model, or human, that phrases the recall query.
+- **retriever** — the fixed embedder (`e5-small`) that matches query to note. It is a third party. It never changes across the study. (This is deliberately *not* a system where one model both writes and retrieves — that setup builds the alignment in on purpose; see Section 7.)
+
+**Claim under test.** Holding the semantic content fixed and the retriever fixed, retrieval of a note by a query succeeds more when the note-author and query-author share a shape, and degrades as their shapes diverge — most sharply at the tightest ranks.
+
+**The star is the diagonal.** Arrange every note-author against every query-author in a grid. The diagonal is "same model on both sides." The central question is how much higher the diagonal sits than the off-diagonal for the *same fact*, and — the part that is actually interesting — *why*.
+
+## 4. Hypotheses
+
+Stated in full, with the primary one first, in [`../design/hypotheses.md`](../design/hypotheses.md). In brief:
+
+- **H1 — the diagonal (primary).** Same-author retrieval beats cross-author retrieval of the same-content note, strongest at top-1/MRR. The headline is the same-vs-cross HIT gap per rank, with a fact-level bootstrap CI. *A null here (CI crosses zero) is a real finding: it would mean the original observation was a small-sample, single-family artifact.*
+- **H2 — migration cost.** Re-authoring a note with a different model, holding the query side fixed, degrades that note's own retrieval — the direct continuity number.
+- **Decomposition (the "why").** A normalization ladder (strip punctuation → normalize length → paraphrase-normalize) applied before retrieval localizes *which* surface features carry the diagonal advantage.
+- **Shape-vs-facet (the "real or illusion").** A test that separates genuine surface-shape alignment from the same model re-selecting the same salient angle when it both writes and asks.
+
+## 5. Method
+
+Full preregistered design in [`../design/preregistration.md`](../design/preregistration.md); metrics and statistics in [`../design/metrics.md`](../design/metrics.md). The load-bearing choices:
+
+**5.1 Hold content fixed (the pivot).** Define ~60–120 neutral fact **skeletons** — atomic facts as entities + relation + key detail, terse, in no model's prose style. Each author model rewrites *each* skeleton into (a) a note and (b) a realistic recall query, in its own natural voice, blind to every other model's output. Same content, N phrasings. If instead each model invented its own facts, shape and content would be confounded and no correlation could be interpreted. Everything is built around this.
+
+**5.2 Guard the pivot.** For every generated note/query we check content-fidelity *against the skeleton* — does it still assert the same entities, relation, and detail, without adding content that changes the fact? Pairs that drift are dropped and the drop rate is reported, not hidden. The check is done by a model that is **not** one of the author models, to avoid a model grading its own family.
+
+**5.3 The retrieval matrix.** For each note-author *A*, the corpus is *A*'s notes plus a shared, fixed **distractor pool** of unrelated notes. For each query-author *B*, run *B*'s queries against *A*'s corpus through `e5-small` (with the mandatory `query:`/`passage:` prefixes). Each cell records HIT@{1,4,6,10} and MRR: does *B*'s query for fact *f* retrieve *A*'s note for *f*. Fill the whole grid, plus a human query row. The distractor pool's *hardness* is calibrated first (Phase 2) so the task is not trivially at ceiling — if every diagonal cell scores ~1.0, nothing can be detected, and getting this right is the single biggest threat to finding any signal.
+
+**5.4 Measure shape on an independent axis.** Shape-distance between models is measured *without* the retrieval embedder, to avoid making the correlation partly definitional. Primary axis: **stylometry** — function-word distribution, sentence-length distribution, punctuation rates, type-token ratio → a model-to-model distance matrix. It is cheap and genuinely independent of `e5`. Secondary: centroid distance under a *different* embedder (`nomic-embed-text`). Cross-perplexity is optional and only if local logprobs turn out reliable.
+
+**5.5 Statistics.** The unit of analysis is the **fact**, not the matrix cell. HIT is modeled with fact-level observations and bootstrap CIs resampled over facts; the same-vs-cross contrast is paired within fact. The across-pair Spearman ρ(shape-distance, HIT) is reported but treated as **secondary/exploratory**, because with 4–5 authors it has too few independent points to carry a conclusion. We preregister the matrix, the primary estimand, and the primary shape axis before any data is generated, and do not swap them afterward.
+
+## 6. Results *(pending — filled per phase)*
+
+- 6.1 Corpus & content-fidelity (drop rate) — *Phase 3*
+- 6.2 The diagonal: same-vs-cross gap, per rank, with CI — *Phase 4*
+- 6.3 The N×N heatmap + human anchor row — *Phase 4*
+- 6.4 What the shape is made of: the normalization ladder — *Phase 5*
+- 6.5 Shape or same-facet: the reshaping test — *Phase 6*
+- 6.6 Migration cost + robustness across a second embedder and shape axis — *Phase 7*
+- 6.7 Shape cards: what each model's shape looks like — *Phase 8*
+
+## 7. Related work *(summary; full map with links in [`../EXPERIMENT.md`](../EXPERIMENT.md) §7)*
+
+Four established lines plus a framing bound this, and the contribution is their synthesis, not any one component:
+
+- **Synthetic-vs-real query shift.** LLM-generated queries are known to inflate retrieval numbers versus real users. That is the closest neighbor to our eval-honesty point, but it is framed as *synthetic vs real style*, not *author-model shape*.
+- **LLM self-preference — in judging.** Models favor their own generations when acting as a judge, linked to self-recognition. Our claim is the analogue in *retrieval*, and the honest counter is that self-preference may not transfer from judging to retrieval — which is part of what we test.
+- **Human-vs-AI embedding geometry.** The geometric substrate under "shape": model-family text is separable by origin in embedding space. We rely only on separability, not on the contested "which is more homogeneous."
+- **Embedder migration.** Swapping the *embedder* degrades retrieval unless you re-embed. Our migration hypothesis is orthogonal: swap the *author*, hold the embedder — re-embedding does not help, because the text carries the old shape. That is the gap.
+- **Generative retrieval (retriever = author).** When one model both writes and retrieves, query↔note alignment is designed in. Our third-party fixed embedder is the opposite end, which is exactly why a residual shape effect here would matter.
+
+## 8. Limitations & threats to validity *(living; started now, honest by policy)*
+
+- **Content-fixed vs natural-shape tension.** Forcing every model to write from the same terse skeleton risks flattening the very shape we want to measure; letting them run free risks a stronger model smuggling in extra content. The fidelity check manages this but cannot fully dissolve it. We watch the drop rate from both ends.
+- **Query-side content leak.** When a model writes a recall query it also *chooses which facet* of the fact to ask about, and that choice correlates with the model — so off-diagonal degradation could be facet mismatch, not shape distance. The shape-vs-facet arm (Phase 6) exists precisely to separate these.
+- **Small N of authors.** 4–5 models (plus maybe Claude) is few points for any across-pair correlation; hence the diagonal contrast, not ρ, is the headline.
+- **Human anchor is a single person.** One human is one draw from the human distribution; the human row is an anchor, not a population estimate.
+- **Local generation is not bit-deterministic.** The corpus is committed as an artifact so results are reproducible from the *data*, even though re-generating from the models is not bit-for-bit repeatable.
+- **Effect may be model-scale / family specific.** The original observation was on a large Claude model; a null on small local models would be consistent with "real but scale/family-specific," which the paper will state rather than overclaim in either direction.
+
+## 9. Reproducing *(pending — filled as the pipeline lands in [`../scripts/`](../scripts/))*
+
+---
+
+*Changelog.* `0.1-scaffold` — sections 1–5, 7, and the limitations skeleton written pre-data; results pending per ROADMAP.

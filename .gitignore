@@ -1,0 +1,38 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.uv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Model weights & caches (never commit; multi-GB, reproducible by pull) ---
+*.gguf
+*.safetensors
+*.bin
+.ollama/
+hf_cache/
+huggingface/
+.cache/
+models/weights/
+
+# --- Env / secrets (API keys live here, never in git) ---
+.env
+.env.*
+*.key
+secrets.*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Scratch ---
+scratch/
+tmp/
+
+# NOTE: corpus/ and results/ ARE tracked on purpose. They are the study's
+# committed data artifacts (notes, queries, metrics, provenance), not build
+# output. See docs/decisions/0001 for why the corpus is a versioned artifact.
