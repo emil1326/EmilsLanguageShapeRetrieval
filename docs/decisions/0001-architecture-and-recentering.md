@@ -23,9 +23,14 @@ The brief in [`../../EXPERIMENT.md`](../../EXPERIMENT.md) frames the study as a 
 
 7. **Drop the training-seed shape axis.** We have a within-family *size* pair (Qwen 4B/9B) but no seed-siblings exist for these models, so §5's seed claim isn't testable here. Said plainly rather than faked.
 
-## Deferred to Emil (see [`../../design/preregistration.md`](../../design/preregistration.md) §Open)
+## Resolved by Emil
 
-- Whether to include a real **Claude/Opus** author cell via API (the observation is specifically about Opus; a local-only null would not refute it) — this also fixes the fidelity **judge** vendor.
+- **Use the Claude version stack as the primary author set (2026-07-02).** Not just one Claude cell — the whole ladder (Opus 4.5 → 4.6 → 4.7 → 4.8, Sonnet 4.6 → 5, Haiku 4.5), with the local models kept as cross-family contrast. Rationale: the observation is about Claude, and a *within-family version ladder* is the cleanest H2/migration axis there is — "notes written by Opus 4.5, queried by Opus 4.8" is literally the base-model-upgrade scenario Mira faces. Consequence: the fidelity judge must be a genuinely third-party model (outside Claude **and** the local authors). See [`../../design/preregistration.md`](../../design/preregistration.md) §1, §7.
+
+## Still deferred to Emil (see [`../../design/preregistration.md`](../../design/preregistration.md) §Open)
+
+- **Anthropic API key + roster scope** (full ~9-model Claude set vs the 3-author MVP slice first).
+- **Fidelity judge vendor** (GPT/Gemini vs a held-out local).
 - The final **public repo name** (`AiLangShapeInRetreival` misspells "Retrieval").
 
 ## Consequences

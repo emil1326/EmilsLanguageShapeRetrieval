@@ -1,22 +1,41 @@
 # Preregistration
 
-Locked *before* any data is generated, so choices can't be reverse-engineered from results. Changes after data exists must be logged in [`../docs/decisions/`](../docs/decisions/) with a reason and a date, and flagged in the paper. Two decisions are still **Open** (bottom) and belong to Emil.
+Locked *before* any data is generated, so choices can't be reverse-engineered from results. Changes after data exists must be logged in [`../docs/decisions/`](../docs/decisions/) with a reason and a date, and flagged in the paper. One decision is still **Open** (bottom) and belongs to Emil.
 
-Status: **draft, pre-data.** Finalize the Open decisions, then tag this file's commit as the frozen prereg.
+Status: **draft, pre-data.** Finalize the Open decision, then tag this file's commit as the frozen prereg.
 
 ## 1. Models — authors (N)
 
-Local, via Ollama, spanning family and size (the axes that define shape):
+Decision (2026-07-02): **use the Claude version stack as the primary author set** — it is the model family the original observation is about, and a within-family version ladder is the cleanest possible migration axis (H2). Local models stay as a cross-family / far-shape contrast. The human is the far anchor.
 
-| Author | Family | Size | Role in shape axes |
-|--------|--------|------|--------------------|
-| `qwen3.5:4b` | Qwen | 4B | family + small end of a within-family size pair |
-| `qwen3.5:9b` | Qwen | 9B | family + large end of the same size pair |
-| `llama3.2:3b` | Llama | 3B | different family |
-| `gemma4:e2b` | Gemma | ~2B eff. | different family / vendor |
-| **Claude (Opus)** | Anthropic | large | **Open decision** — the real-world-relevant author, and the model the original observation is about |
+**Claude version ladder (primary — the migration axis).** Via the Anthropic API. All at $5/$25 per 1M except where noted. Pin the exact IDs; verify callability in Phase 1 before scaling.
 
-We have a within-family **size** pair (Qwen 4B/9B) but **no training-seed variants** — nobody ships seed-siblings of these models — so the seed-level shape axis from the brief is **not testable here** and is dropped. Stated plainly rather than faked.
+| Author | Model ID | Role |
+|--------|----------|------|
+| Opus 4.8 | `claude-opus-4-8` | current base model — the "new query" end of migration |
+| Opus 4.7 | `claude-opus-4-7` | version step |
+| Opus 4.6 | `claude-opus-4-6` | version step |
+| Opus 4.5 | `claude-opus-4-5` | reliable "old notes" end of the ladder |
+| Opus 4.1 | `claude-opus-4-1` | optional older point — **retires 2026-08-05**, use while it lasts |
+| Opus 4.0 | `claude-opus-4-0` | ⚠️ was slated to retire 2026-06-15 — **verify in Phase 1**; if 404, drop it and use 4.1/4.5 as the old end |
+| Sonnet 4.6 | `claude-sonnet-4-6` | second within-family version step (→ Sonnet 5); $3/$15 |
+| Sonnet 5 | `claude-sonnet-5` | cross-tier + version successor to 4.6; $3/$15 |
+| Haiku 4.5 | `claude-haiku-4-5` | small Claude, different tier; $1/$5 |
+
+**Local cross-family contrast (via Ollama).** The far-shape points — a null on the Claude ladder but a signal here (or vice-versa) is itself informative.
+
+| Author | Family | Size |
+|--------|--------|------|
+| `qwen3.5:4b` | Qwen | 4B (small end of a size pair) |
+| `qwen3.5:9b` | Qwen | 9B (large end) |
+| `llama3.2:3b` | Llama | 3B |
+| `gemma4:e2b` | Gemma | ~2B eff. |
+
+We have a within-family **size** pair (Qwen 4B/9B) and now a within-family **version** ladder (the Opus line) — but **no training-seed variants** (nobody ships seed-siblings of these), so the seed-level shape axis from the brief is **not testable here** and is dropped. Stated plainly rather than faked.
+
+**Cost.** Claude-authored corpus ≈ $10–20 for K≈100 (note+query per fact per model); full study with the decomposition/reshape arms well under $50. Retrieval and stylometry are local and free. Needs an Anthropic API key (Open decision below is only about scope, not whether).
+
+**MVP slice.** Don't generate the full ~13-author matrix in Phase 1. The de-risking pilot uses a 3-author slice that still spans the key contrasts: one Opus (e.g. 4.8), one distant Opus (e.g. 4.5), and one local (e.g. `llama3.2:3b`). Scale to the full roster only after Phases 1–2 pass.
 
 ## 2. Retriever (fixed)
 
@@ -51,7 +70,7 @@ If axes disagree on the model ordering, the **primary (stylometry)** axis is the
 ## 7. Content-fidelity check (guarding the pivot)
 
 - **Primary check:** per-item fidelity *against the skeleton* — does this note/query still assert the skeleton's entities + relation + detail, adding nothing that changes the fact? (More defensible than pairwise "is A equivalent to B", and it sidesteps part of the judge-family collision.)
-- **Judge:** a model that is **not** among the author models (see Open decision — the judge vendor depends on whether Claude is an author).
+- **Judge:** a model that is **not** among the author models. Because the authors now span the whole Claude stack **and** the local models, the judge must be outside both — a genuinely third-party model (GPT/Gemini via API, or a capable local model we deliberately hold out of the author roster, e.g. a Mistral/Phi we don't otherwise use). The exact judge is a sub-decision to settle in Phase 1; whatever we pick, it is fixed for the whole study and named here.
 - **Drop rule:** items failing fidelity are dropped; the **drop rate is reported** in the paper, per author.
 
 ## 8. Metrics tracked (do not collapse to one)
@@ -64,7 +83,12 @@ The effect is **null** if the diagonal-gap CI crosses zero at every rank. That i
 
 ---
 
+## Resolved
+
+- **Claude as author — YES (2026-07-02, Emil).** Use the Claude version stack as the primary author set (§1); local models as cross-family contrast. This makes the Opus version ladder the H2/migration axis. Consequence: the fidelity judge must be a genuinely third-party model (§7).
+
 ## Open decisions (Emil's to make)
 
-1. **Claude/Opus as a note-author?** The original observation is specifically about Opus notes. A local-only matrix studies an *analogue* — a null there would **not** refute the observation, only fail to reproduce it in small models. Including the real Opus author cell needs an API key and a small budget, and it forces the fidelity **judge** to be a non-Claude, non-local-author vendor (e.g. GPT/Gemini) or a documented compromise. *Blocks: Phase 1 judge choice; the (Opus,Opus) diagonal cell.*
-2. **Public repo name.** The working folder is `AiLangShapeInRetreival` — "Retreival" is misspelled. Cheap to rename now, annoying after the repo is public and cloned. *Blocks: nothing technical; only the final GitHub URL.*
+1. **Anthropic API key + scope.** We need a key wired in (env var, kept out of git via `.gitignore`) before Phase 1 can call the Claude ladder. Scope question: run the **full ~9-model Claude roster**, or start with the **3-author MVP slice** (§1) and expand once Phases 1–2 pass? (Cost is ~$10–20 either way; the slice just de-risks faster.) *Blocks: Phase 1 generation.*
+2. **Fidelity judge vendor.** Third-party model outside all authors — GPT/Gemini via API, or a held-out local model. *Can be settled in Phase 1; not blocking scaffolding.*
+3. **Public repo name.** The working folder is `AiLangShapeInRetreival` — "Retreival" is misspelled. Cheap to rename now, annoying after the repo is public and cloned. *Blocks: nothing technical; only the final GitHub URL.*

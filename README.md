@@ -54,7 +54,11 @@ If each model invents its own facts, "shape" and "content" move together and eve
 
 ## Stack
 
-Local. Python 3.10+ · [`uv`](https://docs.astral.sh/uv/) · [Ollama](https://ollama.com) for the author models (`qwen3.5:4b/9b`, `llama3.2:3b`, `gemma4:e2b`) · `e5-small` via `sentence-transformers` as the retriever · AMD GPU via DirectML where a GPU helps. The corpus is committed rather than regenerated every run, because Ollama isn't bit-for-bit deterministic even at temperature 0 — so the *artifact* is the source of truth and code regenerates it only on request.
+Python 3.10+ · [`uv`](https://docs.astral.sh/uv/) · `e5-small` via `sentence-transformers` as the retriever (fixed) · AMD GPU via DirectML where a GPU helps.
+
+**Authors** are the Claude version stack (via the Anthropic API) as the primary set — the Opus **4.5 → 4.6 → 4.7 → 4.8** ladder plus Sonnet 4.6 → 5 and Haiku 4.5, because a within-family version ladder is the cleanest migration axis. Local models via [Ollama](https://ollama.com) (`qwen3.5:4b/9b`, `llama3.2:3b`, `gemma4:e2b`) are the cross-family contrast; a human is the far anchor. Full roster and rationale in [`design/preregistration.md`](design/preregistration.md).
+
+The corpus is committed rather than regenerated every run — neither Ollama nor the API is bit-for-bit deterministic, so the *artifact* is the source of truth and code regenerates it only on request.
 
 ## License
 

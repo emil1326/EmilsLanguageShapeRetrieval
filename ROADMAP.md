@@ -12,11 +12,11 @@ Legend: ☐ not started · ◐ in progress · ☑ done · ✖ failed/abandoned (
 **Goal.** A clean public-repo skeleton and a design locked *before* any data exists, so we can't cherry-pick later.
 **Small experiment.** None — setup only.
 **Deliverable.** This repo: README, ROADMAP, PAPER skeleton, `docs/concept.md`, `design/preregistration.md`, `design/hypotheses.md`, `design/metrics.md`, decision log. Model + embedder inventory confirmed on the tower.
-**Gate.** Preregistration committed; the one open decision (does the real Claude/Opus author cell exist — see `design/preregistration.md` §Open) is answered by Emil. Until then Phase 1 runs local-only and the Claude cell is left as a hole in the matrix.
+**Gate.** Preregistration committed. Author set decided: **the Claude version stack is the primary author set** (Opus 4.5→4.8 ladder + Sonnet 4.6→5 + Haiku 4.5), local models as cross-family contrast (`design/preregistration.md` §1). Remaining before Phase 1: an Anthropic API key wired in, and the roster scope (full set vs 3-author MVP slice) — see `design/preregistration.md` §Open.
 
 ## Phase 1 — Content-fixed corpus feasibility ☐
 **Goal.** Prove the pivot is achievable before betting the study on it: can different models rewrite the *same* neutral skeleton without smuggling in different content?
-**Small experiment.** ~10–12 hand-authored skeletons × 3 local authors (`qwen3.5:4b`, `llama3.2:3b`, `gemma4:e2b`). Each writes a note and a query per skeleton. Then a **content-fidelity check**: does each note/query still assert the skeleton's entities + relation + detail, and nothing extra that changes the fact? (Primary check is per-item fidelity *against the skeleton*, not pairwise "is A the same as B" — more defensible, see `design/metrics.md`.)
+**Small experiment.** ~10–12 hand-authored skeletons × the **3-author MVP slice** spanning the key contrasts — one current Opus (`claude-opus-4-8`), one distant Opus (`claude-opus-4-5`), one local (`llama3.2:3b`). Each writes a note and a query per skeleton. Also **verify `claude-opus-4-0` callability** here (it may be retired) and settle the fidelity-judge vendor. Then a **content-fidelity check**: does each note/query still assert the skeleton's entities + relation + detail, and nothing extra that changes the fact? (Primary check is per-item fidelity *against the skeleton*, not pairwise "is A the same as B" — more defensible, see `design/metrics.md`.)
 **Deliverable.** `corpus/pilot/` with provenance, plus a fidelity report (pass rate, examples of drift).
 **Gate.** Fidelity pass rate high enough that the pivot holds (target ≥ 80%). If models systematically add/drop content, revise the skeleton format and generation prompts and re-run *before* scaling. If it can't be fixed, the study's foundation is unsound and we say so.
 
@@ -68,4 +68,4 @@ Legend: ☐ not started · ◐ in progress · ☑ done · ✖ failed/abandoned (
 
 - **De-risk before scale.** Phases 1–2 are deliberately tiny and can both fail fast. Most of the cost (Phases 3–4) only happens after the pivot and the task discrimination are proven.
 - **The diagonal is the spine.** Phases 4–6 all interrogate the same object (the self-retrieval advantage): measure it, decompose it, then try to explain it away. If Phase 4 shows no diagonal, Phases 5–6 change from "explain the effect" to "confirm the null and understand why the pilot suggested otherwise."
-- **Two decisions live outside this file** and belong to Emil: (1) whether to spend on a Claude/Opus author cell via API, and (2) the final public repo name. Both are in `design/preregistration.md` §Open.
+- **Decisions that live outside this file** and belong to Emil: the Anthropic API key + roster scope (full Claude set vs the MVP slice), the fidelity-judge vendor, and the final public repo name. All in `design/preregistration.md` §Open. (The big one — Claude as the primary author set — is already decided.)

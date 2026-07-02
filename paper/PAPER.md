@@ -88,10 +88,10 @@ Four established lines plus a framing bound this, and the contribution is their 
 
 - **Content-fixed vs natural-shape tension.** Forcing every model to write from the same terse skeleton risks flattening the very shape we want to measure; letting them run free risks a stronger model smuggling in extra content. The fidelity check manages this but cannot fully dissolve it. We watch the drop rate from both ends.
 - **Query-side content leak.** When a model writes a recall query it also *chooses which facet* of the fact to ask about, and that choice correlates with the model — so off-diagonal degradation could be facet mismatch, not shape distance. The shape-vs-facet arm (Phase 6) exists precisely to separate these.
-- **Small N of authors.** 4–5 models (plus maybe Claude) is few points for any across-pair correlation; hence the diagonal contrast, not ρ, is the headline.
+- **Small N of authors.** Even with the full roster (~9 Claude versions + 4 local), that is few points for any across-pair correlation; hence the diagonal contrast, not ρ, is the headline. The Claude version ladder is the densest, most controlled slice of it.
 - **Human anchor is a single person.** One human is one draw from the human distribution; the human row is an anchor, not a population estimate.
-- **Local generation is not bit-deterministic.** The corpus is committed as an artifact so results are reproducible from the *data*, even though re-generating from the models is not bit-for-bit repeatable.
-- **Effect may be model-scale / family specific.** The original observation was on a large Claude model; a null on small local models would be consistent with "real but scale/family-specific," which the paper will state rather than overclaim in either direction.
+- **Generation is not bit-deterministic.** Neither the local models nor the API reproduce bit-for-bit at temperature 0, so the committed corpus is the reproducibility anchor — results are reproducible from the *data*, not by re-running generation.
+- **Effect may be scale / family specific.** The observation is on Claude, and the Claude version ladder is the real-world-relevant axis; the local cross-family models test whether it generalizes. A signal on Claude but a null across families (or the reverse) is a finding, not a failure, and the paper states it rather than overclaiming in either direction.
 
 ## 9. Reproducing *(pending — filled as the pipeline lands in [`../scripts/`](../scripts/))*
 
