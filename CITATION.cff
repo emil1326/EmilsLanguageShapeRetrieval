@@ -6,7 +6,7 @@ authors:
   - family-names: Devauchelle
     given-names: Emilien
     alias: emil1326
-repository-code: "https://github.com/emil1326/AiLangShapeInRetreival"
+repository-code: "https://github.com/emil1326/EmilsLanguageShapeRetrieval"
 abstract: >-
   A reproducible experiment testing whether retrieval by a fixed third-party embedder
   (multilingual-e5-small) succeeds more when the note-author and the query-author are the

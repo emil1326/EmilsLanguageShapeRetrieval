@@ -5,11 +5,11 @@
 
 ## Context
 
-The brief in [`../../EXPERIMENT.md`](../../EXPERIMENT.md) frames the study as a confirmatory correlation between shape-distance and retrieval success, with author-model *migration* (H2) as the "money result." But the project's actual origin is narrower and more exploratory: the observation that a model retrieves *its own* notes better than another model retrieves the same notes, and the wish to not just measure that but to *see the shape* and understand *why*. Those two framings weight the work differently.
+The brief in [`../brief.md`](../brief.md) frames the study as a confirmatory correlation between shape-distance and retrieval success, with author-model *migration* (H2) as the "money result." But the project's actual origin is narrower and more exploratory: the observation that a model retrieves *its own* notes better than another model retrieves the same notes, and the wish to not just measure that but to *see the shape* and understand *why*. Those two framings weight the work differently.
 
 ## Decisions
 
-1. **The diagonal is the primary estimand, not ρ.** The headline is the same-author vs cross-author HIT gap (paired, fact-level, bootstrap CI over facts). With only 4–5 authors, a Spearman ρ across pairs has too few independent points to carry a conclusion, so it is explicitly demoted to secondary/exploratory. This matches the origin question ("does a model retrieve itself better") rather than the brief's correlation framing.
+1. **The diagonal is the primary estimand, not ρ.** The headline is the same-author vs cross-author HIT gap (paired, fact-level, bootstrap CI over facts). With so few authors (even the full ~13-model roster is thin for a pair-wise correlation), a Spearman ρ across pairs has too few independent points to carry a conclusion, so it is explicitly demoted to secondary/exploratory. This matches the origin question ("does a model retrieve itself better") rather than the brief's correlation framing.
 
 2. **Two new first-class arms serve the "why" and the "illusion":** a *decomposition* normalization ladder (what surface features carry the effect) and a *shape-vs-facet* reshaping test (surface shape vs same-mind angle re-selection). Neither is in the brief; both are what Emil actually asked to see.
 
@@ -23,17 +23,23 @@ The brief in [`../../EXPERIMENT.md`](../../EXPERIMENT.md) frames the study as a 
 
 7. **Drop the training-seed shape axis.** We have a within-family *size* pair (Qwen 4B/9B) but no seed-siblings exist for these models, so §5's seed claim isn't testable here. Said plainly rather than faked.
 
+8. **Right-size the migration axis (advisor pass).** Adjacent Claude versions are the *smallest* shape gap in the roster, and e5-small is paraphrase-invariant, so that is the lowest-signal region — the preliminary numbers put the signal at the wide contrast (human→Opus 0.45 vs Sonnet→Opus 0.07). The version ladder stays (it is the real-world-relevant scenario) but is no longer billed as the headline; the diagonal-vs-widest-contrast gap is. The **human query row moves into the Phase 2 pilot** to prove the instrument resolves the wide gap before betting on version gradients.
+
+9. **Layout: keep the root to front-door essentials.** `EXPERIMENT.md → docs/brief.md`, `ROADMAP.md → docs/roadmap.md`. Root now holds only `README` / `LICENSE` / `CITATION` / `.gitignore` + working folders. `design/` = the frozen study contract; `docs/` = everything explanatory/planning. This intentionally diverges from the sibling repo (which keeps `EXPERIMENT.md` at root) per Emil's cleanup direction.
+
 ## Resolved by Emil
 
-- **Use the Claude version stack as the primary author set (2026-07-02).** Not just one Claude cell — the whole ladder (Opus 4.5 → 4.6 → 4.7 → 4.8, Sonnet 4.6 → 5, Haiku 4.5), with the local models kept as cross-family contrast. Rationale: the observation is about Claude, and a *within-family version ladder* is the cleanest H2/migration axis there is — "notes written by Opus 4.5, queried by Opus 4.8" is literally the base-model-upgrade scenario Mira faces. Consequence: the fidelity judge must be a genuinely third-party model (outside Claude **and** the local authors). See [`../../design/preregistration.md`](../../design/preregistration.md) §1, §7.
+- **Claude version stack as the primary author set (2026-07-02).** The whole ladder (Opus 4.5 → 4.6 → 4.7 → 4.8, Sonnet 4.6 → 5, Haiku 4.5), local models as cross-family contrast. Consequence: the fidelity judge must be a genuinely third-party model (outside Claude **and** the local authors). See [`../../design/preregistration.md`](../../design/preregistration.md) §1, §7.
+- **Phase 1 pilot = 5 authors** (2026-07-02): Opus 4.8, Opus 4.5, Sonnet 5, Haiku 4.5, `llama3.2:3b` (note side) + the human query row. Spans two Opus versions, cross-tier Claude, cross-family local, and human — a real spread for a de-risking pilot.
+- **Human query row = Emil hand-writes the queries** (2026-07-02) — a genuinely different-shape source, the honest ceiling; not model-drafted.
+- **Public repo name = `EmilsLanguageShapeRetrieval`** (2026-07-02), branded to match the sibling repo. The local working folder still carries the old misspelled name until it's renamed outside a live editor.
 
 ## Still deferred to Emil (see [`../../design/preregistration.md`](../../design/preregistration.md) §Open)
 
-- **Anthropic API key + roster scope** (full ~9-model Claude set vs the 3-author MVP slice first).
+- **Anthropic API key** wired in (env var, git-ignored) before Phase 1 generation.
 - **Fidelity judge vendor** (GPT/Gemini vs a held-out local).
-- The final **public repo name** (`AiLangShapeInRetreival` misspells "Retrieval").
 
 ## Consequences
 
 - If Phase 4 shows no diagonal, Phases 5–6 shift from "explain the effect" to "confirm the null and understand why the pilot suggested one."
-- Mirrors the sibling repo [`EmilsRecallIndexModelTest`] conventions: CC BY-NC 4.0, `CITATION.cff`, `paper/PAPER.md`, `scripts/`, committed synthetic corpus, paired-bootstrap rigor.
+- Mirrors sibling repo `EmilsRecallIndexModelTest` conventions (CC BY-NC 4.0, `CITATION.cff`, `paper/PAPER.md`, `scripts/`, committed synthetic corpus, paired-bootstrap rigor) — except the root layout, deliberately cleaner here.

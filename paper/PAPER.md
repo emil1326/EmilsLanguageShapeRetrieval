@@ -2,7 +2,7 @@
 
 *A model that writes a note and later asks for it back seems to find it more easily than a different model asking for the same thing. This paper tests whether that is real, and if so, what it is made of.*
 
-**Status: living draft, pre-data.** Sections 1–5 are written; Sections 6–8 (results, discussion, verdict) fill in as the phases in [`../ROADMAP.md`](../ROADMAP.md) complete. Every result carries the phase it came from and a bootstrap CI. Provisional text is marked *(pending)*.
+**Status: living draft, pre-data.** Sections 1–5 are written; Sections 6–8 (results, discussion, verdict) fill in as the phases in [`../docs/roadmap.md`](../docs/roadmap.md) complete. Every result carries the phase it came from and a bootstrap CI. Provisional text is marked *(pending)*.
 
 ---
 
@@ -62,7 +62,7 @@ Full preregistered design in [`../design/preregistration.md`](../design/preregis
 
 **5.4 Measure shape on an independent axis.** Shape-distance between models is measured *without* the retrieval embedder, to avoid making the correlation partly definitional. Primary axis: **stylometry** — function-word distribution, sentence-length distribution, punctuation rates, type-token ratio → a model-to-model distance matrix. It is cheap and genuinely independent of `e5`. Secondary: centroid distance under a *different* embedder (`nomic-embed-text`). Cross-perplexity is optional and only if local logprobs turn out reliable.
 
-**5.5 Statistics.** The unit of analysis is the **fact**, not the matrix cell. HIT is modeled with fact-level observations and bootstrap CIs resampled over facts; the same-vs-cross contrast is paired within fact. The across-pair Spearman ρ(shape-distance, HIT) is reported but treated as **secondary/exploratory**, because with 4–5 authors it has too few independent points to carry a conclusion. We preregister the matrix, the primary estimand, and the primary shape axis before any data is generated, and do not swap them afterward.
+**5.5 Statistics.** The unit of analysis is the **fact**, not the matrix cell. HIT is modeled with fact-level observations and bootstrap CIs resampled over facts; the same-vs-cross contrast is paired within fact. The across-pair Spearman ρ(shape-distance, HIT) is reported but treated as **secondary/exploratory**, because even the full author roster is too few independent points to carry a pair-wise correlation. We preregister the matrix, the primary estimand, and the primary shape axis before any data is generated, and do not swap them afterward.
 
 ## 6. Results *(pending — filled per phase)*
 
@@ -74,7 +74,7 @@ Full preregistered design in [`../design/preregistration.md`](../design/preregis
 - 6.6 Migration cost + robustness across a second embedder and shape axis — *Phase 7*
 - 6.7 Shape cards: what each model's shape looks like — *Phase 8*
 
-## 7. Related work *(summary; full map with links in [`../EXPERIMENT.md`](../EXPERIMENT.md) §7)*
+## 7. Related work *(summary; full map with links in [`../docs/brief.md`](../docs/brief.md) §7)*
 
 Four established lines plus a framing bound this, and the contribution is their synthesis, not any one component:
 

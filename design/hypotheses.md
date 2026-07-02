@@ -20,7 +20,7 @@ Ordered by priority. H1 is the headline; the decomposition and shape-vs-facet ar
 **Confirms.** A positive, CI-clear migration drop.
 **Refutes.** Drop CI crosses zero → author migration does not measurably hurt retrieval at fixed content; re-authoring is safe. Also a real finding, and a reassuring one for anyone running such a system.
 
-**Distinct from embedder migration.** This holds the embedder fixed and varies the author. Re-embedding cannot fix it because the *text* carries the old shape. See [`../EXPERIMENT.md`](../EXPERIMENT.md) §7.4.
+**Distinct from embedder migration.** This holds the embedder fixed and varies the author. Re-embedding cannot fix it because the *text* carries the old shape. See [`../docs/brief.md`](../docs/brief.md) §7.4.
 
 **Expect the adjacent-version drop to be small — and don't headline it.** The Claude version ladder (Opus 4.5→4.8) is the real-world-relevant migration scenario, but adjacent versions are the *smallest* shape gap in the whole roster, and e5-small is paraphrase-invariant, so the per-step drop may be below what K≈100 binary HITs can resolve. Report it, but treat the **full-swap drop across the widest usable gap** (e.g. an old model's notes queried by the current model, and the human row) as the interpretable number. A flat adjacent-version ladder is only meaningful *given* the pilot has already shown the instrument resolves the wide contrast — otherwise "no version effect" is indistinguishable from "instrument too blunt." See `preregistration.md` §1 → "where the signal lives".
 

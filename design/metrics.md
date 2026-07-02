@@ -24,7 +24,7 @@ A cell's score is the mean over facts. But **the fact-level 0/1 outcomes are the
 
 ## The unit of analysis is the fact, not the cell
 
-This is the easiest place to fool yourself. With only 4–5 authors, treating each (A,B) *cell* as an independent data point badly overstates certainty — cells sharing an author are correlated. So:
+This is the easiest place to fool yourself. With so few authors, treating each (A,B) *cell* as an independent data point badly overstates certainty — cells sharing an author are correlated. So:
 
 - **Resample facts** for all bootstrap CIs (1,000+ resamples). Facts are the independent, replicable units.
 - The same-vs-cross contrast is **paired within fact** (same fact seen by same-author and cross-author queries).

@@ -6,17 +6,19 @@ Each phase lists its **goal**, the **small experiment** that carries it, the **d
 
 Legend: ☐ not started · ◐ in progress · ☑ done · ✖ failed/abandoned (with a note on why)
 
+Paths below (`design/…`, `corpus/…`, `paper/…`) are written relative to the repo root.
+
 ---
 
 ## Phase 0 — Scaffolding & preregistration ◐
 **Goal.** A clean public-repo skeleton and a design locked *before* any data exists, so we can't cherry-pick later.
 **Small experiment.** None — setup only.
-**Deliverable.** This repo: README, ROADMAP, PAPER skeleton, `docs/concept.md`, `design/preregistration.md`, `design/hypotheses.md`, `design/metrics.md`, decision log. Model + embedder inventory confirmed on the tower.
-**Gate.** Preregistration committed. Author set decided: **the Claude version stack is the primary author set** (Opus 4.5→4.8 ladder + Sonnet 4.6→5 + Haiku 4.5), local models as cross-family contrast (`design/preregistration.md` §1). Remaining before Phase 1: an Anthropic API key wired in, and the roster scope (full set vs 3-author MVP slice) — see `design/preregistration.md` §Open.
+**Deliverable.** This repo: README, `docs/roadmap.md`, PAPER skeleton, `docs/concept.md`, `docs/brief.md`, `design/preregistration.md`, `design/hypotheses.md`, `design/metrics.md`, decision log. Model + embedder inventory confirmed on the tower.
+**Gate.** Preregistration committed. Decided: **Claude version stack is the primary author set** (Opus 4.5→4.8 ladder + Sonnet 4.6→5 + Haiku 4.5), local models as cross-family contrast; **Phase 1 pilot = 5 authors**; **human writes the query row**; repo name = `EmilsLanguageShapeRetrieval` (`design/preregistration.md` §1, §Resolved). Remaining before Phase 1: an Anthropic API key wired in, and the fidelity-judge vendor — see `design/preregistration.md` §Open.
 
 ## Phase 1 — Content-fixed corpus feasibility ☐
 **Goal.** Prove the pivot is achievable before betting the study on it: can different models rewrite the *same* neutral skeleton without smuggling in different content?
-**Small experiment.** ~10–12 hand-authored skeletons × the **3-author MVP slice** spanning the key contrasts — one current Opus (`claude-opus-4-8`), one distant Opus (`claude-opus-4-5`), one local (`llama3.2:3b`). Each writes a note and a query per skeleton. Also **verify `claude-opus-4-0` callability** here (it may be retired) and settle the fidelity-judge vendor. Then a **content-fidelity check**: does each note/query still assert the skeleton's entities + relation + detail, and nothing extra that changes the fact? (Primary check is per-item fidelity *against the skeleton*, not pairwise "is A the same as B" — more defensible, see `design/metrics.md`.)
+**Small experiment.** ~10–12 hand-authored skeletons × the **5-author pilot** spanning the key contrasts — `claude-opus-4-8`, `claude-opus-4-5`, `claude-sonnet-5`, `claude-haiku-4-5`, `llama3.2:3b` — each writing a note and a query per skeleton, **plus the human query row (Emil hand-writes the ~10–12 recall queries)**. Also **verify `claude-opus-4-0` callability** here (it may be retired) and settle the fidelity-judge vendor. Then a **content-fidelity check**: does each note/query still assert the skeleton's entities + relation + detail, and nothing extra that changes the fact? (Primary check is per-item fidelity *against the skeleton*, not pairwise "is A the same as B" — more defensible, see `design/metrics.md`.)
 **Deliverable.** `corpus/pilot/` with provenance, plus a fidelity report (pass rate, examples of drift).
 **Gate.** Fidelity pass rate high enough that the pivot holds (target ≥ 80%). If models systematically add/drop content, revise the skeleton format and generation prompts and re-run *before* scaling. If it can't be fixed, the study's foundation is unsound and we say so.
 
@@ -28,13 +30,13 @@ Legend: ☐ not started · ◐ in progress · ☑ done · ✖ failed/abandoned (
 
 ## Phase 3 — Build the full content-fixed corpus ☐
 **Goal.** The real dataset.
-**Small experiment.** Scale to K ≈ 60–120 skeletons × N authors (locals + Claude if enabled). Blind generation (no model sees another's output), low temperature, full provenance (`fact_id`, `author_model`, `kind`).
+**Small experiment.** Scale to K ≈ 60–120 skeletons × the full N-author roster. Blind generation (no model sees another's output), the standard generation recipe (no sampling params on the newer Claude models, thinking suppressed, only the final text captured — `design/preregistration.md` §3), full provenance (`fact_id`, `author_model`, `kind`).
 **Deliverable.** `corpus/` committed as a versioned artifact + a content-fidelity report with the **drop rate** (pairs discarded for drift) stated up front.
 **Gate.** Corpus committed with provenance; drop rate reported, not hidden.
 
 ## Phase 4 — Retrieval matrix & the primary result (H1, the diagonal) ☐
 **Goal.** The headline number.
-**Small experiment.** Full N×N author matrix + a human query row, retrieved with `e5-small`. **Primary estimand: the diagonal-vs-off-diagonal HIT gap**, per rank {1,4,6,10}, computed at the fact level with bootstrap CIs resampled over *facts*. Spearman ρ(shape-distance, HIT) is reported but explicitly **secondary/exploratory** — with 4–5 authors it has too few points to carry a headline.
+**Small experiment.** Full N×N author matrix + a human query row, retrieved with `e5-small`. **Primary estimand: the diagonal-vs-off-diagonal HIT gap**, per rank {1,4,6,10}, computed at the fact level with bootstrap CIs resampled over *facts*. Spearman ρ(shape-distance, HIT) is reported but explicitly **secondary/exploratory** — with so few authors it has too few points to carry a headline.
 **Deliverable.** The N×N heatmap, the diagonal-gap number with CI, MRR, and the human-anchor row.
 **Gate.** Result reported with honest CIs whichever way it points. A null here (gap CI crosses zero) is a legitimate, publishable finding.
 
@@ -59,7 +61,7 @@ Legend: ☐ not started · ◐ in progress · ☑ done · ✖ failed/abandoned (
 ## Phase 8 — Shape cards & paper finalize ☐
 **Goal.** Let a reader *see* the shapes, and close the paper.
 **Small experiment.** Build a shape card per model: function-word fingerprint, sentence-length distribution, punctuation rates, hedging tics, structural habits, with real note/query examples side by side.
-**Deliverable.** `results/shape-cards/` + finalized `paper/PAPER.md`: H1/H2 verdicts (and the decomposition + illusion findings), the heatmap, the migration number, robustness, an honest limitations section, related work positioned against `EXPERIMENT.md` §7.
+**Deliverable.** `results/shape-cards/` + finalized `paper/PAPER.md`: H1/H2 verdicts (and the decomposition + illusion findings), the heatmap, the migration number, robustness, an honest limitations section, related work positioned against `docs/brief.md` §7.
 **Gate.** Paper states verdicts with CIs and limitations; null results reported as plainly as positive ones.
 
 ---
@@ -68,4 +70,4 @@ Legend: ☐ not started · ◐ in progress · ☑ done · ✖ failed/abandoned (
 
 - **De-risk before scale.** Phases 1–2 are deliberately tiny and can both fail fast. Most of the cost (Phases 3–4) only happens after the pivot and the task discrimination are proven.
 - **The diagonal is the spine.** Phases 4–6 all interrogate the same object (the self-retrieval advantage): measure it, decompose it, then try to explain it away. If Phase 4 shows no diagonal, Phases 5–6 change from "explain the effect" to "confirm the null and understand why the pilot suggested otherwise."
-- **Decisions that live outside this file** and belong to Emil: the Anthropic API key + roster scope (full Claude set vs the MVP slice), the fidelity-judge vendor, and the final public repo name. All in `design/preregistration.md` §Open. (The big one — Claude as the primary author set — is already decided.)
+- **Decisions still open for Emil:** wiring in the Anthropic API key, and the fidelity-judge vendor — both in `design/preregistration.md` §Open. The rest (Claude as the primary author set, the 5-author pilot, the human query row, the repo name) are decided; see the decision log.

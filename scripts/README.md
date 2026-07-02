@@ -17,4 +17,4 @@ Planned modules (names may shift as they're built):
 | `migration.py` | 7 | H2 migration drop + second-embedder / second-axis robustness |
 | `shape_cards.py` | 8 | per-model shape cards for `results/shape-cards/` |
 
-Determinism: fixed seeds where the tooling allows; low temperature for generation. Because Ollama isn't bit-deterministic, the committed `corpus/` is the source of truth — these scripts regenerate it only on explicit request, not on every run. Dependencies will be pinned in `requirements.txt` (+ a DirectML variant for the AMD GPU) when the first script lands.
+Generation recipe (see `design/preregistration.md` §3): **no sampling params** on the newer Claude authors (`temperature`/`top_p`/`top_k` 400 on Opus 4.7/4.8 and Sonnet 5), a low fixed temperature for the local Ollama authors, thinking suppressed, and only the final text captured (never reasoning). Because neither the API nor Ollama is bit-deterministic, the committed `corpus/` is the source of truth — these scripts regenerate it only on explicit request, not on every run. Dependencies will be pinned in `requirements.txt` (+ a DirectML variant for the AMD GPU) when the first script lands.

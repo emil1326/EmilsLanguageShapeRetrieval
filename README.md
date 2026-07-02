@@ -1,4 +1,4 @@
-# Language-Shape and Retrieval
+# EmilsLanguageShapeRetrieval
 
 **Does a language model retrieve its own writing better than it retrieves anyone else's — holding the content and the retriever fixed — and if so, what is that advantage actually made of?**
 
@@ -8,7 +8,7 @@
 
 A self-contained, reproducible experiment. The retriever is a fixed third-party embedder (`e5-small`), never an LLM; the content is held fixed across authors; only *who phrased it* changes. A negative result is a valid result here — the numbers decide. Nothing in this repo is a result yet.
 
-📄 **Writeup & verdict → [`paper/PAPER.md`](paper/PAPER.md)**  ·  🧪 **Brief → [`EXPERIMENT.md`](EXPERIMENT.md)**  ·  🗺️ **Build plan → [`ROADMAP.md`](ROADMAP.md)**
+📄 **Writeup & verdict → [`paper/PAPER.md`](paper/PAPER.md)**  ·  🧪 **Brief → [`docs/brief.md`](docs/brief.md)**  ·  🗺️ **Build plan → [`docs/roadmap.md`](docs/roadmap.md)**
 
 ---
 
@@ -43,11 +43,12 @@ If each model invents its own facts, "shape" and "content" move together and eve
 
 | Path | What's in it |
 |------|--------------|
-| [`EXPERIMENT.md`](EXPERIMENT.md) | The original brief. The north star; kept intact. |
 | [`paper/PAPER.md`](paper/PAPER.md) | The living write-up. Everything explained for a curious reader. |
-| [`ROADMAP.md`](ROADMAP.md) | The build in phases, each a small experiment with a go/no-go gate. |
-| [`docs/`](docs/) | Plain-language concept + glossary, and the decision log. |
-| [`design/`](design/) | Preregistered hypotheses, metrics, and the locked design. |
+| [`docs/brief.md`](docs/brief.md) | The original brief. The north star; kept intact. |
+| [`docs/roadmap.md`](docs/roadmap.md) | The build in phases, each a small experiment with a go/no-go gate. |
+| [`docs/concept.md`](docs/concept.md) | Plain-language explainer + glossary. |
+| [`docs/decisions/`](docs/decisions/) | The decision log — why the design is shaped this way. |
+| [`design/`](design/) | The *frozen* study contract: preregistration, hypotheses, metrics. |
 | `corpus/` | The content-fixed corpus once built: skeletons, notes, queries, provenance. Versioned on purpose. |
 | `scripts/` | The pipeline: generation, retrieval matrix, stylometry, analysis. |
 | `results/` | Metrics, heatmaps, shape cards. |
