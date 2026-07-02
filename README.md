@@ -57,9 +57,9 @@ If each model invents its own facts, "shape" and "content" move together and eve
 
 Python 3.10+ · [`uv`](https://docs.astral.sh/uv/) · `e5-small` via `sentence-transformers` as the retriever (fixed) · AMD GPU via DirectML where a GPU helps.
 
-**Authors** are the Claude version stack (via the Anthropic API) as the primary set — the Opus **4.5 → 4.6 → 4.7 → 4.8** ladder plus Sonnet 4.6 → 5 and Haiku 4.5, because a within-family version ladder is the cleanest migration axis. Local models via [Ollama](https://ollama.com) (`qwen3.5:4b/9b`, `llama3.2:3b`, `gemma4:e2b`) are the cross-family contrast; a human is the far anchor. Full roster and rationale in [`design/preregistration.md`](design/preregistration.md).
+**Authors** are Claude models generated on Emil's Claude subscription (no API key) — current tiers (`opus`/`sonnet`/`haiku`/`fable`) via subagents, and specific/older versions (the Opus 4.5→4.8 ladder, Sonnet 4.6→5) via a session `/model` switch. Local models via [Ollama](https://ollama.com) (`qwen3.5:4b/9b`, `llama3.2:3b`, `gemma4:e2b`) are the cross-family contrast; a human is the far anchor. The **diagonal** — a model retrieving its own writing — is the headline; the fine version gradient is a secondary, likely-low-signal arm. Full roster and rationale in [`design/preregistration.md`](design/preregistration.md).
 
-The corpus is committed rather than regenerated every run — neither Ollama nor the API is bit-for-bit deterministic, so the *artifact* is the source of truth and code regenerates it only on request.
+The corpus is committed rather than regenerated every run — neither Ollama nor subscription generation is bit-for-bit deterministic, so the *artifact* is the source of truth and code regenerates it only on request.
 
 ## License
 

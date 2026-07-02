@@ -27,17 +27,19 @@ The brief in [`../brief.md`](../brief.md) frames the study as a confirmatory cor
 
 9. **Layout: keep the root to front-door essentials.** `EXPERIMENT.md → docs/brief.md`, `ROADMAP.md → docs/roadmap.md`. Root now holds only `README` / `LICENSE` / `CITATION` / `.gitignore` + working folders. `design/` = the frozen study contract; `docs/` = everything explanatory/planning. This intentionally diverges from the sibling repo (which keeps `EXPERIMENT.md` at root) per Emil's cleanup direction.
 
+10. **Claude generation runs on Emil's subscription, not an API key.** Access modes: current tiers via a subagent `model` override (`opus`/`sonnet`/`haiku`/`fable`); specific/older versions via a session `/model` switch (Emil's action) with the batch generated as the switched-in version; a *possible* subagent version-pin is to be tested in Phase 1. The version ladder therefore stays in scope (contra an earlier over-correction that removed it). Consequences: no cost gate but a "small batches, save incrementally" operating rule; the fidelity judge must be a **held-out local** model (no external API to reach GPT/Gemini). See [`../../design/preregistration.md`](../../design/preregistration.md) §1, §3, §7.
+
 ## Resolved by Emil
 
-- **Claude version stack as the primary author set (2026-07-02).** The whole ladder (Opus 4.5 → 4.6 → 4.7 → 4.8, Sonnet 4.6 → 5, Haiku 4.5), local models as cross-family contrast. Consequence: the fidelity judge must be a genuinely third-party model (outside Claude **and** the local authors). See [`../../design/preregistration.md`](../../design/preregistration.md) §1, §7.
-- **Phase 1 pilot = 5 authors** (2026-07-02): Opus 4.8, Opus 4.5, Sonnet 5, Haiku 4.5, `llama3.2:3b` (note side) + the human query row. Spans two Opus versions, cross-tier Claude, cross-family local, and human — a real spread for a de-risking pilot.
+- **Claude authors on the subscription (2026-07-02)** — see decision 10. Within-Claude axes: version (via `/model` switch) + tier/size; local models are the cross-family contrast; human is the far anchor.
+- **Phase 1 pilot slice (2026-07-02):** Claude tiers `opus`/`sonnet`/`haiku` (subagents) + `llama3.2:3b` + the human query row — deliberately the always-available tiers so the pilot needs no `/model` switching. The version ladder + Fable + remaining locals join the full run.
 - **Human query row = Emil hand-writes the queries** (2026-07-02) — a genuinely different-shape source, the honest ceiling; not model-drafted.
-- **Public repo name = `EmilsLanguageShapeRetrieval`** (2026-07-02), branded to match the sibling repo. The local working folder still carries the old misspelled name until it's renamed outside a live editor.
+- **Public repo name = `EmilsLanguageShapeRetrieval`** (2026-07-02), branded to match the sibling repo; folder renamed.
 
-## Still deferred to Emil (see [`../../design/preregistration.md`](../../design/preregistration.md) §Open)
+## Still to settle in Phase 1 (small; nothing blocks scaffolding)
 
-- **Anthropic API key** wired in (env var, git-ignored) before Phase 1 generation.
-- **Fidelity judge vendor** (GPT/Gemini vs a held-out local).
+- Which Claude versions `/model` offers on the plan; whether subagents accept a version override.
+- The exact **held-out local** judge model to pull.
 
 ## Consequences
 
