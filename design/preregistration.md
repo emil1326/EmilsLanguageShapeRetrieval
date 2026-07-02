@@ -35,7 +35,9 @@ We have a within-family **size** pair (Qwen 4B/9B) and now a within-family **ver
 
 **Cost.** Claude-authored corpus ≈ $10–20 for K≈100 (note+query per fact per model); full study with the decomposition/reshape arms well under $50. Retrieval and stylometry are local and free. Needs an Anthropic API key (Open decision below is only about scope, not whether).
 
-**MVP slice.** Don't generate the full ~13-author matrix in Phase 1. The de-risking pilot uses a 3-author slice that still spans the key contrasts: one Opus (e.g. 4.8), one distant Opus (e.g. 4.5), and one local (e.g. `llama3.2:3b`). Scale to the full roster only after Phases 1–2 pass.
+**MVP slice.** Don't generate the full ~13-author matrix in Phase 1. The de-risking pilot uses a small slice that spans the *widest* shape contrasts, because that is where any signal is most detectable (see "where the signal lives" below): note-authors = one current Opus (`claude-opus-4-8`), one distant Opus (`claude-opus-4-5`), one local (`llama3.2:3b`); query-authors = those three **plus a human row** (Emil's hand-written queries). Scale to the full roster and the fine version gradient only after Phases 1–2 show the task can detect *anything*.
+
+**Where the signal lives (expectation, stated before data).** e5-small is a tiny (~118M) paraphrase-invariant model, so the residual shape effect is small to begin with, and it should be **largest at the widest shape gap** (human vs model, cross-family) and **smallest between adjacent Claude versions** (Opus 4.5 vs 4.8) — the migration axis is the real-world-relevant scenario but likely the *lowest-signal* region. The preliminary numbers agree: human→Opus dropped ~0.45 at top-1 while Sonnet→Opus dropped only ~0.07. So the diagonal-vs-widest-contrast gap is the detectable headline; a flat version ladder is a legitimate (and interpretable) result *only if* the pilot first shows the instrument resolves the wide contrast. Design the pilot to prove detectability before betting on version gradients.
 
 ## 2. Retriever (fixed)
 
@@ -47,7 +49,11 @@ We have a within-family **size** pair (Qwen 4B/9B) and now a within-family **ver
 
 - **K ≈ 60–120 fact skeletons.** Neutral, style-free (entities + relation + detail). Hand-authored and/or drawn from real note *content* with the phrasing stripped. Committed as a versioned artifact.
 - **Distractor pool:** a fixed set of unrelated notes, held constant across every cell. **Hardness calibrated in Phase 2** so the diagonal is not at ceiling — semantic adjacency tuned until the task genuinely discriminates. Size and construction locked after Phase 2 and recorded here.
-- **Blind generation:** no model sees another model's output. Low temperature (we want each model's *typical* shape, not sampling noise). Full provenance per item: `fact_id`, `author_model`, `kind` (note|query), `embedder`, generation params.
+- **Blind generation:** no model sees another model's output. Full provenance per item: `fact_id`, `author_model`, `kind` (note|query), generation params.
+- **Generation recipe (uniform across the roster, executable everywhere):** we want each model's *typical* natural shape, not its reasoning and not sampling noise.
+  - **No sampling params.** `temperature`/`top_p`/`top_k` are *rejected with a 400* on Opus 4.7/4.8 and Sonnet 5, so a "low temperature" knob is **not uniformly available** — do not rely on it. Omit sampling params entirely on all Claude authors; for the local (Ollama) authors, use a low fixed temperature. Determinism is not the reproducibility mechanism here anyway — the **committed corpus is** (neither the API nor Ollama is bit-deterministic).
+  - **Thinking off, capture only the answer.** Newer Claude models run adaptive thinking, which would leak reasoning tokens into the note. Suppress thinking where the model allows it and **extract only the final `text` block(s)** into the corpus — never thinking content. Otherwise the reasoning trace contaminates the exact surface shape we are measuring.
+  - Log the effective recipe per model (thinking mode, any params) with each item.
 
 ## 4. Primary estimand (the headline)
 
@@ -91,4 +97,5 @@ The effect is **null** if the diagonal-gap CI crosses zero at every rank. That i
 
 1. **Anthropic API key + scope.** We need a key wired in (env var, kept out of git via `.gitignore`) before Phase 1 can call the Claude ladder. Scope question: run the **full ~9-model Claude roster**, or start with the **3-author MVP slice** (§1) and expand once Phases 1–2 pass? (Cost is ~$10–20 either way; the slice just de-risks faster.) *Blocks: Phase 1 generation.*
 2. **Fidelity judge vendor.** Third-party model outside all authors — GPT/Gemini via API, or a held-out local model. *Can be settled in Phase 1; not blocking scaffolding.*
-3. **Public repo name.** The working folder is `AiLangShapeInRetreival` — "Retreival" is misspelled. Cheap to rename now, annoying after the repo is public and cloned. *Blocks: nothing technical; only the final GitHub URL.*
+3. **Human query row (real labor, not a config flag).** The human row is the widest-shape contrast and the region where the effect is most detectable, so it moves *into the Phase 2 pilot*, not "if time". That needs **Emil to hand-write ~K realistic recall queries** for the skeletons (start with ~10–12 for the pilot). This is a scheduling dependency that could silently stall Phase 2 — flag it early. *Blocks: the pilot's most informative row.*
+4. **Public repo name.** The working folder is `AiLangShapeInRetreival` — "Retreival" is misspelled. Cheap to rename now, annoying after the repo is public and cloned. *Blocks: nothing technical; only the final GitHub URL.*
