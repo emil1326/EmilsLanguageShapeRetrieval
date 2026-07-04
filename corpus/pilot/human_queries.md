@@ -50,7 +50,7 @@ prompt: — (agent-recalled — you wouldn't query your own philosophy; the assi
 > Fact: the feature checker gates the lewd toggle on public builds via an API (public world / underage → blocked).
 
 recall: `feature checker when blocks lewd toggle`
-prompt: `how's the checker decide when to block the toggle again`
+prompt: `how do we decide when to block the toggle ?`
 
 ### 8. `public-builds-all-or-nothing`  · feature-checker · recaller: both
 > Fact: without the checker, public avatar builds are all-or-nothing for lewd content; it adds the missing conditional layer.
@@ -62,22 +62,22 @@ prompt: `why'd we even build the feature checker`
 > Fact: the feature checker spans an API, an OSC app, and a website, with a clean Unity wrapper planned.
 
 recall: `feature checker what parts api osc`
-prompt: `what were the pieces of the checker again`
+prompt: `whats the architecture of the api ? `
 
 ### 10. `vrchat-rankings-miscalibrated`  · performance · recaller: both
 > Fact: VRChat perf rankings are miscalibrated (6ms CPU animator = excellent, sub-0.5ms GPU renderers = medium).
 
 recall: `vrchat perf rankings wrong cpu vs gpu`
-prompt: `should i even trust the vrchat perf ranks`
+prompt: `idk if we can trust the vrchat perf rankings`
 
 ### 11. `frametime-over-rank`  · performance · recaller: both
 > Fact: use frametime in the Unity debugger (>~4-6ms = optimize), not the perf rank.
 
 recall: `frametime number optimize avatar`
-prompt: `whats my frametime cutoff again`
+prompt: `whats my frame time budget ?`
 
 ### 12. `bird-app-autoclicker`  · side-projects · recaller: human
 > Fact: a bird app was secretly an unbalanced autoclicker, made for fun.
 
 recall: `bird app that was actually`
-prompt: `that bird app, what was it actually`
+prompt: `what was the concept behind the bird clicker i made ?`

@@ -1,0 +1,18 @@
+{"fact_id": "rocm-gfx1201-cpu-fallback", "author": "human", "kind": "query", "variant": "recall", "text": "ollama slow new gpu cpu fallback rocm"}
+{"fact_id": "rocm-gfx1201-cpu-fallback", "author": "human", "kind": "query", "variant": "prompt", "text": "whats up with inference ? kinda slow rn"}
+{"fact_id": "pimax-amd-driver-conflict", "author": "human", "kind": "query", "variant": "recall", "text": "pimax amd driver conflict what i did"}
+{"fact_id": "pimax-amd-driver-conflict", "author": "human", "kind": "query", "variant": "prompt", "text": "did we fix the amd / pimax driver issue ?"}
+{"fact_id": "emilswork-tool-suite", "author": "human", "kind": "query", "variant": "recall", "text": "emilswork what modules in it"}
+{"fact_id": "emilswork-tool-suite", "author": "human", "kind": "query", "variant": "prompt", "text": "what modules did we ship for emilswork ?"}
+{"fact_id": "feature-checker-gates-toggle", "author": "human", "kind": "query", "variant": "recall", "text": "feature checker when blocks lewd toggle"}
+{"fact_id": "feature-checker-gates-toggle", "author": "human", "kind": "query", "variant": "prompt", "text": "how do we decide when to block the toggle ?"}
+{"fact_id": "public-builds-all-or-nothing", "author": "human", "kind": "query", "variant": "recall", "text": "why feature checker needed at all"}
+{"fact_id": "public-builds-all-or-nothing", "author": "human", "kind": "query", "variant": "prompt", "text": "why'd we even build the feature checker"}
+{"fact_id": "feature-checker-architecture", "author": "human", "kind": "query", "variant": "recall", "text": "feature checker what parts api osc"}
+{"fact_id": "feature-checker-architecture", "author": "human", "kind": "query", "variant": "prompt", "text": "whats the architecture of the api ?"}
+{"fact_id": "vrchat-rankings-miscalibrated", "author": "human", "kind": "query", "variant": "recall", "text": "vrchat perf rankings wrong cpu vs gpu"}
+{"fact_id": "vrchat-rankings-miscalibrated", "author": "human", "kind": "query", "variant": "prompt", "text": "idk if we can trust the vrchat perf rankings"}
+{"fact_id": "frametime-over-rank", "author": "human", "kind": "query", "variant": "recall", "text": "frametime number optimize avatar"}
+{"fact_id": "frametime-over-rank", "author": "human", "kind": "query", "variant": "prompt", "text": "whats my frame time budget ?"}
+{"fact_id": "bird-app-autoclicker", "author": "human", "kind": "query", "variant": "recall", "text": "bird app that was actually"}
+{"fact_id": "bird-app-autoclicker", "author": "human", "kind": "query", "variant": "prompt", "text": "what was the concept behind the bird clicker i made ?"}
