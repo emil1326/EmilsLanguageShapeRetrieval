@@ -36,6 +36,8 @@ Decision (2026-07-02): the Claude authors are generated **on Emil's Claude subsc
 
 Within-family axes available: **version** (Claude, via session-switch), **tier/size** (Claude tiers; Qwen 4B/9B), **family** (Claude vs local). **Not** available: training-seed siblings (nobody ships them) — dropped, stated plainly rather than faked.
 
+**Notes are AI-authored only (load-bearing).** A note is the *agent's own memory*, written in the AI's words — **a user does not write an agent's memories, the agent does.** So the **human is a query-author only** (the recaller), never a note-author. The matrix is: **note-authors = the models** (× `condition`); **query-authors = the models + the human**. In the `custom-lang` condition the AI still authors the note — the user's `CLAUDE.md` only imposes a surface *style* on the AI's writing; the user supplies a style rule, not the memory. This asymmetry mirrors the real system: the agent writes memory, both the agent and the user recall it.
+
 **Cost / operating limits.** Marginal cost is ~$0 (subscription), but generation runs on Emil's plan, so: **small batches, save incrementally to `corpus/`, don't fan out huge** (Emil's instruction). A pilot of ~12 skeletons × 4 authors × (note+query) ≈ ~96 generations is fine; the full run is chunked **per author/version, with a checkpoint after each** — and each older Claude version is one `/model` switch (Emil's action), so those batches are naturally sequential.
 
 **Query design (decided 2026-07-02).** Each *model* query-author writes one natural recall query per fact. The *human* row is **two variants per fact**, because they are two genuinely different ways a person hits a memory:
