@@ -2,7 +2,7 @@
 
 *A model that writes a note and later asks for it back seems to find it more easily than a different model asking for the same thing. This paper tests whether that is real, and if so, what it is made of.*
 
-**Status: living draft, pre-data.** Sections 1–5 are written; Sections 6–8 (results, discussion, verdict) fill in as the phases in [`../docs/roadmap.md`](../docs/roadmap.md) complete. Every result carries the phase it came from and a bootstrap CI. Provisional text is marked *(pending)*.
+**Status: living draft, staged pilot done.** Sections 1–5 are the pre-data framing; §6 now carries the corrected method and the 100-fact pilot results (§6.0 is the audit that reshaped the design). The model self-retrieval arm is settled (a *degenerate* null — §6.2); the headline has been reframed to user-style alignment measured with human queries (§6.4) and awaits that query set. Every result carries a bootstrap CI; provisional text is marked *(pending)*.
 
 ---
 
@@ -64,15 +64,50 @@ Full preregistered design in [`../design/preregistration.md`](../design/preregis
 
 **5.5 Statistics.** The unit of analysis is the **fact**, not the matrix cell. HIT is modeled with fact-level observations and bootstrap CIs resampled over facts; the same-vs-cross contrast is paired within fact. The across-pair Spearman ρ(shape-distance, HIT) is reported but treated as **secondary/exploratory**, because even the full author roster is too few independent points to carry a pair-wise correlation. We preregister the matrix, the primary estimand, and the primary shape axis before any data is generated, and do not swap them afterward.
 
-## 6. Results *(pending — filled per phase)*
+## 6. Results
 
-- 6.1 Corpus & content-fidelity (drop rate) — *Phase 3*
-- 6.2 The diagonal: same-vs-cross gap, per rank, with CI — *Phase 4*
-- 6.3 The N×N heatmap + human anchor row — *Phase 4*
-- 6.4 What the shape is made of: the normalization ladder — *Phase 5*
-- 6.5 Shape or same-facet: the reshaping test — *Phase 6*
-- 6.6 Migration cost + robustness across a second embedder and shape axis — *Phase 7*
-- 6.7 Shape cards: what each model's shape looks like — *Phase 8*
+**Status.** A staged 100-fact pilot has run the corrected pipeline end-to-end (generation → fidelity → self-distraction retrieval → e5/BM25 residual → bootstrap). It settled two arms and reframed the headline, which now awaits the human query-author. All intervals are fact-level bootstrap 95% CIs (10k resamples).
+
+### 6.0 Method corrections from the pilot audit
+
+An independent adversarial audit — two fresh models given the code but not the author's analysis ([`../docs/decisions/0002-pilot-audit-and-method-corrections.md`](../docs/decisions/0002-pilot-audit-and-method-corrections.md)) — voided the first smoke test and hardened §5:
+
+- **Self-distraction corpus** replaces §5.3's shared distractor pool. A query retrieves the target note from the note-author's *own* notes for every other fact. Distractors are then same-author, same-language, same-condition by construction — dissolving the two confounds that voided the smoke test (source-note contamination and an English-notes-vs-franglais-distractors language split).
+- **A lexical control (BM25) is mandatory.** `e5` alone cannot separate shape from word-overlap. Every effect is reported as the **residual = e5 author-effect − BM25 author-effect**, with a CI; the bare `e5` number is never the claim. (This supersedes the stylometry-axis framing of §5.4 for the primary estimand.)
+- **The fidelity gate runs first** and checks both over- **and** under-inclusion.
+
+### 6.1 Corpus & content-fidelity
+
+672 neutral skeletons were stripped from the real vault; a 100-fact stratified slice (100 clusters, 81 human-queryable) drove generation from opus/sonnet/haiku in two conditions: `default` (clean-room native voice) and `custom-lang` (the user's own `CLAUDE.md` style guide injected *explicitly*, so style is a logged variable, not ambient contamination). Blinded Fable-5 fidelity, both directions:
+
+- The "record only the fact, add nothing" instruction **held**: over-inclusion ≈ 0 (1 note of 599).
+- Content held fixed for **opus/sonnet** (98–100% faithful, both conditions).
+- **haiku drops content under `custom-lang`** — 67% faithful vs 91% `default`: style-guide pressure makes the small model compress and lose the detail. A finding in its own right; those notes are filtered.
+
+### 6.2 The diagonal (model self-retrieval): a clean null — and *why* it is uninformative
+
+Self- vs cross-model retrieval of the same fact, model queries, self-distraction corpus, HIT@1:
+
+- residual **−0.005, CI [−0.017, +0.005]** (`default`); **−0.009, CI [−0.025, +0.006]** (`custom-lang`). No same-author advantage, tight around zero.
+
+But two diagnostics show this null says nothing about whether shape exists — the *probe* is degenerate:
+
+- **Model queries carry almost no author shape.** Different models' queries for the same fact are **0.95 cosine / 0.55 Jaccard** similar — "write a search query" collapses every model onto the same terse keywords. There is no shape *in the query* to produce a diagonal.
+- **The task saturates.** HIT@1 ≈ 0.99, because a model's query restates the very fact it was generated from and retrieves trivially. No headroom to detect anything.
+
+So H1, *tested with the model's own queries*, is not a null result — it is un-measurable: the queries are both shapeless and content-matched. The original "a model retrieves its own notes better" framing does not survive contact with a controlled probe made of model queries.
+
+### 6.3 Style alignment (autonomous proxy): still at the ceiling
+
+Regenerating the model queries *in the user's style* and testing whether a style-matched query beats a style-mismatched one (residual over BM25) does not escape the ceiling: at most a faint **+0.018, CI [−0.010, +0.052]** for English queries (crosses zero), null for franglais. Model queries cannot probe alignment even when styled — the same saturation wall.
+
+### 6.4 The live question — user-style alignment with human queries *(pending)*
+
+Everything above points to one instrument: a **human** query-author. Human queries are symptom-side, low in content-overlap, and in a genuinely different (and, here, franglais) shape — the pilot's own numbers put them near ~0.6 HIT@1, not ~0.99, i.e. real headroom. The reframed, preregistered headline: **does the user's real query retrieve the style-matched (`custom-lang`) note better than the plain (`default`) note, beyond BM25?** — the controlled form of the original observation, and the one arm the model side cannot stand in for. The analysis is built and validated on synthetic input; it awaits the human query set.
+
+### 6.5+ Decomposition, migration, shape cards *(pending)*
+
+Gated on 6.4 showing a direction worth scaling from 100 to the full 672 facts.
 
 ## 7. Related work *(summary; full map with links in [`../docs/brief.md`](../docs/brief.md) §7)*
 
@@ -87,6 +122,7 @@ Four established lines plus a framing bound this, and the contribution is their 
 ## 8. Limitations & threats to validity *(living; started now, honest by policy)*
 
 - **Content-fixed vs natural-shape tension.** Forcing every model to write from the same terse skeleton risks flattening the very shape we want to measure; letting them run free risks a stronger model smuggling in extra content. The fidelity check manages this but cannot fully dissolve it. We watch the drop rate from both ends.
+- **Model queries are a degenerate probe (established in the pilot, §6.2).** Asked to "write a search query," different models converge on near-identical terse keywords (0.95 cosine) and restate the source fact, saturating the task at ~0.99 HIT@1. This means the model-vs-model diagonal cannot be measured from model queries at all — not that it is absent. The consequence is structural, not a tuning problem: the study's testable signal lives entirely on the human (and cross-family) query side, which is where §6.4 now sits.
 - **Query-side content leak.** When a model writes a recall query it also *chooses which facet* of the fact to ask about, and that choice correlates with the model — so off-diagonal degradation could be facet mismatch, not shape distance. The shape-vs-facet arm (Phase 6) exists precisely to separate these.
 - **Small N of authors.** Even with the full roster (~9 Claude versions + 4 local), that is few points for any across-pair correlation; hence the diagonal contrast, not ρ, is the headline. The Claude version ladder is the densest, most controlled slice of it.
 - **Human anchor is a single person.** One human is one draw from the human distribution; the human row is an anchor, not a population estimate.
@@ -97,4 +133,4 @@ Four established lines plus a framing bound this, and the contribution is their 
 
 ---
 
-*Changelog.* `0.1-scaffold` — sections 1–5, 7, and the limitations skeleton written pre-data; results pending per ROADMAP.
+*Changelog.* `0.1-scaffold` — sections 1–5, 7, and the limitations skeleton written pre-data; results pending per ROADMAP. `0.2-staged-pilot` (2026-07-04) — §6 filled with the corrected method (audit) + 100-fact pilot: fidelity drop rates, the degenerate model-diagonal null with its two-cause diagnosis, the style-alignment proxy ceiling, and the reframed human-query headline (pending).
