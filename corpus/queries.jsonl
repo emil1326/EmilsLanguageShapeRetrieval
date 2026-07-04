@@ -1,3 +1,303 @@
+{"fact_id": "f001", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "boredom curiosity best projects"}
+{"fact_id": "f004", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "git branch feature hotfix chore"}
+{"fact_id": "f006", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "EmilsWork naming convention"}
+{"fact_id": "f022", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "cache hit rate 70% threshold"}
+{"fact_id": "f027", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "putImageData pixel manipulation"}
+{"fact_id": "f028", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "PKM capture noise signal"}
+{"fact_id": "f030", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "think step by step CoT"}
+{"fact_id": "f034", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Arrow ArrowException unchecked"}
+{"fact_id": "f035", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Ollama VRAM GPU CPU fallback"}
+{"fact_id": "f041", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "honest code review problems"}
+{"fact_id": "f051", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Arrow config YAML env override"}
+{"fact_id": "f052", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Arrow consistent hashing ring"}
+{"fact_id": "f053", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "atomic notes learn unfamiliar"}
+{"fact_id": "f058", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "API route /emilswork/ pattern"}
+{"fact_id": "f061", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "canvas Y-flip coordinate system"}
+{"fact_id": "f062", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "comprehension debt copy-paste"}
+{"fact_id": "f063", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "note voice authentic personal"}
+{"fact_id": "f068", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "LLM CPU fallback inference"}
+{"fact_id": "f070", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "unitypackage README credits license"}
+{"fact_id": "f072", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "cross-validation held-out set"}
+{"fact_id": "f075", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "custom parser JSON YAML"}
+{"fact_id": "f079", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "legacy rewrite vs debug decision"}
+{"fact_id": "f085", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "exact dedup MD5 hashing"}
+{"fact_id": "f089", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "defend approach with arguments"}
+{"fact_id": "f096", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "mental docs three weeks later"}
+{"fact_id": "f097", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "wrap library vs fork upstream"}
+{"fact_id": "f098", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "OSC message address arguments"}
+{"fact_id": "f099", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "frametime ms FPS spikes"}
+{"fact_id": "f101", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "tokens per second GPU CPU"}
+{"fact_id": "f105", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "franglais Quebecois code-switch"}
+{"fact_id": "f107", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "build from scratch learning"}
+{"fact_id": "f108", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "YAML frontmatter metadata tags"}
+{"fact_id": "f111", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "tested hypotheses debug loop"}
+{"fact_id": "f116", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Git Bash vs PowerShell"}
+{"fact_id": "f122", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Google searches learning inevitable"}
+{"fact_id": "f129", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Gradle build cache compile"}
+{"fact_id": "f132", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "grammar design before coding"}
+{"fact_id": "f139", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "hardcoding to config transition"}
+{"fact_id": "f145", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "hot path recent files analysis"}
+{"fact_id": "f146", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "hot reload Vite Node"}
+{"fact_id": "f147", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Arrow hot reload ClassLoader"}
+{"fact_id": "f151", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "hybrid retrieval BM25 dense"}
+{"fact_id": "f155", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "OSC VRChat framerate impact"}
+{"fact_id": "f157", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "inbox triage atomic notes weekly"}
+{"fact_id": "f164", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "selective cache invalidation"}
+{"fact_id": "f165", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "isolate OS driver library bug"}
+{"fact_id": "f167", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "concrete bug durable learning"}
+{"fact_id": "f175", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "JSONL streaming ML standard"}
+{"fact_id": "f178", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "URL slug kebab-case"}
+{"fact_id": "f180", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "AAC design constraints non-verbal"}
+{"fact_id": "f183", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "self-deprecating comfort honest"}
+{"fact_id": "f188", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "interpreter lexer parser evaluator"}
+{"fact_id": "f194", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "train test leakage lab metrics"}
+{"fact_id": "f195", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "assumptions debug rabbit holes"}
+{"fact_id": "f205", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "ping connection indicator backend"}
+{"fact_id": "f217", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "useful logs what where state"}
+{"fact_id": "f218", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "split metadata seed date log"}
+{"fact_id": "f227", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "max_tokens concise verbose"}
+{"fact_id": "f228", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "memory bandwidth bottleneck"}
+{"fact_id": "f229", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Unity menu apostrophe punctuation"}
+{"fact_id": "f230", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "tech choices real problem"}
+{"fact_id": "f236", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "C# benchmark JIT warm-up"}
+{"fact_id": "f238", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "MinHash LSH fuzzy dedup"}
+{"fact_id": "f247", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Arrow picocli CLI help"}
+{"fact_id": "f249", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "JavaScript pixel loop frametime"}
+{"fact_id": "f254", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "port 3000 8080 9000"}
+{"fact_id": "f258", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "blacklist world IDs bypass"}
+{"fact_id": "f259", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Obsidian plain text vendor lock-in"}
+{"fact_id": "f261", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "PR review context approach"}
+{"fact_id": "f264", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "passage query e5 embedding prefix"}
+{"fact_id": "f273", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "progressive summarization highlight"}
+{"fact_id": "f274", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "prompt injection user content"}
+{"fact_id": "f275", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "BFS DFS invalidation graph"}
+{"fact_id": "f276", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "train val test split ratio"}
+{"fact_id": "f299", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "RDNA4 wave32 wave64 occupancy"}
+{"fact_id": "f300", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "security cache revalidate rules"}
+{"fact_id": "f301", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "reasoning tokens budget margin"}
+{"fact_id": "f304", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "active recall vs rereading"}
+{"fact_id": "f310", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "render pipeline stages bottleneck"}
+{"fact_id": "f311", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "RenderDoc GPU profiler draw calls"}
+{"fact_id": "f314", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Arrow 3 node replication"}
+{"fact_id": "f318", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "API JSON error objects"}
+{"fact_id": "f327", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "AAC user trust friction bug"}
+{"fact_id": "f342", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "unitypackage version filename Gumroad"}
+{"fact_id": "f345", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Arrow Jackson Kryo serialization"}
+{"fact_id": "f360", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "shuffle temporal order bias"}
+{"fact_id": "f364", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "personal site minimalist final"}
+{"fact_id": "f368", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Arrow SLF4J Logback logging"}
+{"fact_id": "f375", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "spaced repetition Obsidian plugin"}
+{"fact_id": "f379", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Stack Overflow docs complementary"}
+{"fact_id": "f387", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "stratified split imbalanced class"}
+{"fact_id": "f388", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "JSONL streaming large RAM"}
+{"fact_id": "f389", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "C# string concat GC allocation"}
+{"fact_id": "f390", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "cache misses hot data locality"}
+{"fact_id": "f397", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "async sync pipeline UI blocking"}
+{"fact_id": "f406", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "temperature prompt balance together"}
+{"fact_id": "f407", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "franglais technical terms English"}
+{"fact_id": "f434", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "OSC UDP packet drop silent"}
+{"fact_id": "f450", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "Ollama update Linux script"}
+{"fact_id": "f451", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "custom-lang", "text": "health endpoint cron ping"}
+{"fact_id": "f001", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "best projects born from boredom no plan"}
+{"fact_id": "f004", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "branch prefixes feature hotfix chore"}
+{"fact_id": "f006", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "EmilsWork naming EW eww namespace title"}
+{"fact_id": "f022", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "cache hit rate below 70% too aggressive"}
+{"fact_id": "f027", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "putImageData manual pixel slow but teaches"}
+{"fact_id": "f028", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "capture everything PKM trap noise"}
+{"fact_id": "f030", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "think step by step chain of thought non-reasoning"}
+{"fact_id": "f034", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Arrow wrap checked exceptions ArrowException"}
+{"fact_id": "f035", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Ollama model VRAM fallback to CPU"}
+{"fact_id": "f041", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "sugarcoat code review false security"}
+{"fact_id": "f051", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Arrow config base YAML env var override"}
+{"fact_id": "f052", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Arrow consistent hashing virtual ring reshuffle"}
+{"fact_id": "f053", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "atomic notes new tech consolidate learning"}
+{"fact_id": "f058", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "API route pattern emilswork tool action"}
+{"fact_id": "f061", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "canvas 0,0 top-left Y down flip bug"}
+{"fact_id": "f062", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "copy paste code comprehension debt"}
+{"fact_id": "f063", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "notes never corporate or AI tone"}
+{"fact_id": "f068", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "LLM on CPU painful but works fallback"}
+{"fact_id": "f070", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "README unitypackage credits license terms"}
+{"fact_id": "f072", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "cross-validation vs single held-out honest"}
+{"fact_id": "f075", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "custom parser rabbit hole JSON YAML cover 95%"}
+{"fact_id": "f079", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "rewrite vs keep debugging legacy code"}
+{"fact_id": "f085", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "exact dedup hash MD5 SHA1 before split"}
+{"fact_id": "f089", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "disagree bad approach defend with arguments"}
+{"fact_id": "f096", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "documenting in head fine now bad in three weeks"}
+{"fact_id": "f097", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "wrap vs fork library upstream updates"}
+{"fact_id": "f098", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "OSC message address path typed args format"}
+{"fact_id": "f099", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "frametime ms more honest than FPS"}
+{"fact_id": "f101", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "tokens per second proxy GPU active local inference"}
+{"fact_id": "f105", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "franglais Quebecois identity not lack of vocab"}
+{"fact_id": "f107", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "build from scratch no libs learn abstractions"}
+{"fact_id": "f108", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "YAML frontmatter note metadata tags"}
+{"fact_id": "f111", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "track tested hypotheses avoid retesting debug"}
+{"fact_id": "f116", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Git Bash over PowerShell for dev commands"}
+{"fact_id": "f122", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "learning means countless Google searches"}
+{"fact_id": "f129", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Gradle build cache Arrow halved rebuild"}
+{"fact_id": "f132", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "define grammar on paper before coding parser"}
+{"fact_id": "f139", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "hardcode until value in two places then config"}
+{"fact_id": "f145", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "prioritize hot path recently modified files"}
+{"fact_id": "f146", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "hot reload Vite Node watch dev server"}
+{"fact_id": "f147", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Arrow no schema hot reload Java ClassLoader"}
+{"fact_id": "f151", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "hybrid retrieval BM25 plus dense"}
+{"fact_id": "f155", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "OSC overhead VRChat framerate negligible loopback"}
+{"fact_id": "f157", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "inbox triage fleeting notes weekly process"}
+{"fact_id": "f164", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "invalidate only affected cache entries not clear all"}
+{"fact_id": "f165", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "check OS driver library before debugging own code"}
+{"fact_id": "f167", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "learning sticks from crashing into a bug"}
+{"fact_id": "f175", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "JSONL one line per example ML standard"}
+{"fact_id": "f178", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "URL slug kebab-case hyphens"}
+{"fact_id": "f180", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "non-verbal AAC accessibility design constraints devs never hit"}
+{"fact_id": "f183", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "self-deprecating phrases sign of comfort not insecurity"}
+{"fact_id": "f188", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "tree-walking interpreter lexer parser evaluator"}
+{"fact_id": "f194", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "train test leakage great lab bad prod"}
+{"fact_id": "f195", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "write assumptions down avoid rabbit holes"}
+{"fact_id": "f205", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "ping at startup connection indicator backend"}
+{"fact_id": "f217", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "good log what where and state not thousand logs"}
+{"fact_id": "f218", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "log seed split date sizes metadata reproduce"}
+{"fact_id": "f227", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "set max_tokens forces concise output"}
+{"fact_id": "f228", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "memory bandwidth bottleneck CPU GPU idle"}
+{"fact_id": "f229", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Unity menu path Emil's Tools apostrophe"}
+{"fact_id": "f230", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "don't switch frameworks for hype cycle"}
+{"fact_id": "f236", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "C# benchmark warm-up rounds JIT"}
+{"fact_id": "f238", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "MinHash LSH fuzzy dedup near duplicates"}
+{"fact_id": "f247", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Arrow CLI picocli auto help and completion"}
+{"fact_id": "f249", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "per-pixel JS loop frametime ceiling"}
+{"fact_id": "f254", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "standard ports 3000 8080 9000 OSC from env"}
+{"fact_id": "f258", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "blacklist world IDs rejected not scalable"}
+{"fact_id": "f259", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Obsidian local plain-text markdown no lock-in"}
+{"fact_id": "f261", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "good PR review beyond compiles context edge cases"}
+{"fact_id": "f264", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "passage prefix chunks e5 embedding"}
+{"fact_id": "f273", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "progressive summarization highlight layers Forte"}
+{"fact_id": "f274", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "prompt injection sanitize user content"}
+{"fact_id": "f275", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "BFS vs DFS invalidation dependency graph"}
+{"fact_id": "f276", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "80/10/10 vs 70/15/15 split small data"}
+{"fact_id": "f299", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "RDNA4 wave32 wave64 occupancy registers"}
+{"fact_id": "f300", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "security file cache miss reapply rules"}
+{"fact_id": "f301", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "reasoning token budget diminishing returns cost"}
+{"fact_id": "f304", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "active recall beats rereading notes"}
+{"fact_id": "f310", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "render pipeline stages vertex raster fragment merger"}
+{"fact_id": "f311", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "RenderDoc vs Unity Profiler draw calls GPU"}
+{"fact_id": "f314", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Arrow replicate 3 nodes default"}
+{"fact_id": "f318", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "API errors return JSON not HTML page"}
+{"fact_id": "f327", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "AAC users trust broken by tiny friction or bug"}
+{"fact_id": "f342", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "unitypackage version in filename Gumroad"}
+{"fact_id": "f345", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Arrow Jackson vs Kryo serialization readability"}
+{"fact_id": "f360", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "shuffle before split ordered data"}
+{"fact_id": "f364", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "personal site minimalist final iteration"}
+{"fact_id": "f368", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "Arrow logging SLF4J Logback backend"}
+{"fact_id": "f375", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "spaced repetition Obsidian plugin atomic notes"}
+{"fact_id": "f379", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "docs vs Stack Overflow what vs why"}
+{"fact_id": "f387", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "stratified split class proportion imbalanced"}
+{"fact_id": "f388", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "stream JSONL line by line dataset not fit RAM"}
+{"fact_id": "f389", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "C# string concat heap GC hot loop"}
+{"fact_id": "f390", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "group hot data in struct cache misses"}
+{"fact_id": "f397", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "sync vs async pipeline debug UI blocking"}
+{"fact_id": "f406", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "higher temperature needs more precise prompts"}
+{"fact_id": "f407", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "franglais keep lazy rebuild frametime in English"}
+{"fact_id": "f434", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "OSC UDP packets drop silently VRChat"}
+{"fact_id": "f450", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "update Ollama Linux curl install script"}
+{"fact_id": "f451", "author": "opus", "model_id": "claude-opus-4-8", "condition": "custom-lang", "text": "cron ping health endpoint every 5 min"}
+{"fact_id": "f001", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "best projects born out of boredom"}
+{"fact_id": "f004", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "branch prefix feature hotfix chore convention"}
+{"fact_id": "f006", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "EmilsWork window title naming convention"}
+{"fact_id": "f022", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "cache hit rate threshold 70%"}
+{"fact_id": "f027", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "putImageData manual pixel manipulation perf"}
+{"fact_id": "f028", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "capture everything PKM trap noise"}
+{"fact_id": "f030", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "think step by step trigger chain of thought"}
+{"fact_id": "f034", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Arrow ArrowException wraps checked exceptions"}
+{"fact_id": "f035", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Ollama model choice VRAM limit fallback CPU"}
+{"fact_id": "f041", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "code review sparing feelings false security"}
+{"fact_id": "f051", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Arrow config YAML env override"}
+{"fact_id": "f052", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Arrow consistent hashing ring nodes"}
+{"fact_id": "f053", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "atomic notes unfamiliar tech consolidate learning"}
+{"fact_id": "f058", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Emil API route pattern emilswork tool action"}
+{"fact_id": "f061", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "canvas Y axis flipped top-left bug"}
+{"fact_id": "f062", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "copy paste without understanding comprehension debt"}
+{"fact_id": "f063", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "notes should not sound corporate AI-generated"}
+{"fact_id": "f068", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "CPU LLM inference slow but works fallback"}
+{"fact_id": "f070", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "README credits license unitypackage distribution"}
+{"fact_id": "f072", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "cross-validation vs single holdout when little data"}
+{"fact_id": "f075", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "custom parser rabbit hole use JSON YAML instead"}
+{"fact_id": "f079", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "rewrite vs debug legacy code decision"}
+{"fact_id": "f085", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "exact dedup MD5 SHA1 hash before split"}
+{"fact_id": "f089", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Emil bad approach say so defend"}
+{"fact_id": "f096", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "documenting in your head bad idea"}
+{"fact_id": "f097", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "wrap library vs fork tradeoff"}
+{"fact_id": "f098", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "OSC message format address path avatar parameters"}
+{"fact_id": "f099", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "frametime ms more honest than FPS"}
+{"fact_id": "f101", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "tokens per second GPU active proxy"}
+{"fact_id": "f105", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "franglais notes Quebecois identity not vocab gap"}
+{"fact_id": "f107", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "build from scratch no libraries learning"}
+{"fact_id": "f108", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "YAML frontmatter note metadata tags"}
+{"fact_id": "f111", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "note already tested hypotheses debug loop"}
+{"fact_id": "f116", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "why Git Bash over PowerShell"}
+{"fact_id": "f122", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "learning process countless Google searches normal"}
+{"fact_id": "f129", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Gradle build cache rebuild time Arrow"}
+{"fact_id": "f132", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "define grammar before coding custom language"}
+{"fact_id": "f139", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "hardcode then data-driven when duplicated"}
+{"fact_id": "f145", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "hot path recently modified files prioritize"}
+{"fact_id": "f146", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "hot reload Vite Node watch mode"}
+{"fact_id": "f147", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Arrow no hot reload schemas ClassLoader"}
+{"fact_id": "f151", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "hybrid retrieval BM25 plus dense why"}
+{"fact_id": "f155", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "OSC overhead VRChat framerate negligible"}
+{"fact_id": "f157", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "inbox triage fleeting notes weekly process"}
+{"fact_id": "f164", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "cache invalidate only affected entries"}
+{"fact_id": "f165", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "check OS driver library before debugging own code"}
+{"fact_id": "f167", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "durable learning from crashing into bugs"}
+{"fact_id": "f175", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "JSONL format standard ML streaming"}
+{"fact_id": "f178", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "URL slug kebab-case convention"}
+{"fact_id": "f180", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "AAC accessibility constraints non-verbal"}
+{"fact_id": "f183", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "self-deprecating phrases knowing nothing beast meaning"}
+{"fact_id": "f188", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "tree-walking interpreter stages lexer parser evaluator"}
+{"fact_id": "f194", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "train test leakage definition"}
+{"fact_id": "f195", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "rabbit holes unchecked assumption write down"}
+{"fact_id": "f205", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "EmilsWork ping startup connection indicator"}
+{"fact_id": "f217", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "good logs what where state vs noisy logs"}
+{"fact_id": "f218", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "log seed split date metadata file reproducibility"}
+{"fact_id": "f227", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "max_tokens forces concise output"}
+{"fact_id": "f228", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "memory bandwidth bottleneck hidden from profiler"}
+{"fact_id": "f229", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Unity menu path apostrophe Emil's Tools"}
+{"fact_id": "f230", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Emil no hype-driven framework switching"}
+{"fact_id": "f236", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "C# benchmark warm-up JIT gotcha"}
+{"fact_id": "f238", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "fuzzy dedup MinHash LSH near duplicates"}
+{"fact_id": "f247", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Arrow CLI picocli help autogen"}
+{"fact_id": "f249", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "pure JS pixel loop frametime ceiling"}
+{"fact_id": "f254", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Emil standard ports 3000 8080 9000 env"}
+{"fact_id": "f258", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "why blacklist world IDs rejected"}
+{"fact_id": "f259", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Obsidian local markdown no lock-in why"}
+{"fact_id": "f261", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "good PR review more than compiles"}
+{"fact_id": "f264", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "e5 passage prefix vs query prefix embedding"}
+{"fact_id": "f273", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Forte progressive summarization layers"}
+{"fact_id": "f274", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "prompt injection unsanitized user content warning"}
+{"fact_id": "f275", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "BFS vs DFS invalidation dependency graph"}
+{"fact_id": "f276", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "80/10/10 vs 70/15/15 split standard"}
+{"fact_id": "f299", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "RDNA4 wave32 vs wave64 occupancy"}
+{"fact_id": "f300", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "security cache miss full reapply rule"}
+{"fact_id": "f301", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "reasoning token budget diminishing returns"}
+{"fact_id": "f304", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "active recall vs rereading notes retention"}
+{"fact_id": "f310", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "render pipeline stages vertex rasterization fragment"}
+{"fact_id": "f311", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "RenderDoc vs Unity Profiler frame capture"}
+{"fact_id": "f314", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Arrow replication factor 3 nodes default"}
+{"fact_id": "f318", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "API error JSON never HTML"}
+{"fact_id": "f327", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "AAC users trust bug friction"}
+{"fact_id": "f342", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "unitypackage filename version Gumroad tracking"}
+{"fact_id": "f345", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Arrow Jackson vs Kryo serialization why"}
+{"fact_id": "f360", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "shuffle before split natural order data bias"}
+{"fact_id": "f364", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "personal site minimalist final iteration"}
+{"fact_id": "f368", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Arrow SLF4J Logback logging"}
+{"fact_id": "f375", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Obsidian spaced repetition plugin scheduling"}
+{"fact_id": "f379", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "Stack Overflow vs docs when to use"}
+{"fact_id": "f387", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "stratified split imbalanced classes"}
+{"fact_id": "f388", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "stream JSONL line by line big dataset no RAM"}
+{"fact_id": "f389", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "C# string concat GC allocation hot loop"}
+{"fact_id": "f390", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "data locality cache misses struct grouping"}
+{"fact_id": "f397", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "sync vs async pipeline when needed"}
+{"fact_id": "f406", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "temperature and prompt clarity scale together"}
+{"fact_id": "f407", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "franglais notes keep English tech terms"}
+{"fact_id": "f434", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "OSC over UDP messages drop silently"}
+{"fact_id": "f450", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "update Ollama Linux curl script keeps models"}
+{"fact_id": "f451", "author": "sonnet", "model_id": "claude-sonnet-5", "condition": "custom-lang", "text": "cron health check ping every 5 min alert"}
 {"fact_id": "f001", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "default", "text": "Emil best projects boredom curiosity"}
 {"fact_id": "f004", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "default", "text": "branch prefixes feature hotfix chore"}
 {"fact_id": "f006", "author": "haiku", "model_id": "claude-haiku-4-5-20251001", "condition": "default", "text": "EditorWindow title naming convention EW"}

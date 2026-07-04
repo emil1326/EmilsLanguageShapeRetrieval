@@ -94,21 +94,21 @@ authors = sorted({n["author"] for n in notes})
 conditions = sorted({n.get("condition", "default") for n in notes}) or ["default"]
 
 def build_records(e5):
-    """Record table keyed (note_author, condition, qsrc, fact) -> ranks. qsrc examples:
-    'model:opus' (same-condition model query), 'human:recall', 'human:prompt'."""
-    # precompute query embeddings once (unique text -> emb)
+    """Record table keyed (note_author, note_condition, qsrc, fact) -> ranks.
+    Every query is evaluated against EVERY note-condition corpus (enables cross-condition
+    style-alignment). qsrc: 'model:{author}:{query_condition}', 'human:recall', 'human:prompt'."""
     q_texts = sorted({q["text"] for q in mqs} | {q["text"] for q in hqs})
     qemb = dict(zip(q_texts, e5.encode(["query: " + t for t in q_texts],
                                        normalize_embeddings=True, batch_size=64))) if q_texts else {}
-    # model queries indexed by (author, condition, fact); human by (variant, fact)
     mq = {(q["author"], q.get("condition", "default"), q["fact_id"]): q["text"] for q in mqs}
+    q_conditions = sorted({q.get("condition", "default") for q in mqs})
     hq = {}
     for q in hqs: hq.setdefault(q["fact_id"], {})[q["variant"]] = q["text"]
 
     records = {}
-    for C in conditions:
+    for Cnote in conditions:
         notes_by = {a: {n["fact_id"]: n["text"] for n in notes
-                        if n["author"] == a and n.get("condition", "default") == C and kept(n["fact_id"], a, C)}
+                        if n["author"] == a and n.get("condition", "default") == Cnote and kept(n["fact_id"], a, Cnote)}
                     for a in authors}
         for A in authors:
             A_facts = [f for f in fact_ids if f in notes_by[A]]
@@ -119,12 +119,12 @@ def build_records(e5):
             demb = e5.encode(["passage: " + t for t in docs], normalize_embeddings=True, batch_size=64)
             def put(qsrc, f, text):
                 if text is None or f not in pos: return
-                e5r = rank_of(demb @ qemb[text], pos[f])
-                bmr = rank_of(bm.scores(tok(text)), pos[f])
-                records[(A, C, qsrc, f)] = {"e5": e5r, "bm25": bmr, "qlen": len(tok(text))}
-            for B in authors:                       # same-condition model queries
-                for f in A_facts: put(f"model:{B}", f, mq.get((B, C, f)))
-            for f in A_facts:                        # human queries (condition-agnostic)
+                records[(A, Cnote, qsrc, f)] = {"e5": rank_of(demb @ qemb[text], pos[f]),
+                                                "bm25": rank_of(bm.scores(tok(text)), pos[f]), "qlen": len(tok(text))}
+            for B in authors:
+                for Cq in q_conditions:
+                    for f in A_facts: put(f"model:{B}:{Cq}", f, mq.get((B, Cq, f)))
+            for f in A_facts:
                 for v, text in hq.get(f, {}).items(): put(f"human:{v}", f, text)
     return records, qemb
 
@@ -134,44 +134,60 @@ def gap_ci(per_fact, K):
     return None  # placeholder, analyses build their own pairs
 
 def analyze_model_shape(records, C, K):
-    """(A) self vs other-model within condition C; e5 gap, bm25 gap, residual."""
+    """(A) self vs other-model within condition C (query cond == note cond == C)."""
     na = sorted({a for (a, c, q, f) in records if c == C})
     facts = sorted({f for (a, c, q, f) in records if c == C})
-    def pairs(metric):
-        out = []
-        for f in facts:
-            selfs, others = [], []
-            for A in na:
-                s = records.get((A, C, f"model:{A}", f))
-                if s: selfs.append(hit(s[metric], K))
-                ov = [records[(A, C, f"model:{B}", f)][metric] for B in na
-                      if B != A and (A, C, f"model:{B}", f) in records]
-                if ov: others.append(np.mean([hit(r, K) for r in ov]))
-            if selfs and others: out.append((np.mean(selfs), np.mean(others)))
-        return out
-    e5p, bmp = pairs("e5"), pairs("bm25")
-    g = lambda p: np.mean([a - b for a, b in p]) if p else float("nan")
-    # residual on matched facts
     def keyed(metric):
         d = {}
         for f in facts:
             selfs, others = [], []
             for A in na:
-                s = records.get((A, C, f"model:{A}", f))
+                s = records.get((A, C, f"model:{A}:{C}", f))
                 if s: selfs.append(hit(s[metric], K))
-                ov = [records[(A, C, f"model:{B}", f)][metric] for B in na
-                      if B != A and (A, C, f"model:{B}", f) in records]
+                ov = [records[(A, C, f"model:{B}:{C}", f)][metric] for B in na
+                      if B != A and (A, C, f"model:{B}:{C}", f) in records]
                 if ov: others.append(np.mean([hit(r, K) for r in ov]))
-            if selfs and others: d[f] = np.mean(selfs) - np.mean(others)
+            if selfs and others: d[f] = (np.mean(selfs), np.mean(others))
         return d
     e5k, bmk = keyed("e5"), keyed("bm25")
-    resp = [(e5k[f], bmk[f]) for f in facts if f in e5k and f in bmk]
+    e5p = list(e5k.values()); bmp = list(bmk.values())
+    g = lambda p: np.mean([a - b for a, b in p]) if p else float("nan")
+    resp = [((e5k[f][0] - e5k[f][1]), (bmk[f][0] - bmk[f][1])) for f in facts if f in e5k and f in bmk]
     return {
         "self": float(np.mean([a for a, b in e5p])) if e5p else None,
         "other": float(np.mean([b for a, b in e5p])) if e5p else None,
         "e5_gap": boot_ci(e5p, g), "bm25_gap": boot_ci(bmp, g),
         "residual": boot_ci(resp, lambda p: np.mean([a - b for a, b in p])),
     }
+
+def analyze_style_alignment(records, K):
+    """(D) autonomous proxy for the alignment hypothesis, using MODEL queries.
+    For self-author A and query condition Cq: does A's Cq-query retrieve A's Cq-note
+    (style-matched corpus) better than A's OTHER-condition note (style-mismatched)?
+    residual over BM25. One result per query condition."""
+    na = sorted(authors)
+    cset = sorted({c for (a, c, q, f) in records})
+    if len(cset) < 2: return None
+    out = {}
+    for Cq in cset:
+        others = [c for c in cset if c != Cq]
+        def keyed(metric):
+            d = {}
+            for f in fact_ids:
+                deltas = []
+                for A in na:
+                    m = records.get((A, Cq, f"model:{A}:{Cq}", f))                 # matched-style note
+                    mm = [records[(A, Co, f"model:{A}:{Cq}", f)] for Co in others   # mismatched-style note
+                          if (A, Co, f"model:{A}:{Cq}", f) in records]
+                    if m and mm: deltas.append(hit(m[metric], K) - np.mean([hit(x[metric], K) for x in mm]))
+                if deltas: d[f] = np.mean(deltas)
+            return d
+        e5k, bmk = keyed("e5"), keyed("bm25")
+        resp = [(e5k[f], bmk[f]) for f in fact_ids if f in e5k and f in bmk]
+        out[Cq] = {"e5_align": boot_ci(list(e5k.values()), lambda p: np.mean(p)),
+                   "bm25_align": boot_ci(list(bmk.values()), lambda p: np.mean(p)),
+                   "residual": boot_ci(resp, lambda p: np.mean([a - b for a, b in p])), "n": len(resp)}
+    return out
 
 def analyze_customlang_alignment(records, K, base="default", styled="custom-lang"):
     """(B) does a human query retrieve the author's STYLED note better than its DEFAULT note?
@@ -261,6 +277,18 @@ if __name__ == "__main__":
                 print(f"          e5 gap   {fmt(a['e5_gap'])}")
                 print(f"          bm25 gap {fmt(a['bm25_gap'])}")
                 print(f"          RESIDUAL {fmt(a['residual'])}   <- the shape claim")
+
+    if len(conditions) > 1:
+        print(f"\n=== (D) STYLE ALIGNMENT proxy (MODEL query: does a style-X query find the style-X note"
+              f" better than the style-Y note?) ===")
+        for K in (1, 10):
+            sa = analyze_style_alignment(records, K)
+            summary[f"style_alignment|hit@{K}"] = sa
+            if sa:
+                for Cq in sorted(sa):
+                    s = sa[Cq]
+                    print(f"  HIT@{K} [{Cq} query]: e5 align {fmt(s['e5_align'])}  bm25 align {fmt(s['bm25_align'])}")
+                    print(f"                    RESIDUAL {fmt(s['residual'])}   <- style-match beyond lexical (n={s['n']})")
 
     if "custom-lang" in conditions:
         print(f"\n=== (B) CUSTOM-LANG ALIGNMENT (human query: default-note vs custom-lang-note) ===")
