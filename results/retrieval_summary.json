@@ -1,0 +1,189 @@
+{
+  "authors": [
+    "haiku",
+    "opus",
+    "sonnet"
+  ],
+  "conditions": [
+    "custom-lang",
+    "default"
+  ],
+  "n_facts": 480,
+  "query_divergence": {
+    "n_facts": 100,
+    "mean_e5_cos": 0.9525961577892303,
+    "mean_jaccard": 0.5552258667258667
+  },
+  "model_shape|custom-lang|hit@1": {
+    "self": null,
+    "other": null,
+    "e5_gap": {
+      "point": null,
+      "lo": null,
+      "hi": null,
+      "n": 0
+    },
+    "bm25_gap": {
+      "point": null,
+      "lo": null,
+      "hi": null,
+      "n": 0
+    },
+    "residual": {
+      "point": null,
+      "lo": null,
+      "hi": null,
+      "n": 0
+    }
+  },
+  "model_shape|custom-lang|hit@10": {
+    "self": null,
+    "other": null,
+    "e5_gap": {
+      "point": null,
+      "lo": null,
+      "hi": null,
+      "n": 0
+    },
+    "bm25_gap": {
+      "point": null,
+      "lo": null,
+      "hi": null,
+      "n": 0
+    },
+    "residual": {
+      "point": null,
+      "lo": null,
+      "hi": null,
+      "n": 0
+    }
+  },
+  "model_shape|default|hit@1": {
+    "self": 0.9933333333333334,
+    "other": 0.995,
+    "e5_gap": {
+      "point": -0.0016666666666666685,
+      "lo": -0.011666666666666669,
+      "hi": 0.006666666666666665,
+      "n": 100
+    },
+    "bm25_gap": {
+      "point": 0.0033333333333333314,
+      "lo": -0.003333333333333335,
+      "hi": 0.009999999999999998,
+      "n": 100
+    },
+    "residual": {
+      "point": -0.005,
+      "lo": -0.016666666666666666,
+      "hi": 0.005000000000000001,
+      "n": 100
+    }
+  },
+  "model_shape|default|hit@10": {
+    "self": 1.0,
+    "other": 1.0,
+    "e5_gap": {
+      "point": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 100
+    },
+    "bm25_gap": {
+      "point": 0.0016666666666666663,
+      "lo": 0.0,
+      "hi": 0.004999999999999999,
+      "n": 100
+    },
+    "residual": {
+      "point": -0.0016666666666666663,
+      "lo": -0.004999999999999999,
+      "hi": 0.0,
+      "n": 100
+    }
+  },
+  "customlang_alignment|hit@1": {
+    "recall": {
+      "e5_alignment": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "bm25_alignment": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "residual": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      }
+    },
+    "prompt": {
+      "e5_alignment": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "bm25_alignment": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "residual": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      }
+    }
+  },
+  "customlang_alignment|hit@10": {
+    "recall": {
+      "e5_alignment": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "bm25_alignment": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "residual": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      }
+    },
+    "prompt": {
+      "e5_alignment": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "bm25_alignment": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      },
+      "residual": {
+        "point": null,
+        "lo": null,
+        "hi": null,
+        "n": 0
+      }
+    }
+  }
+}
