@@ -68,7 +68,8 @@ for r in model_queries: queries_by.setdefault(r["author"], {})[r["fact_id"]] = r
 AUTH = [a for a in ["human", "opus", "sonnet", "haiku"] if a in notes_by and a in queries_by]
 
 def run(e5):
-    dist = jl(os.path.join(PUB, "distractors.jsonl")); dtext=[d["passage"] for d in dist]; dtok=[tok(t) for t in dtext]
+    dist = jl(os.path.join(PUB, "hard_negatives.jsonl")) + jl(os.path.join(PUB, "distractors.jsonl"))
+    dtext=[d["passage"] for d in dist]; dtok=[tok(t) for t in dtext]
     demb = e5.encode(["passage: "+t for t in dtext], normalize_embeddings=True, batch_size=64) if dtext else np.zeros((0,384))
     qtexts = sorted({t for B in AUTH for t in queries_by[B].values()})
     qemb = dict(zip(qtexts, e5.encode(["query: "+t for t in qtexts], normalize_embeddings=True, batch_size=64)))

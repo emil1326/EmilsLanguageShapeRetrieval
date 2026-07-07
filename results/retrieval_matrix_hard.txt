@@ -1,0 +1,33 @@
+
+authors: ['human', 'opus', 'sonnet', 'haiku']   facts: 150   (rows = query-author, cols = note-author)
+
+=== HIT@1 ===
+  q\note       human     opus   sonnet    haiku
+    human      0.887    0.887    0.879    0.864
+     opus      0.967    0.967    0.960    0.959
+   sonnet      0.973    0.980    0.973    0.966
+    haiku      0.933    0.947    0.933    0.946
+
+=== MRR ===
+  q\note       human     opus   sonnet    haiku
+    human      0.923    0.926    0.919    0.907
+     opus      0.976    0.979    0.974    0.969
+   sonnet      0.981    0.990    0.987    0.979
+    haiku      0.954    0.965    0.958    0.964
+
+=== HIT@1 (BM25) ===
+  q\note       human     opus   sonnet    haiku
+    human      0.753    0.660    0.624    0.612
+     opus      0.920    0.873    0.859    0.830
+   sonnet      0.880    0.827    0.745    0.762
+    haiku      0.887    0.873    0.859    0.864
+
+=== model-note diagonal (own query) vs ... (HIT@1 and MRR; gap = self - other) ===
+  [e5 HIT@1]  self-vs-HUMAN +0.084 [+0.049, +0.122] (n=150)   self-vs-other-model +0.004 [-0.002, +0.012]
+  [e5 MRR]  self-vs-HUMAN +0.059 [+0.033, +0.088] (n=150)   self-vs-other-model +0.004 [-0.000, +0.009]
+  [bm25 HIT@1]  self-vs-HUMAN +0.196 [+0.129, +0.262] (n=150)   self-vs-other-model -0.009 [-0.034, +0.014]
+  [bm25 MRR]  self-vs-HUMAN +0.171 [+0.115, +0.228] (n=150)   self-vs-other-model -0.007 [-0.026, +0.011]
+  [HIT@1] self-vs-human RESIDUAL (e5 gap - bm25 gap) -0.111 [-0.182, -0.042] (n=150)  <- shape beyond lexical/informativeness
+  [HIT@5] self-vs-human RESIDUAL (e5 gap - bm25 gap) -0.130 [-0.186, -0.074] (n=150)  <- shape beyond lexical/informativeness
+
+saved -> results/retrieval_matrix.json
