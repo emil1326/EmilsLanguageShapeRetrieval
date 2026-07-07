@@ -123,6 +123,19 @@ if __name__ == "__main__":
     rec = run(e5)
     print(f"\nnote-authors: {authors}   facts: {len(fact_ids)}")
     out = {}
+    # MRR-based human-note advantage (uses full rank -> more headroom than HIT@1 near ceiling)
+    models = [a for a in authors if a != "human"]
+    e5rr, bmrr = [], []
+    for f in fact_ids:
+        if ("human", f) in rec and all((m, f) in rec for m in models):
+            e5rr.append(1.0/rec[("human", f)]["e5"] - np.mean([1.0/rec[(m, f)]["e5"] for m in models]))
+            bmrr.append(1.0/rec[("human", f)]["bm25"] - np.mean([1.0/rec[(m, f)]["bm25"] for m in models]))
+    mrr = {"e5_human_adv": boot_ci(e5rr, np.mean), "bm25_human_adv": boot_ci(bmrr, np.mean),
+           "residual": boot_ci(list(zip(e5rr, bmrr)), lambda v: np.mean([a-b for a, b in v]))}
+    out["mrr"] = mrr
+    print(f"\n=== MRR (rank-based, full headroom) ===")
+    print(f"  human-note advantage:  e5 {fmt(mrr['e5_human_adv'])}   bm25 {fmt(mrr['bm25_human_adv'])}")
+    print(f"                         RESIDUAL {fmt(mrr['residual'])}")
     for K in (1, 5, 10):
         s = summarize(rec, K); out[f"hit@{K}"] = s
         print(f"\n=== HIT@{K} ===")

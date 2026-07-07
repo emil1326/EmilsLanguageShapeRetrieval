@@ -2,7 +2,7 @@
 
 *A model that writes a note and later asks for it back seems to find it more easily than a different model asking for the same thing. This paper tests whether that is real, and if so, what it is made of.*
 
-**Status: living draft, staged pilot done.** Sections 1–5 are the pre-data framing; §6 now carries the corrected method and the 100-fact pilot results (§6.0 is the audit that reshaped the design). The model self-retrieval arm is settled (a *degenerate* null — §6.2); the headline has been reframed to user-style alignment measured with human queries (§6.4) and awaits that query set. Every result carries a bootstrap CI; provisional text is marked *(pending)*.
+**Status: living draft, first real result in.** Sections 1–5 are the pre-data framing; §6 carries the corrected method (§6.0, the audit) and results. Two things are settled: the model self-retrieval arm is a *degenerate* null (§6.2, model queries can't probe it), and a real-human-query test on public data (§6.5) finds **no semantic preference for human- over AI-authored notes of identical content, beyond lexical overlap**. One thing is **still open** and is the actual headline: whether a note in a person's *own voice* retrieves *their own* queries better (§6.6, style-alignment) — untested, needs paired same-author query+note. Every result carries a bootstrap CI; provisional text is marked *(pending)*.
 
 ---
 
@@ -105,9 +105,21 @@ Regenerating the model queries *in the user's style* and testing whether a style
 
 Everything above points to one instrument: a **human** query-author. Human queries are symptom-side, low in content-overlap, and in a genuinely different (and, here, franglais) shape — the pilot's own numbers put them near ~0.6 HIT@1, not ~0.99, i.e. real headroom. The reframed, preregistered headline: **does the user's real query retrieve the style-matched (`custom-lang`) note better than the plain (`default`) note, beyond BM25?** — the controlled form of the original observation, and the one arm the model side cannot stand in for. The analysis is built and validated on synthetic input; it awaits the human query set.
 
-### 6.5+ Decomposition, migration, shape cards *(pending)*
+### 6.5 Authorship, with real human queries (public data) — the first real test
 
-Gated on 6.4 showing a direction worth scaling from 100 to the full 672 facts.
+The vault arms could not test the hypothesis (model queries are degenerate, §6.2–6.3). A public dataset supplies the missing instrument — **real human queries** — at scale. From MS MARCO v1.1 we take 150 real search queries, each with its human-written gold passage; opus/sonnet/haiku each rewrite the passage in their own voice, content held fixed (fidelity-clean: opus 150/150, sonnet 149, haiku 147 faithful; 146 fully-matched facts). Each real human query retrieves the gold note — human-written vs AI-rewritten — from a self-distraction corpus of 150 focus notes + 3,005 unrelated human passages (HIT@1 ≈ 0.95, off the ceiling).
+
+**Result — no semantic preference for human-authored notes.** The human note's advantage over the AI rewrites of *identical content* is **+0.011 at HIT@1 (CI [−0.011, +0.034]) and +0.007 on MRR (CI [−0.008, +0.021]) — not significant** on the semantic retriever. It is significant only on **BM25** (+0.094 HIT@1) — pure word-overlap, and partly a gold-*selection* artifact (MS MARCO passages are chosen for lexically matching their query). e5, being paraphrase-invariant, discounts that overlap, which makes the e5−BM25 residual mechanically negative (−0.082); that sign is expected, not a result. Point estimates even run marginally *toward* the AI notes (opus 0.967 ≥ human 0.960), well inside noise.
+
+**Scope — this is authorship, not style-alignment.** Here the query and the note do **not** share a voice (a telegraphic search query vs a prose passage or its prose rewrite), so this arm answers *"does it matter for retrieval that a memory note is AI-written rather than human-written?"* — and on a semantic retriever the answer is **no, beyond lexical overlap (upper bound ~3–4 pp at HIT@1)**. Useful for memory-system builders: AI-authored notes are not a retrieval liability under e5. It must **not** be read as "language shape doesn't matter" — the shared-shape/style-alignment mechanism of §6.4 is untouched by this arm.
+
+### 6.6 The style-alignment headline is still open
+
+§6.4 — *does a note written in a person's own voice retrieve that person's own queries better, beyond lexical* — remains the one untested claim, and the only arm that reproduces the original observation. It needs paired **same-author query + note** (shared voice by construction): either the study author's own ~36 queries against his style-matched (`custom-lang`) notes, or a public corpus where one human writes both the question and the answer (e.g. self-answered forum threads). Until one of those runs, style-alignment is **neither supported nor refuted**.
+
+### 6.7+ Decomposition, migration, shape cards *(pending)*
+
+Gated on §6.6 showing a direction worth scaling.
 
 ## 7. Related work *(summary; full map with links in [`../docs/brief.md`](../docs/brief.md) §7)*
 
@@ -133,4 +145,4 @@ Four established lines plus a framing bound this, and the contribution is their 
 
 ---
 
-*Changelog.* `0.1-scaffold` — sections 1–5, 7, and the limitations skeleton written pre-data; results pending per ROADMAP. `0.2-staged-pilot` (2026-07-04) — §6 filled with the corrected method (audit) + 100-fact pilot: fidelity drop rates, the degenerate model-diagonal null with its two-cause diagnosis, the style-alignment proxy ceiling, and the reframed human-query headline (pending).
+*Changelog.* `0.1-scaffold` — sections 1–5, 7, and the limitations skeleton written pre-data; results pending per ROADMAP. `0.2-staged-pilot` (2026-07-04) — §6 filled with the corrected method (audit) + 100-fact pilot: fidelity drop rates, the degenerate model-diagonal null with its two-cause diagnosis, the style-alignment proxy ceiling, and the reframed human-query headline (pending). `0.3-public-arm` (2026-07-04) — §6.5 real-human-query test on MS MARCO: no semantic preference for human- over AI-authored notes beyond lexical (authorship, not style); §6.6 scopes the still-open style-alignment headline honestly.
