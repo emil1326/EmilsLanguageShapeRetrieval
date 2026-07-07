@@ -74,18 +74,25 @@ for r in model_notes:
 authors = ["human"] + sorted(a for a in notes_by if a != "human")
 
 def run(e5):
+    # large shared distractor pool (human passages, NOT rewritten) -> realistic corpus,
+    # identical across authors, so only the focus note's authorship varies.
+    dist = jl(os.path.join(PUB, "distractors.jsonl"))
+    dist_texts = [d["passage"] for d in dist]; dist_tok = [tok(t) for t in dist_texts]
+    dist_emb = e5.encode(["passage: "+t for t in dist_texts], normalize_embeddings=True, batch_size=64) if dist_texts else np.zeros((0, 384))
+    print(f"  distractor pool: {len(dist_texts)}")
     qtexts = sorted(set(query_of.values()))
     qemb = dict(zip(qtexts, e5.encode(["query: "+t for t in qtexts], normalize_embeddings=True, batch_size=64)))
     rec = {}   # (author, fact) -> {e5, bm25}
     for A in authors:
         A_facts = [f for f in fact_ids if f in notes_by[A]]
         if len(A_facts) < 2: continue
-        docs = [notes_by[A][f] for f in A_facts]; pos = {f: i for i, f in enumerate(A_facts)}
-        bm = BM25([tok(t) for t in docs])
-        demb = e5.encode(["passage: "+t for t in docs], normalize_embeddings=True, batch_size=64)
+        focus = [notes_by[A][f] for f in A_facts]; pos = {f: i for i, f in enumerate(A_facts)}
+        bm = BM25([tok(t) for t in focus] + dist_tok)           # gold at index pos[f]; distractors after
+        focus_emb = e5.encode(["passage: "+t for t in focus], normalize_embeddings=True, batch_size=64)
+        full_emb = np.vstack([focus_emb, dist_emb]) if len(dist_texts) else focus_emb
         for f in A_facts:
             q = query_of[f]
-            rec[(A, f)] = {"e5": rank_of(demb @ qemb[q], pos[f]), "bm25": rank_of(bm.scores(tok(q)), pos[f])}
+            rec[(A, f)] = {"e5": rank_of(full_emb @ qemb[q], pos[f]), "bm25": rank_of(bm.scores(tok(q)), pos[f])}
     return rec
 
 def summarize(rec, K):
