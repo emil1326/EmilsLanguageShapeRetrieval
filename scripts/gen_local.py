@@ -11,7 +11,8 @@ Usage:
 Writes corpus/public/local_notes.jsonl / local_queries.jsonl with rows:
   {fact_id, author, model_id, condition, text}    author = "<model>[/<style_key>]"
 """
-import os, json, sys, time, urllib.request
+import os, json, sys, time, urllib.request, threading
+from concurrent.futures import ThreadPoolExecutor
 
 REPO = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval"
 PUB = os.path.join(REPO, "corpus", "public")
@@ -28,8 +29,8 @@ STYLES = {
 
 def jl(p): return [json.loads(l) for l in open(p, encoding="utf-8")] if os.path.exists(p) else []
 
-def ollama(model, prompt, system, temperature=0.3, timeout=120):
-    body = json.dumps({"model": model, "prompt": prompt, "system": system,
+def ollama(model, prompt, system, temperature=0.3, timeout=180):
+    body = json.dumps({"model": model, "prompt": prompt, "system": system, "keep_alive": "10m",
                        "stream": False, "options": {"temperature": temperature}}).encode()
     req = urllib.request.Request(OLLAMA, data=body, headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -52,20 +53,24 @@ def main(kind, model, style_key="default", limit=None):
     sys_base = NOTE_SYS if kind == "notes" else QUERY_SYS
     style = STYLES[style_key]
     system = sys_base + (("\nSTYLE: " + style) if style else "")
-    n = 0; t0 = time.time()
-    with open(outp, "a", encoding="utf-8") as f:
-        for p in passages:
-            if (p["fact_id"], author) in done: continue
-            try:
-                text = ollama(model, "Passage:\n" + p["passage"], system)
-            except Exception as e:
-                print(f"  ! {p['fact_id']} failed: {e}"); continue
-            text = text.strip().strip('"').split("\n")[0].strip() if kind == "queries" else text.strip().strip('"')
-            f.write(json.dumps({"fact_id": p["fact_id"], "author": author, "model_id": model,
-                                "condition": style_key, "text": text}, ensure_ascii=False) + "\n")
-            f.flush(); n += 1
-            if n % 10 == 0: print(f"  {author} {kind}: {n} done ({(time.time()-t0)/n:.1f}s/item)")
-    print(f"DONE {author} {kind}: +{n} rows in {time.time()-t0:.0f}s -> {os.path.basename(outp)}")
+    todo = [p for p in passages if (p["fact_id"], author) not in done]
+    workers = int(os.environ.get("GEN_WORKERS", "4"))
+    lock = threading.Lock(); n = [0]; t0 = time.time()
+    f = open(outp, "a", encoding="utf-8")
+    def work(p):
+        try:
+            text = ollama(model, "Passage:\n" + p["passage"], system)
+        except Exception as e:
+            print(f"  ! {p['fact_id']} failed: {e}"); return
+        text = text.strip().strip('"').split("\n")[0].strip() if kind == "queries" else text.strip().strip('"')
+        row = {"fact_id": p["fact_id"], "author": author, "model_id": model, "condition": style_key, "text": text}
+        with lock:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n"); f.flush(); n[0] += 1
+            if n[0] % 20 == 0: print(f"  {author} {kind}: {n[0]}/{len(todo)} ({(time.time()-t0)/n[0]:.2f}s/item, x{workers})")
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        list(ex.map(work, todo))
+    f.close()
+    print(f"DONE {author} {kind}: +{n[0]} rows in {time.time()-t0:.0f}s -> {os.path.basename(outp)}")
 
 if __name__ == "__main__":
     if len(sys.argv) < 3:
