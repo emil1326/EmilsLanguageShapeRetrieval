@@ -2,13 +2,13 @@
 
 *A model that writes a note and later asks for it back seems to find it more easily than a different model asking for the same thing. This paper tests whether that is real, and if so, what it is made of.*
 
-**Status: living draft, first real result in.** Sections 1–5 are the pre-data framing; §6 carries the corrected method (§6.0, the audit) and results. Two things are settled: the model self-retrieval arm is a *degenerate* null (§6.2, model queries can't probe it), and a real-human-query test on public data (§6.5) finds **no semantic preference for human- over AI-authored notes of identical content, beyond lexical overlap**. One thing is **still open** and is the actual headline: whether a note in a person's *own voice* retrieves *their own* queries better (§6.6, style-alignment) — untested, needs paired same-author query+note. Every result carries a bootstrap CI; provisional text is marked *(pending)*.
+**Status: living draft, central result in (see Abstract + §6.7).** Sections 1–5 are the pre-data framing; §6 carries the corrected method (§6.0, the audit) and results. The full note-author × query-author matrix on real human + model queries (§6.7) **reproduces** the motivating effect (human queries retrieve worse) but shows it is **word-overlap + query informativeness, not embedding-shape** — larger on BM25 than e5, residual significantly negative — with **no same-family self-preference**. The model-vs-model diagonal is separately un-probeable (§6.2, model queries collapse + saturate); the public authorship arm (§6.5) agrees (no semantic preference beyond lexical). The one case not *directly* built is style-alignment in a user's own voice (§6.6). Every result carries a bootstrap CI.
 
 ---
 
-## Abstract *(pending — one paragraph, written once results exist)*
+## Abstract
 
-We will state: the setup in one sentence, the primary diagonal-gap number with its CI, whether the decomposition localized the effect to specific surface features, the outcome of the shape-vs-facet test, the migration cost, and the honest bottom line — including if it's null.
+A model that writes a note and later asks for it back appears to retrieve it more easily than a different model — or a human — asking for the same thing, through a fixed third-party embedder. We test whether that "language-shape" advantage is real or an artifact, holding semantic content fixed and the retriever (`e5-small`) fixed. Using real human queries (MS MARCO) alongside model-written queries over content-matched notes, in a self-distraction corpus with a 3,005-note distractor pool, a BM25 lexical control, and fact-level bootstrap CIs, we find: the motivating effect **reproduces** — a note is retrieved better by a model-written query than by a human query (+0.040 HIT@1, CI [+0.018, +0.067]) — **but it is not a shape effect.** The advantage is *larger* under pure lexical matching (BM25 +0.130) than under the semantic retriever, so the e5−BM25 residual is significantly **negative** (−0.090): there is no geometric alignment left once word-overlap and query informativeness are accounted for. There is also **no within-family self-preference** (own-model vs other-model query: +0.002, n.s.), and the model-vs-model "diagonal" is untestable from model queries at all — they collapse onto near-identical phrasings (0.95 cosine) and saturate the task. **Bottom line: the language-shape retrieval advantage is, on this evidence, largely an illusion** — word-overlap plus query informativeness, which a lexical retriever rewards even more than the semantic one — not a residual embedding-geometry effect. Scope limits (single small embedder, one model family + one human query source, model queries content-derived, and the *user's-own-voice* style-alignment case untested) are stated in §8.
 
 ---
 
@@ -117,9 +117,26 @@ The vault arms could not test the hypothesis (model queries are degenerate, §6.
 
 §6.4 — *does a note written in a person's own voice retrieve that person's own queries better, beyond lexical* — remains the one untested claim, and the only arm that reproduces the original observation. It needs paired **same-author query + note** (shared voice by construction): either the study author's own ~36 queries against his style-matched (`custom-lang`) notes, or a public corpus where one human writes both the question and the answer (e.g. self-answered forum threads). Until one of those runs, style-alignment is **neither supported nor refuted**.
 
-### 6.7+ Decomposition, migration, shape cards *(pending)*
+### 6.7 The full note-author × query-author matrix — the effect, reproduced and dissolved
 
-Gated on §6.6 showing a direction worth scaling.
+The arms above left one cell empty: the *same* note queried by its own author vs by a human. On the public corpus we add model queries (opus/sonnet/haiku) beside the real human queries, closing the full 4×4 (each cell: query-author B's query retrieving note-author A's note; self-distraction + 3,005 distractors). HIT@1, rows = query-author, columns = note-author:
+
+| ask ↓ / note → | human | opus | sonnet | haiku |
+|---|---|---|---|---|
+| **human**  | 0.960 | 0.967 | 0.946 | 0.932 |
+| **opus**   | 0.987 | 0.987 | 0.987 | 0.973 |
+| **sonnet** | 1.000 | 1.000 | 1.000 | 0.993 |
+| **haiku**  | 0.973 | 0.980 | 0.987 | 0.980 |
+
+Two readings. **(i) The observation reproduces** — the human-query row is the lowest in every column: a human query retrieves worse than any model's, on the same notes. **(ii) But it is a query-author effect, not a diagonal** — retrieval tracks *who wrote the query* (sonnet > opus > haiku > human), uniformly across note-authors; a note is not preferentially retrieved by its own author (opus's notes are retrieved *better* by sonnet's queries than by opus's). Over the three model note-authors: own-query vs human-query **+0.040 [+0.018, +0.067]** (real); own-query vs other-*model*-query **+0.002 [−0.002, +0.008]** (null).
+
+And that model-vs-human gap is **lexical + informativeness, not shape**: it is *larger* on BM25 (+0.130) than on e5 (+0.040), so the e5−BM25 residual is significantly negative (**−0.090 [−0.149, −0.031]**; −0.068 at HIT@5). The semantic retriever *shrinks* the advantage — no geometric residual survives. (The model queries were written *from* the passage, so they share its vocabulary and are more on-target than a real search — an informativeness edge that inflates the raw gap — and even with that thumb on the scale, no shape residual appears.)
+
+**This is the study's central result: the "shape" is an illusion.** The same-author retrieval advantage decomposes into ordinary word-overlap and query informativeness — both captured at least as well by a lexical baseline as by the semantic embedder — with no residual embedding-geometry alignment, and no same-family self-preference.
+
+### 6.8 Decomposition, migration, shape cards *(pending / likely moot)*
+
+The decomposition and migration arms were gated on a shape effect to decompose; §6.7 finds none beyond lexical, so they would most likely quantify a null. The one case not *directly* built is style-alignment in a user's own voice (§6.6) — though §6.7 makes a large geometric effect there unlikely a priori.
 
 ## 7. Related work *(summary; full map with links in [`../docs/brief.md`](../docs/brief.md) §7)*
 
@@ -134,6 +151,7 @@ Four established lines plus a framing bound this, and the contribution is their 
 ## 8. Limitations & threats to validity *(living; started now, honest by policy)*
 
 - **Content-fixed vs natural-shape tension.** Forcing every model to write from the same terse skeleton risks flattening the very shape we want to measure; letting them run free risks a stronger model smuggling in extra content. The fidelity check manages this but cannot fully dissolve it. We watch the drop rate from both ends.
+- **Model queries were content-derived (informativeness edge, §6.7).** In the matrix arm each model wrote its query *from* the passage, so its query shares the note's vocabulary and is more on-target than a real human search — inflating the model-vs-human gap. This is a confound *for the size of that gap*, but it cuts toward the conclusion: even with the thumb on the scale, the e5−BM25 residual is negative (no shape). A blind-query design (model queries a symptom, never the note) would tighten the raw gap; it would not create a geometric residual.
 - **Model queries are a degenerate probe (established in the pilot, §6.2).** Asked to "write a search query," different models converge on near-identical terse keywords (0.95 cosine) and restate the source fact, saturating the task at ~0.99 HIT@1. This means the model-vs-model diagonal cannot be measured from model queries at all — not that it is absent. The consequence is structural, not a tuning problem: the study's testable signal lives entirely on the human (and cross-family) query side, which is where §6.4 now sits.
 - **Query-side content leak.** When a model writes a recall query it also *chooses which facet* of the fact to ask about, and that choice correlates with the model — so off-diagonal degradation could be facet mismatch, not shape distance. The shape-vs-facet arm (Phase 6) exists precisely to separate these.
 - **Small N of authors.** Even with the full roster (~9 Claude versions + 4 local), that is few points for any across-pair correlation; hence the diagonal contrast, not ρ, is the headline. The Claude version ladder is the densest, most controlled slice of it.
@@ -145,4 +163,4 @@ Four established lines plus a framing bound this, and the contribution is their 
 
 ---
 
-*Changelog.* `0.1-scaffold` — sections 1–5, 7, and the limitations skeleton written pre-data; results pending per ROADMAP. `0.2-staged-pilot` (2026-07-04) — §6 filled with the corrected method (audit) + 100-fact pilot: fidelity drop rates, the degenerate model-diagonal null with its two-cause diagnosis, the style-alignment proxy ceiling, and the reframed human-query headline (pending). `0.3-public-arm` (2026-07-04) — §6.5 real-human-query test on MS MARCO: no semantic preference for human- over AI-authored notes beyond lexical (authorship, not style); §6.6 scopes the still-open style-alignment headline honestly.
+*Changelog.* `0.1-scaffold` — sections 1–5, 7, and the limitations skeleton written pre-data; results pending per ROADMAP. `0.2-staged-pilot` (2026-07-04) — §6 filled with the corrected method (audit) + 100-fact pilot: fidelity drop rates, the degenerate model-diagonal null with its two-cause diagnosis, the style-alignment proxy ceiling, and the reframed human-query headline (pending). `0.3-public-arm` (2026-07-04) — §6.5 real-human-query test on MS MARCO: no semantic preference for human- over AI-authored notes beyond lexical (authorship, not style); §6.6 scopes the still-open style-alignment headline honestly. `0.4-matrix` (2026-07-07) — §6.7 the full note-author × query-author matrix (real human + model queries): the motivating effect reproduces but is lexical + query-informativeness, not embedding-shape (residual −0.090), with no same-family self-preference; Abstract written; verdict = the shape is largely an illusion.
