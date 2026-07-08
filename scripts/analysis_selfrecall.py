@@ -15,7 +15,7 @@ os.environ.setdefault("HF_HUB_OFFLINE","1"); os.environ.setdefault("TRANSFORMERS
 import numpy as np
 PUB=r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
 RES=r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\results"
-N_BOOT=10000; SEED=20260707
+N_BOOT=10000; SEED=int(os.environ.get("BOOT_SEED","20260707"))
 def jl(p): return [json.loads(l) for l in open(os.path.join(PUB,p),encoding="utf-8")] if os.path.exists(os.path.join(PUB,p)) else []
 _w=re.compile(r"\w+",re.UNICODE)
 def tok(s): return _w.findall(s.lower())
