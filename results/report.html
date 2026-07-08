@@ -1,0 +1,399 @@
+<title>Language-Shape &amp; Retrieval — findings</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --bg:#EDEFF3; --surface:#FBFCFD; --ink:#171A20; --muted:#5B6472; --faint:#8A93A1;
+    --hair:#D6DAE1; --hair2:#E4E7EC;
+    --e5:#2A8AA1; --bm:#BE7C2E; --pos:#2E9B76; --neg:#C74A5B;
+    --accent:#334063;
+    --teal-r:42; --teal-g:138; --teal-b:161;
+    --shadow:0 1px 2px rgba(20,26,40,.04),0 8px 24px rgba(20,26,40,.06);
+    --measure:66ch;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#0D1014; --surface:#151A21; --ink:#E7EBF1; --muted:#98A1AE; --faint:#6B7482;
+      --hair:#242B34; --hair2:#1D232B;
+      --e5:#54B9CE; --bm:#DDA24E; --pos:#43B98E; --neg:#E06576; --accent:#9FB0D8;
+      --teal-r:84; --teal-g:185; --teal-b:206;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="light"]{
+    --bg:#EDEFF3; --surface:#FBFCFD; --ink:#171A20; --muted:#5B6472; --faint:#8A93A1;
+    --hair:#D6DAE1; --hair2:#E4E7EC; --e5:#2A8AA1; --bm:#BE7C2E; --pos:#2E9B76;
+    --neg:#C74A5B; --accent:#334063; --teal-r:42; --teal-g:138; --teal-b:161;
+    --shadow:0 1px 2px rgba(20,26,40,.04),0 8px 24px rgba(20,26,40,.06);
+  }
+  :root[data-theme="dark"]{
+    --bg:#0D1014; --surface:#151A21; --ink:#E7EBF1; --muted:#98A1AE; --faint:#6B7482;
+    --hair:#242B34; --hair2:#1D232B; --e5:#54B9CE; --bm:#DDA24E; --pos:#43B98E;
+    --neg:#E06576; --accent:#9FB0D8; --teal-r:84; --teal-g:185; --teal-b:206;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .serif{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;}
+  .mono{font-family:ui-monospace,"Cascadia Code","SF Mono","Segoe UI Mono",Menlo,Consolas,monospace;
+    font-variant-numeric:tabular-nums;}
+  .wrap{max-width:1060px; margin:0 auto; padding:0 24px;}
+  .col{max-width:var(--measure);}
+  a{color:var(--e5); text-decoration:none; border-bottom:1px solid color-mix(in oklab,var(--e5) 40%,transparent);}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--e5); outline-offset:3px; border-radius:3px;}
+
+  /* header */
+  header.masthead{padding:64px 0 30px; border-bottom:1px solid var(--hair);}
+  .eyebrow{font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--e5); font-weight:600;}
+  h1{font-weight:600; font-size:clamp(34px,5.6vw,54px); line-height:1.04; letter-spacing:-.015em;
+    margin:.34em 0 .28em; text-wrap:balance;}
+  .lede{font-size:clamp(18px,2.4vw,21px); color:var(--muted); max-width:60ch; line-height:1.5; text-wrap:pretty;}
+  .byline{margin-top:22px; font-size:13.5px; color:var(--faint); display:flex; gap:18px; flex-wrap:wrap; align-items:center;}
+  .byline b{color:var(--muted); font-weight:600;}
+
+  /* glance strip */
+  .glance{display:grid; grid-template-columns:repeat(auto-fit,minmax(178px,1fr)); gap:1px;
+    background:var(--hair); border:1px solid var(--hair); border-radius:14px; overflow:hidden; margin:30px 0 8px;}
+  .g{background:var(--surface); padding:18px 18px 20px;}
+  .g .k{font-size:11.5px; letter-spacing:.11em; text-transform:uppercase; color:var(--faint); font-weight:600;}
+  .g .v{font-size:15px; margin-top:7px; line-height:1.32; color:var(--ink);}
+  .g .v b{color:var(--e5);}
+  .g.warn .v b{color:var(--bm);} .g.null .v b{color:var(--muted);}
+
+  /* sections */
+  section.finding{padding:52px 0; border-bottom:1px solid var(--hair2);}
+  .kicker{font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); font-weight:600; display:flex; gap:10px; align-items:baseline;}
+  .kicker .n{color:var(--e5);}
+  h2{font-weight:600; font-size:clamp(24px,3.3vw,32px); line-height:1.12; letter-spacing:-.01em; margin:.28em 0 .5em; text-wrap:balance;}
+  h2 .serif,h2{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;}
+  p{margin:0 0 1em;}
+  .finding p{color:var(--ink);}
+  .muted{color:var(--muted);}
+  .fig{background:var(--surface); border:1px solid var(--hair); border-radius:16px; box-shadow:var(--shadow);
+    padding:24px 22px 18px; margin:22px 0 26px;}
+  .fig h3{margin:0; font-size:14px; font-weight:600; letter-spacing:.005em;}
+  .fig .sub{font-size:13px; color:var(--muted); margin:3px 0 14px;}
+  .legend{display:flex; gap:18px; flex-wrap:wrap; font-size:12.5px; color:var(--muted); margin-top:12px;}
+  .legend i{display:inline-block; width:12px; height:12px; border-radius:3px; vertical-align:-1px; margin-right:6px;}
+  .swatch-e5{background:var(--e5);} .swatch-bm{background:var(--bm);}
+  .swatch-pos{background:var(--pos);} .swatch-neg{background:var(--neg);}
+  svg{display:block; width:100%; height:auto;}
+  .chart-scroll{overflow-x:auto;}
+  .callout{border-left:3px solid var(--e5); padding:2px 0 2px 16px; margin:18px 0; color:var(--muted); font-size:15.5px;}
+  .tag{display:inline-block; font-size:11px; font-weight:600; letter-spacing:.04em; text-transform:uppercase;
+    padding:2px 8px; border-radius:100px; vertical-align:1px;}
+  .tag.sig{background:color-mix(in oklab,var(--pos) 16%,transparent); color:var(--pos);}
+  .tag.lex{background:color-mix(in oklab,var(--bm) 18%,transparent); color:var(--bm);}
+  .tag.nul{background:color-mix(in oklab,var(--muted) 16%,transparent); color:var(--muted);}
+
+  /* method */
+  .method{padding:48px 0 8px;}
+  .method h2{font-size:26px;}
+  .grid2{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:8px;}
+  .card{background:var(--surface); border:1px solid var(--hair); border-radius:14px; padding:18px 18px;}
+  .card .k{font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--e5); font-weight:600;}
+  .card p{font-size:14.5px; color:var(--muted); margin:.5em 0 0;}
+  footer{padding:40px 0 72px; color:var(--faint); font-size:13px; border-top:1px solid var(--hair); margin-top:8px;}
+  footer .col{max-width:74ch;}
+  @media (prefers-reduced-motion:no-preference){
+    .reveal{opacity:0; transform:translateY(10px); animation:rise .6s cubic-bezier(.2,.6,.2,1) forwards;}
+    @keyframes rise{to{opacity:1; transform:none;}}
+  }
+  @media (max-width:640px){ body{font-size:16px;} header.masthead{padding:44px 0 24px;} section.finding{padding:40px 0;} }
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="eyebrow">Retrieval study · living draft</div>
+    <h1 class="serif">Do models retrieve their&nbsp;own writing better than anyone&nbsp;else&rsquo;s?</h1>
+    <p class="lede">A note is stored once and later searched for. Hold the content fixed and the retriever fixed, and vary only <em>whose voice</em> wrote the query. What&rsquo;s left is language-shape &mdash; and it turns out to be real, faint, and specific.</p>
+    <div class="byline">
+      <span><b>150</b> MS&nbsp;MARCO facts</span>
+      <span>retriever fixed: <b>e5-small</b></span>
+      <span>lexical control: <b>BM25</b></span>
+      <span><b>10k</b>-resample bootstrap CIs</span>
+    </div>
+
+    <div class="glance">
+      <div class="g"><div class="k">Self-recall</div><div class="v">Real but <b>model-specific</b> &mdash; strongest in Qwen</div></div>
+      <div class="g null"><div class="k">Within Claude</div><div class="v">Semantically <b>null</b> (residual &minus;0.009)</div></div>
+      <div class="g warn"><div class="k">Tone-matching</div><div class="v"><b>Lexical</b>, not geometric</div></div>
+      <div class="g"><div class="k">Size sweep</div><div class="v">Peaks at <b>~3B</b>, not monotonic</div></div>
+      <div class="g warn"><div class="k">Tone as hazard</div><div class="v">Fools <b>keywords</b>, not the embedder</div></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- F1 -->
+    <section class="finding">
+      <div class="col">
+        <div class="kicker"><span class="n">01</span><span>The headline</span></div>
+        <h2 class="serif">Every model picks its own note. Only some do it for reasons a paraphrase-blind embedder can see.</h2>
+        <p>Each of six models rewrote the same 150 facts in its own voice, then wrote a search query from <em>its own</em> note. The six same-content notes compete; a model &ldquo;self-recalls&rdquo; when its query ranks its own note first. Self-<em>picking</em> is near-universal. But the honest test is the <b>residual</b>: how much the semantic retriever (e5) beats the keyword baseline (BM25). That&rsquo;s where the models split.</p>
+      </div>
+      <div class="fig reveal">
+        <h3>Semantic self-recall by model &mdash; residual (e5 &minus; BM25)</h3>
+        <div class="sub">Bar = self-pick advantage of meaning over word-overlap. Whiskers = 95% bootstrap CI. Filled = CI clears zero.</div>
+        <div class="chart-scroll"><div id="c-resid"></div></div>
+        <div class="legend"><span><i class="swatch-pos"></i>positive (semantic)</span><span><i class="swatch-neg"></i>negative (lexical self-recall)</span></div>
+      </div>
+      <div class="col">
+        <p><b>Qwen</b> <span class="tag sig">significant</span> carries the effect (+0.207); <b>Llama</b> <span class="tag sig">significant</span> is real (+0.107). Gemma, Opus and Sonnet hover at zero. <b>Haiku</b> is the twist: it self-recalls <em>strongly</em> &mdash; but BM25 does it <em>better</em> than e5, so its fingerprint is word-overlap, not geometry <span class="tag lex">lexical</span>. Pooled across all six, the residual is a small but significant <b class="mono">+0.049</b> [+0.012, +0.084].</p>
+        <p class="callout">The &ldquo;+0.062 self-recall&rdquo; from the first cross-family run was, on inspection, almost entirely a <b>Qwen</b> story. Genuine language-shape is a property of <em>particular models</em>, not of language models in general.</p>
+      </div>
+    </section>
+
+    <!-- F2 -->
+    <section class="finding">
+      <div class="col">
+        <div class="kicker"><span class="n">02</span><span>Who picks whose note</span></div>
+        <h2 class="serif">The self-pick diagonal is real &mdash; and Claude&rsquo;s own family can&rsquo;t tell itself apart.</h2>
+        <p>The full 6&times;6 competition (e5), read as a grid: each row is a model&rsquo;s query, each column a model&rsquo;s note. Chance is 0.167. The diagonal &mdash; a query finding its own author&rsquo;s note &mdash; is the brightest cell in five of six rows.</p>
+      </div>
+      <div class="fig reveal">
+        <h3>Rate a query-author (row) ranks a note-author&rsquo;s (column) note first</h3>
+        <div class="sub">Deeper teal = higher. Outlined cells are the self-pick diagonal. Chance = 0.167.</div>
+        <div class="chart-scroll"><div id="c-heat"></div></div>
+      </div>
+      <div class="col">
+        <p>Opus is the lone model edged out on its own diagonal &mdash; it ranks Haiku&rsquo;s version of a fact (0.213) slightly above its own (0.193). Read the three Claude cells as a block and they blur together; the local models sit far more sharply on their own diagonal (Qwen 0.380, Llama 0.327). Behaviourally, self-recall is nearly universal &mdash; it&rsquo;s the <em>semantic</em> half of it (Finding 01) that isn&rsquo;t.</p>
+      </div>
+    </section>
+
+    <!-- F3 -->
+    <section class="finding">
+      <div class="col">
+        <div class="kicker"><span class="n">03</span><span>The size question</span></div>
+        <h2 class="serif">A distinct semantic voice peaks in the small-to-mid range &mdash; it isn&rsquo;t &ldquo;bigger is blander.&rdquo;</h2>
+        <p>Since Claude&rsquo;s parameter counts are undisclosed, we put size on a real axis with a Qwen2.5 ladder &mdash; 0.5B to 14B, one family, only scale varying &mdash; through the identical competition. Self-picking stays flat across sizes. The <em>semantic residual</em> traces an inverted-U.</p>
+      </div>
+      <div class="fig reveal">
+        <h3>Semantic self-recall residual vs. model size &mdash; Qwen2.5 ladder</h3>
+        <div class="sub">Shaded band = 95% CI. Dashed line = zero (no semantic advantage). x-axis log-scaled by parameters.</div>
+        <div class="chart-scroll"><div id="c-size"></div></div>
+      </div>
+      <div class="col">
+        <p>The genuine &ldquo;e5 sees it, BM25 doesn&rsquo;t&rdquo; signal is near-zero and lexical at 0.5B, <b>peaks at 3B</b> (+0.240), then fades &mdash; but does not vanish &mdash; by 14B (+0.107). The peak lands right where the main study&rsquo;s 4B Qwen sat (+0.207).</p>
+        <p class="callout">14B is still significantly positive, so the Claude within-family null <b>isn&rsquo;t just &ldquo;large model&rdquo;</b> &mdash; which is why the next finding matters.</p>
+      </div>
+    </section>
+
+    <!-- F4 -->
+    <section class="finding">
+      <div class="col">
+        <div class="kicker"><span class="n">04</span><span>Is the Claude null real?</span></div>
+        <h2 class="serif">Claude&rsquo;s voices sit closer together &mdash; but we can&rsquo;t say why.</h2>
+        <p>If the three Claude models write too alike, a self-recall test on them is handicapped before it starts. Measuring surface style directly (function words, sentence length, punctuation &mdash; independent of e5), Claude&rsquo;s natural voices <em>are</em> more clustered than the local trio&rsquo;s for the same fact.</p>
+      </div>
+      <div class="fig reveal">
+        <h3>Surface-style distance between authors&rsquo; notes for the same fact</h3>
+        <div class="sub">Higher = more distinct voices. Lower within-Claude means harder to tell apart.</div>
+        <div class="chart-scroll"><div id="c-stylo"></div></div>
+      </div>
+      <div class="col">
+        <p>Claude&rsquo;s three voices are ~17% closer together than the local models&rsquo; (7.09 vs 8.52). <b>The cause is unresolved</b>: it could be the shared generation harness, or Claude genuinely being one tight family, or both &mdash; and we can&rsquo;t separate them without raw-API access. It&rsquo;s not a flattening, though: a single Claude model moves as far across its own tones (7.74) as the three differ by default.</p>
+        <p class="muted">The consequence is asymmetric: the <em>positive</em> result (Qwen, Llama) is on harness-free local models and stands. Only the within-Claude <em>null</em> carries this caveat &mdash; read it as &ldquo;absent <em>or</em> suppressed.&rdquo;</p>
+      </div>
+    </section>
+
+    <!-- F5 -->
+    <section class="finding">
+      <div class="col">
+        <div class="kicker"><span class="n">05</span><span>Shape as a hazard</span></div>
+        <h2 class="serif">A wrong note in the right voice fools a keyword search &mdash; the embedder shrugs it off.</h2>
+        <p>Flip the question: can a note that merely <em>matches the query&rsquo;s tone</em>, but answers the wrong fact, bury the correct note written in a different tone? We stack the correct note against up to 21 tone-matched decoys drawn from the <em>most topically similar</em> facts, and watch how often the right note stays on top.</p>
+      </div>
+      <div class="fig reveal">
+        <h3>How far the correct note is pushed down by tone-matched wrong notes</h3>
+        <div class="sub">Gap = drop in top-1 rate vs. a tone-neutral control. Higher = more interference. Hard (topically-nearest) decoys.</div>
+        <div class="chart-scroll"><div id="c-intf"></div></div>
+        <div class="legend"><span><i class="swatch-e5"></i>e5 &mdash; semantic retriever</span><span><i class="swatch-bm"></i>BM25 &mdash; keyword retriever</span></div>
+      </div>
+      <div class="col">
+        <p>BM25 loses <b>8&ndash;10 points</b> to a tone-matched decoy; e5 loses essentially nothing (&lt;1 point), even against decoys sitting at cosine 0.82 to the query versus 0.91 for the correct note &mdash; a genuinely close call it resolves 99% of the time on <em>content</em>. Tone-matching is a <b>lexical</b> false-positive the embedder discards.</p>
+        <p class="callout">For a memory that must last: a <b>semantic</b> retriever is robust to a model&rsquo;s voice drifting across upgrades; a <b>keyword or hybrid</b> one carries a small, real risk of surfacing tone-matched-but-wrong notes.</p>
+      </div>
+    </section>
+
+    <!-- method -->
+    <div class="method col">
+      <div class="kicker"><span>How it was measured</span></div>
+      <h2 class="serif">The instrument</h2>
+      <div class="grid2">
+        <div class="card"><div class="k">Content-fixed</div><p>Every author rewrites the same 150 MS MARCO passages, so any retrieval difference is <em>how</em> it&rsquo;s written, never <em>what</em>.</p></div>
+        <div class="card"><div class="k">Same-content competition</div><p>Ties can only be broken by phrasing &mdash; competitors are identical in meaning, so any lift is shape, not topicality.</p></div>
+        <div class="card"><div class="k">Residual, not raw</div><p>Every claim is e5 minus BM25 with a bootstrap CI. The bare embedder number is never the claim &mdash; it can&rsquo;t separate shape from word-overlap.</p></div>
+        <div class="card"><div class="k">Own-note recall queries</div><p>Queries written <em>from</em> a model&rsquo;s own note &mdash; the actual &ldquo;recall what I wrote&rdquo; scenario &mdash; not from the source passage.</p></div>
+      </div>
+      <p class="muted" style="margin-top:22px; font-size:14.5px;">Hardened through two independent adversarial audits (one retracted an over-claimed &ldquo;illusion&rdquo; reading that rested on a scale artifact). Everything is measured under a <em>paraphrase</em> note task, which we argue structurally under-powers the effect &mdash; a conversation-summary task and a second embedder are the pending stronger instruments.</p>
+    </div>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap"><div class="col">
+    <p><b style="color:var(--muted)">Language-Shape &amp; Retrieval</b> &mdash; living draft, results as of this run. Effects carry fact-level 95% bootstrap CIs (10k resamples) and a BM25 lexical control. Claude parameter counts are undisclosed by Anthropic; no size figure is claimed for the Claude tier. Not yet run: the conversation-summary note task and a second embedder (nomic) to confirm the effects aren&rsquo;t e5-specific.</p>
+  </div></div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var NS="http://www.w3.org/2000/svg";
+  function E(t,a){var e=document.createElementNS(NS,t);if(a)for(var k in a)e.setAttribute(k,a[k]);return e;}
+  function txt(x,y,s,cls,extra){var t=E("text",Object.assign({x:x,y:y},extra||{}));t.setAttribute("class",cls||"");t.textContent=s;return t;}
+  function lin(v,d0,d1,r0,r1){return r0+(v-d0)/(d1-d0)*(r1-r0);}
+  var FS='font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif';
+  var FM='font-family:ui-monospace,Menlo,Consolas,monospace';
+
+  // ---------- F1: residual diverging bars ----------
+  (function(){
+    var data=[
+      {m:"Qwen",r:.207,lo:.127,hi:.287,sig:1,pos:1},
+      {m:"Llama",r:.107,lo:.013,hi:.200,sig:1,pos:1},
+      {m:"Gemma",r:.073,lo:-.013,hi:.160,sig:0,pos:1},
+      {m:"Opus",r:.047,lo:-.033,hi:.127,sig:0,pos:1},
+      {m:"Sonnet",r:.040,lo:-.033,hi:.113,sig:0,pos:1},
+      {m:"Haiku",r:-.180,lo:-.280,hi:-.080,sig:1,pos:0}
+    ];
+    var W=680,rowH=52,padT=34,padB=30,L=88,R=54,H=padT+data.length*rowH+padB;
+    var x0=-.32,x1=.32, PX=function(v){return lin(v,x0,x1,L,W-R);};
+    var svg=E("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Per-model semantic self-recall residuals"});
+    // gridlines
+    [-.3,-.2,-.1,0,.1,.2,.3].forEach(function(g){
+      var xx=PX(g),zero=g===0;
+      svg.appendChild(E("line",{x1:xx,y1:padT-8,x2:xx,y2:H-padB,stroke:zero?"var(--muted)":"var(--hair)","stroke-width":zero?1.5:1,"stroke-dasharray":zero?"":"3 4"}));
+      svg.appendChild(txt(xx,H-padB+18,(g>0?"+":"")+g.toFixed(1),"mono",{"text-anchor":"middle",style:FM+";font-size:11px;fill:var(--faint)"}));
+    });
+    data.forEach(function(d,i){
+      var cy=padT+i*rowH+rowH/2, col=d.pos?"var(--pos)":"var(--neg)", op=d.sig?1:.42;
+      var xa=PX(Math.min(0,d.r)),xb=PX(Math.max(0,d.r));
+      svg.appendChild(E("rect",{x:xa,y:cy-11,width:Math.max(1,xb-xa),height:22,rx:3,fill:col,"fill-opacity":op}));
+      // CI whisker
+      svg.appendChild(E("line",{x1:PX(d.lo),y1:cy,x2:PX(d.hi),y2:cy,stroke:"var(--ink)","stroke-width":1.4,"stroke-opacity":.55}));
+      [d.lo,d.hi].forEach(function(v){svg.appendChild(E("line",{x1:PX(v),y1:cy-5,x2:PX(v),y2:cy+5,stroke:"var(--ink)","stroke-width":1.4,"stroke-opacity":.55}));});
+      // model label
+      svg.appendChild(txt(L-14,cy+5,d.m,"",{"text-anchor":"end",style:FS+";font-size:14px;font-weight:"+(d.sig?600:500)+";fill:var(--ink)"}));
+      // value
+      var vx=d.r>=0?PX(d.hi)+8:PX(d.lo)-8, anc=d.r>=0?"start":"end";
+      svg.appendChild(txt(vx,cy+5,(d.r>0?"+":"")+d.r.toFixed(3),"mono",{"text-anchor":anc,style:FM+";font-size:12.5px;font-weight:600;fill:"+col}));
+    });
+    svg.appendChild(txt(L,20,"← lexical self-recall","",{"text-anchor":"start",style:FS+";font-size:11px;fill:var(--faint)"}));
+    svg.appendChild(txt(W-R,20,"semantic self-recall →","",{"text-anchor":"end",style:FS+";font-size:11px;fill:var(--faint)"}));
+    document.getElementById("c-resid").appendChild(svg);
+  })();
+
+  // ---------- F2: heatmap ----------
+  (function(){
+    var labels=["Opus","Sonnet","Haiku","Llama","Qwen","Gemma"];
+    var m=[[.193,.153,.213,.140,.147,.153],
+           [.167,.193,.180,.167,.147,.147],
+           [.093,.113,.407,.133,.147,.107],
+           [.093,.093,.147,.327,.127,.213],
+           [.073,.120,.140,.153,.380,.133],
+           [.080,.127,.140,.180,.173,.300]];
+    var cell=72,padL=76,padT=52,n=6,W=padL+n*cell+14,H=padT+n*cell+30;
+    var svg=E("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Six by six self-recall matrix"});
+    var vmax=.41,vmin=.07;
+    svg.appendChild(txt(padL+n*cell/2,20,"note-author →","",{"text-anchor":"middle",style:FS+";font-size:12px;fill:var(--faint)"}));
+    for(var j=0;j<n;j++) svg.appendChild(txt(padL+j*cell+cell/2,padT-12,labels[j],"",{"text-anchor":"middle",style:FS+";font-size:12.5px;font-weight:600;fill:var(--muted)"}));
+    for(var i=0;i<n;i++){
+      svg.appendChild(txt(padL-12,padT+i*cell+cell/2+4,labels[i],"",{"text-anchor":"end",style:FS+";font-size:12.5px;font-weight:600;fill:var(--muted)"}));
+      for(var jj=0;jj<n;jj++){
+        var v=m[i][jj], a=Math.max(0,Math.min(1,(v-vmin)/(vmax-vmin)))*0.82+0.05, diag=i===jj;
+        var g=svg.appendChild(E("g"));
+        g.appendChild(E("rect",{x:padL+jj*cell+3,y:padT+i*cell+3,width:cell-6,height:cell-6,rx:8,
+          fill:"rgba(var(--teal-r),var(--teal-g),var(--teal-b),"+a.toFixed(3)+")",
+          stroke:diag?"var(--ink)":"transparent","stroke-width":diag?2:0}));
+        g.appendChild(txt(padL+jj*cell+cell/2,padT+i*cell+cell/2+5,v.toFixed(3).replace(/^0/,"."),"mono",
+          {"text-anchor":"middle",style:FM+";font-size:13px;font-weight:"+(diag?700:500)+";fill:"+(a>0.5?"#fff":"var(--ink)")}));
+      }
+    }
+    svg.appendChild(txt(padL-58,padT+n*cell/2,"query-author →","",{"text-anchor":"middle",transform:"rotate(-90 "+(padL-58)+" "+(padT+n*cell/2)+")",style:FS+";font-size:12px;fill:var(--faint)"}));
+    document.getElementById("c-heat").appendChild(svg);
+  })();
+
+  // ---------- F3: size inverted-U ----------
+  (function(){
+    var d=[{p:.5,r:-.033,lo:-.14,hi:.07},{p:1.5,r:.173,lo:.08,hi:.27},
+           {p:3,r:.240,lo:.15,hi:.33},{p:7,r:.060,lo:-.03,hi:.16},{p:14,r:.107,lo:.01,hi:.20}];
+    var W=680,H=340,L=58,R=30,T=26,B=52;
+    var lx0=Math.log(.5),lx1=Math.log(14);
+    var PX=function(p){return lin(Math.log(p),lx0,lx1,L,W-R);};
+    var y0=-.15,y1=.32, PY=function(v){return lin(v,y0,y1,H-B,T);};
+    var svg=E("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Residual versus model size"});
+    [-.1,0,.1,.2,.3].forEach(function(g){
+      svg.appendChild(E("line",{x1:L,y1:PY(g),x2:W-R,y2:PY(g),stroke:g===0?"var(--muted)":"var(--hair)","stroke-width":1,"stroke-dasharray":g===0?"4 4":""}));
+      svg.appendChild(txt(L-10,PY(g)+4,(g>0?"+":"")+g.toFixed(1),"mono",{"text-anchor":"end",style:FM+";font-size:11px;fill:var(--faint)"}));
+    });
+    // CI band
+    var top="",bot="";
+    d.forEach(function(o,i){top+=(i?"L":"M")+PX(o.p)+" "+PY(o.hi)+" ";});
+    for(var i=d.length-1;i>=0;i--){bot+="L"+PX(d[i].p)+" "+PY(d[i].lo)+" ";}
+    svg.appendChild(E("path",{d:top+bot+"Z",fill:"var(--e5)","fill-opacity":.12}));
+    // line
+    var ln="";d.forEach(function(o,i){ln+=(i?"L":"M")+PX(o.p)+" "+PY(o.r)+" ";});
+    svg.appendChild(E("path",{d:ln,fill:"none",stroke:"var(--e5)","stroke-width":2.4,"stroke-linejoin":"round"}));
+    d.forEach(function(o){
+      var peak=o.p===3;
+      svg.appendChild(E("circle",{cx:PX(o.p),cy:PY(o.r),r:peak?6:4.5,fill:peak?"var(--e5)":"var(--surface)",stroke:"var(--e5)","stroke-width":2.2}));
+      svg.appendChild(txt(PX(o.p),PY(o.r)-(o.r>=0?14:-20),(o.r>0?"+":"")+o.r.toFixed(3),"mono",{"text-anchor":"middle",style:FM+";font-size:11.5px;font-weight:"+(peak?700:600)+";fill:var(--ink)"}));
+      svg.appendChild(txt(PX(o.p),H-B+20,o.p+"B","mono",{"text-anchor":"middle",style:FM+";font-size:12px;fill:var(--muted)"}));
+    });
+    svg.appendChild(txt(PX(3),PY(.32)+2,"peak","",{"text-anchor":"middle",style:FS+";font-size:11px;font-weight:600;fill:var(--e5)"}));
+    svg.appendChild(txt((L+W-R)/2,H-8,"parameters (log scale)","",{"text-anchor":"middle",style:FS+";font-size:12px;fill:var(--faint)"}));
+    document.getElementById("c-size").appendChild(svg);
+  })();
+
+  // ---------- F4: stylometry bars ----------
+  (function(){
+    var d=[{k:"Within Claude",s:"default voices",v:7.09,hi:1},
+           {k:"Within local",s:"default voices",v:8.52,hi:0},
+           {k:"Opus",s:"across its tones",v:7.74,hi:0},
+           {k:"Haiku",s:"across its tones",v:8.42,hi:0},
+           {k:"Cross-family",s:"",v:8.30,hi:0}];
+    var W=680,H=300,L=20,R=20,T=20,B=54,n=d.length,gap=26;
+    var bw=(W-L-R-gap*(n-1))/n, y0=0,y1=9.4, PY=function(v){return lin(v,y0,y1,H-B,T);};
+    var svg=E("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Stylometric distances"});
+    [2,4,6,8].forEach(function(g){svg.appendChild(E("line",{x1:L,y1:PY(g),x2:W-R,y2:PY(g),stroke:"var(--hair)","stroke-width":1}));
+      svg.appendChild(txt(L,PY(g)-4,g,"mono",{style:FM+";font-size:10.5px;fill:var(--faint)"}));});
+    d.forEach(function(o,i){
+      var x=L+i*(bw+gap), col=o.hi?"var(--e5)":"var(--faint)", op=o.hi?1:.5;
+      svg.appendChild(E("rect",{x:x,y:PY(o.v),width:bw,height:(H-B)-PY(o.v),rx:6,fill:col,"fill-opacity":op}));
+      svg.appendChild(txt(x+bw/2,PY(o.v)-8,o.v.toFixed(2),"mono",{"text-anchor":"middle",style:FM+";font-size:12.5px;font-weight:600;fill:var(--ink)"}));
+      svg.appendChild(txt(x+bw/2,H-B+20,o.k,"",{"text-anchor":"middle",style:FS+";font-size:12.5px;font-weight:600;fill:var(--muted)"}));
+      if(o.s) svg.appendChild(txt(x+bw/2,H-B+36,o.s,"",{"text-anchor":"middle",style:FS+";font-size:11px;fill:var(--faint)"}));
+    });
+    document.getElementById("c-stylo").appendChild(svg);
+  })();
+
+  // ---------- F5: interference two-line ----------
+  (function(){
+    var N=[1,2,3,5,8,13,21], e5=[.007,.008,.009,.009,.009,.009,.010], bm=[.094,.092,.086,.075,.059,.053,.047];
+    var W=680,H=320,L=52,R=96,T=24,B=50;
+    var PX=function(i){return lin(i,0,N.length-1,L,W-R);};
+    var y0=0,y1=.11, PY=function(v){return lin(v,y0,y1,H-B,T);};
+    var svg=E("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Interference gap versus number of decoys"});
+    [0,.02,.04,.06,.08,.10].forEach(function(g){
+      svg.appendChild(E("line",{x1:L,y1:PY(g),x2:W-R,y2:PY(g),stroke:"var(--hair)","stroke-width":1}));
+      svg.appendChild(txt(L-8,PY(g)+4,g.toFixed(2),"mono",{"text-anchor":"end",style:FM+";font-size:11px;fill:var(--faint)"}));
+    });
+    function line(arr,col,w){var p="";arr.forEach(function(v,i){p+=(i?"L":"M")+PX(i)+" "+PY(v)+" ";});
+      svg.appendChild(E("path",{d:p,fill:"none",stroke:col,"stroke-width":w,"stroke-linejoin":"round","stroke-linecap":"round"}));
+      arr.forEach(function(v,i){svg.appendChild(E("circle",{cx:PX(i),cy:PY(v),r:3.4,fill:col}));});}
+    // fill under bm
+    var f="";bm.forEach(function(v,i){f+=(i?"L":"M")+PX(i)+" "+PY(v)+" ";});f+="L"+PX(N.length-1)+" "+PY(0)+" L"+PX(0)+" "+PY(0)+"Z";
+    svg.appendChild(E("path",{d:f,fill:"var(--bm)","fill-opacity":.10}));
+    line(bm,"var(--bm)",2.6); line(e5,"var(--e5)",2.6);
+    N.forEach(function(v,i){svg.appendChild(txt(PX(i),H-B+20,v,"mono",{"text-anchor":"middle",style:FM+";font-size:11.5px;fill:var(--muted)"}));});
+    svg.appendChild(txt(PX(N.length-1)+10,PY(bm[bm.length-1])+4,"BM25","",{style:FS+";font-size:12.5px;font-weight:600;fill:var(--bm)"}));
+    svg.appendChild(txt(PX(N.length-1)+10,PY(e5[e5.length-1])+4,"e5","",{style:FS+";font-size:12.5px;font-weight:600;fill:var(--e5)"}));
+    svg.appendChild(txt((L+W-R)/2,H-6,"number of tone-matched wrong notes (decoys)","",{"text-anchor":"middle",style:FS+";font-size:12px;fill:var(--faint)"}));
+    document.getElementById("c-intf").appendChild(svg);
+  })();
+})();
+</script>
