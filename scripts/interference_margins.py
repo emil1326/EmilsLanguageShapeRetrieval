@@ -20,6 +20,7 @@ FACTS=[r["fact_id"] for r in jl("passages.jsonl")]
 AUTH=["opus","sonnet","haiku"]; TONES=["formal","casual","terse","franglais"]; N=21
 
 if __name__=="__main__":
+    import sys; sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     from sentence_transformers import SentenceTransformer
     loc=r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
     e5=SentenceTransformer(loc if os.path.isdir(loc) else "intfloat/multilingual-e5-small",device="cpu")
