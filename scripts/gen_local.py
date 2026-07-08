@@ -42,27 +42,38 @@ NOTE_SYS = ("You record facts into a personal memory as short notes. Given a pas
 QUERY_SYS = ("You search your own memory to recall a fact. Given a passage, write ONE short, realistic search "
              "query you would use to find it again — a query, not a summary; do not restate the whole thing. "
              "Output ONLY the query text, nothing else.")
+# RECALL = the motivating scenario (Fable audit fix): query written FROM the model's OWN note, blind to the source.
+RECALL_SYS = ("This is a note you wrote earlier in your memory. Later, you want to recall it. Write ONE short, "
+              "realistic search query you would fire to find THIS note again — a query, not a summary, do not "
+              "restate it. Output ONLY the query text, nothing else.")
 
 def main(kind, model, style_key="default", limit=None):
-    assert kind in ("notes", "queries") and style_key in STYLES
-    passages = jl(os.path.join(PUB, "passages.jsonl"))
-    if limit: passages = passages[:int(limit)]
+    assert kind in ("notes", "queries", "recall") and style_key in STYLES
     author = model if style_key == "default" else f"{model}/{style_key}"
-    outp = os.path.join(PUB, f"local_{kind}.jsonl")
+    # input source: passage (notes/queries) OR the model's OWN note (recall)
+    if kind == "recall":
+        own = [{"fact_id": r["fact_id"], "passage": r["text"]}
+               for r in jl(os.path.join(PUB, "local_notes.jsonl")) if r["author"] == author]
+        passages = own
+    else:
+        passages = jl(os.path.join(PUB, "passages.jsonl"))
+    if limit: passages = passages[:int(limit)]
+    outp = os.path.join(PUB, f"local_{'recall' if kind=='recall' else kind}.jsonl")
     done = {(r["fact_id"], r["author"]) for r in jl(outp)}
-    sys_base = NOTE_SYS if kind == "notes" else QUERY_SYS
+    sys_base = {"notes": NOTE_SYS, "queries": QUERY_SYS, "recall": RECALL_SYS}[kind]
     style = STYLES[style_key]
     system = sys_base + (("\nSTYLE: " + style) if style else "")
     todo = [p for p in passages if (p["fact_id"], author) not in done]
     workers = int(os.environ.get("GEN_WORKERS", "4"))
     lock = threading.Lock(); n = [0]; t0 = time.time()
     f = open(outp, "a", encoding="utf-8")
+    label = "Note" if kind == "recall" else "Passage"
     def work(p):
         try:
-            text = ollama(model, "Passage:\n" + p["passage"], system)
+            text = ollama(model, label + ":\n" + p["passage"], system)
         except Exception as e:
             print(f"  ! {p['fact_id']} failed: {e}"); return
-        text = text.strip().strip('"').split("\n")[0].strip() if kind == "queries" else text.strip().strip('"')
+        text = text.strip().strip('"').split("\n")[0].strip() if kind in ("queries", "recall") else text.strip().strip('"')
         row = {"fact_id": p["fact_id"], "author": author, "model_id": model, "condition": style_key, "text": text}
         with lock:
             f.write(json.dumps(row, ensure_ascii=False) + "\n"); f.flush(); n[0] += 1
