@@ -1,0 +1,18 @@
+{
+  "human": {
+    "mean_max_sim_to_hardpool": 0.8622848443190256,
+    "n": 150
+  },
+  "opus": {
+    "mean_max_sim_to_hardpool": 0.8594401522477468,
+    "n": 150
+  },
+  "sonnet": {
+    "mean_max_sim_to_hardpool": 0.8622606567541758,
+    "n": 150
+  },
+  "haiku": {
+    "mean_max_sim_to_hardpool": 0.8584444808959961,
+    "n": 150
+  }
+}
