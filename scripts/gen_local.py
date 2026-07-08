@@ -30,12 +30,20 @@ STYLES = {
 def jl(p): return [json.loads(l) for l in open(p, encoding="utf-8")] if os.path.exists(p) else []
 
 def ollama(model, prompt, system, temperature=0.3, timeout=180):
-    body = json.dumps({"model": model, "prompt": prompt, "system": system, "keep_alive": "30s",
-                       "stream": False, "options": {"temperature": temperature,
-                       "num_ctx": 2048, "num_predict": 300}}).encode()
-    req = urllib.request.Request(OLLAMA, data=body, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read())["response"].strip()
+    # think=False: qwen3.5 is a reasoning model; without this it spends the token budget
+    # "thinking" and emits an empty answer. Ignored by non-reasoning models.
+    body = {"model": model, "prompt": prompt, "system": system, "keep_alive": "30s",
+            "stream": False, "think": False,
+            "options": {"temperature": temperature, "num_ctx": 2048, "num_predict": 400}}
+    def call(b):
+        req = urllib.request.Request(OLLAMA, data=json.dumps(b).encode(), headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read()).get("response", "").strip()
+    try:
+        return call(body)
+    except urllib.error.HTTPError:            # model may not accept think param -> retry without it
+        body.pop("think", None)
+        return call(body)
 
 NOTE_SYS = ("You record facts into a personal memory as short notes. Given a passage, write ONE note that "
             "records the SAME information — same facts and numbers, add nothing, drop nothing — in 1-3 sentences. "
@@ -70,11 +78,16 @@ def main(kind, model, style_key="default", limit=None):
     f = open(outp, "a", encoding="utf-8")
     label = "Note" if kind == "recall" else "Passage"
     def work(p):
-        try:
-            text = ollama(model, label + ":\n" + p["passage"], system)
-        except Exception as e:
-            print(f"  ! {p['fact_id']} failed: {e}"); return
+        text = ""
+        for attempt in range(2):                       # one retry on empty
+            try:
+                text = ollama(model, label + ":\n" + p["passage"], system)
+            except Exception as e:
+                print(f"  ! {p['fact_id']} failed: {e}"); text = ""
+            if text.strip(): break
         text = text.strip().strip('"').split("\n")[0].strip() if kind in ("queries", "recall") else text.strip().strip('"')
+        if not text.strip():
+            print(f"  ! {p['fact_id']} empty after retry — skipping (will retry on re-run)"); return
         row = {"fact_id": p["fact_id"], "author": author, "model_id": model, "condition": style_key, "text": text}
         with lock:
             f.write(json.dumps(row, ensure_ascii=False) + "\n"); f.flush(); n[0] += 1
