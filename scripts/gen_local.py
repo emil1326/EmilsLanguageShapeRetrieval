@@ -30,8 +30,9 @@ STYLES = {
 def jl(p): return [json.loads(l) for l in open(p, encoding="utf-8")] if os.path.exists(p) else []
 
 def ollama(model, prompt, system, temperature=0.3, timeout=180):
-    body = json.dumps({"model": model, "prompt": prompt, "system": system, "keep_alive": "10m",
-                       "stream": False, "options": {"temperature": temperature}}).encode()
+    body = json.dumps({"model": model, "prompt": prompt, "system": system, "keep_alive": "30s",
+                       "stream": False, "options": {"temperature": temperature,
+                       "num_ctx": 2048, "num_predict": 300}}).encode()
     req = urllib.request.Request(OLLAMA, data=body, headers={"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())["response"].strip()
