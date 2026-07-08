@@ -36,3 +36,5 @@ tmp/
 # NOTE: corpus/ and results/ ARE tracked on purpose. They are the study's
 # committed data artifacts (notes, queries, metrics, provenance), not build
 # output. See docs/decisions/0001 for why the corpus is a versioned artifact.
+
+.audit_tmp
