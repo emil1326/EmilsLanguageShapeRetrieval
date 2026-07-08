@@ -10,7 +10,7 @@
 
 In a persistent memory system, notes written by one model are later retrieved through a fixed third-party embedder. We ask whether a note is retrieved more easily by a query in the *same authorial voice* — a "language-shape" effect beyond meaning and word-overlap — holding semantic content fixed and the retriever (`intfloat/multilingual-e5-small`) fixed. Across a corpus of 150 real query–passage pairs (MS MARCO), we generate the same content in many voices: a human passage, three Claude tiers each in five registers (natural plus four deliberately imposed tones), and three cross-family local models (Llama, Qwen, Gemma). We query in three matched ways — the real human query, each model's passage-derived query, and each model's **own-note recall query** (written from what it wrote) — and evaluate with a **same-content competition** in which only phrasing can break ties, always against a BM25 lexical baseline.
 
-The result is specific. When a model recalls its **own** note, it prefers that note over identical-content peers *beyond* what word-overlap explains: a small but statistically significant semantic residual (self-pick e5 0.498 vs BM25 0.436; paired e5−BM25 residual **+0.062, CI [+0.002, +0.120]**). This is exactly the scenario the phenomenon was first noticed in, and it vanishes when queries are derived from the source passage instead of the model's own note. Two effects that *look* like shape are not: deliberately matching a note's register (formal/casual/terse/franglais) strongly aids retrieval but is **lexical** (BM25 exceeds e5), and within-family author identity (opus vs sonnet vs haiku) is **null**. Separately, real human queries show no semantic preference for human- over AI-written notes of the same content beyond lexical overlap. The bottom line: there is a genuine but faint *semantic self-recall* effect and no broad geometric author-shape effect — measured under a paraphrase task that, we argue, structurally under-powers the phenomenon. The design was hardened through two independent adversarial audits (§6.6); the natural stronger instrument, a conversation-summary note task, is specified in §8.1.
+The result is specific, and model-dependent. When each of six models (Opus/Sonnet/Haiku/Llama/Qwen/Gemma) recalls its **own** note against five identical-content rivals, self-*picking* is near-universal — but the part that survives the lexical baseline, the genuine embedding-geometry, is **not** universal. It is pronounced in **Qwen** (residual +0.207), real in **Llama** (+0.107), and null or purely lexical in the others — including the entire **Claude family** (pooled within-Claude residual −0.009). Pooled across all six models the semantic self-recall residual is small but significant (**+0.049, CI [+0.012, +0.084]**), and it collapses to chance if queries are derived from the source passage rather than the model's own note. Two effects that *look* like shape are not: deliberately matching a note's register (formal/casual/terse/franglais) strongly aids retrieval but is **lexical** (BM25 ≥ e5); and separately, real human queries show no semantic preference for human- over AI-written notes of the same content beyond word-overlap. The bottom line: models preferentially recall their own writing, but whether that reflects genuine geometry or mere word-overlap **depends on the model** — a real semantic effect in some (Qwen, Llama), absent within the Claude tier — and all of it is measured under a paraphrase task that, we argue, structurally under-powers the phenomenon. The design was hardened through two independent adversarial audits (§6.6); the natural stronger instrument, a conversation-summary note task, is specified in §8.1.
 
 ---
 
@@ -126,15 +126,37 @@ Read the grid two ways. **Down a column** (fix a note-author, vary who queries) 
 
 Each cell below is the rate at which a query-author (row) ranks a note-author's (column) note #1 out of the same-content group; the **diagonal is self-pick**, chance is 1/k, and e5 is shown beside BM25 so the *diagonal-minus-lexical* — the residual shape signal — is visible directly.
 
-**Cross-family, own-note recall queries** (Llama / Qwen / Gemma; chance 0.333):
+**Self-recall — the full six-model competition** (each model queries from its own note; all six same-content notes compete; chance 0.167). The who-picks-whose grid on e5 (row = query-author, column = note-author):
 
-| e5 · q \ note | llama | qwen | gemma |    | BM25 · q \ note | llama | qwen | gemma |
-|---|---|---|---|---|---|---|---|---|
-| **llama** | **0.507** | 0.227 | 0.267 |    | **llama** | **0.493** | 0.213 | 0.293 |
-| **qwen**  | 0.227 | **0.573** | 0.200 |    | **qwen**  | 0.387 | **0.347** | 0.267 |
-| **gemma** | 0.287 | 0.300 | **0.413** |    | **gemma** | 0.340 | 0.193 | **0.467** |
+| e5 · q \ note | opus | sonnet | haiku | llama | qwen | gemma |
+|---|---|---|---|---|---|---|
+| **opus**   | 0.193 | 0.153 | 0.213 | 0.140 | 0.147 | 0.153 |
+| **sonnet** | 0.167 | 0.193 | 0.180 | 0.167 | 0.147 | 0.147 |
+| **haiku**  | 0.093 | 0.113 | **0.407** | 0.133 | 0.147 | 0.107 |
+| **llama**  | 0.093 | 0.093 | 0.147 | **0.327** | 0.127 | 0.213 |
+| **qwen**   | 0.073 | 0.120 | 0.140 | 0.153 | **0.380** | 0.133 |
+| **gemma**  | 0.080 | 0.127 | 0.140 | 0.180 | 0.173 | **0.300** |
 
-The e5 diagonal is clearly elevated — each model's recall query prefers *its own* note, above chance (0.333) and above every off-diagonal entry — and it sits *above* the BM25 diagonal (mean 0.498 vs 0.436). Qwen is the sharpest case: it recalls its own note 0.573 on e5 but only 0.347 on BM25, i.e. **largely semantic, not lexical**. This is the self-recall effect.
+Self-*picking* is near-universal — the diagonal is the row-max for five of six models (Opus is the exception, narrowly edged by Haiku's note). But whether the self-pick survives the lexical control varies sharply by model. Per-model self-recall, e5 vs BM25 (chance 0.167):
+
+| model | e5 | BM25 | **residual (e5−BM25)** | |
+|---|---|---|---|---|
+| **qwen**   | 0.380 | 0.173 | **+0.207 [+0.127, +0.287]** | strong, semantic |
+| **llama**  | 0.327 | 0.220 | **+0.107 [+0.013, +0.200]** | real, semantic |
+| gemma  | 0.300 | 0.227 | +0.073 [−0.013, +0.160] | n.s. |
+| opus   | 0.193 | 0.147 | +0.047 [−0.033, +0.127] | n.s. |
+| sonnet | 0.193 | 0.153 | +0.040 [−0.033, +0.113] | n.s. |
+| **haiku**  | 0.407 | 0.587 | **−0.180 [−0.280, −0.080]** | self-recalls, but *lexically* |
+| **pooled** | 0.300 | 0.251 | **+0.049 [+0.012, +0.084]** | small, significant |
+
+The semantic self-recall — a self-pick that survives word-overlap — is **not a general property of language models**. It is pronounced in **Qwen** (+0.207), real in **Llama** (+0.107), null in Gemma/Opus/Sonnet, and in **Haiku** actually *negative*: Haiku picks its own note often (0.41) but BM25 does it *better* than e5, so its self-recall is lexical, not geometric. The pooled +0.049 is significant but modest and carried by the two local models.
+
+Splitting by family, on identical own-note-recall footing, makes it clean:
+
+- **Cross-family** (Llama/Qwen/Gemma, chance ⅓): pooled e5 0.498, BM25 0.436, residual **+0.062 [+0.002, +0.120]** — significant, but essentially a Qwen effect (Qwen +0.227; Llama and Gemma residuals cross zero).
+- **Within-Claude** (Opus/Sonnet/Haiku, chance ⅓): pooled e5 0.433, BM25 0.442, residual **−0.009 [−0.067, +0.047]** — **null**. Claude models do pick their own note above chance (Haiku 0.61, Sonnet 0.37, Opus 0.33), but not *beyond lexical overlap*.
+
+So the geometric self-recall effect lives on the **cross-family / specific-model** side — Qwen above all — and is **absent within the Claude family**. (With passage-derived queries instead of own-note queries the whole effect collapses to chance, confirming it is the *recall* scenario that carries it.)
 
 **Tone alignment, Claude pooled** (formal / casual / terse / franglais; chance 0.250):
 
@@ -147,35 +169,26 @@ The e5 diagonal is clearly elevated — each model's recall query prefers *its o
 
 Tone-matching is strong on the diagonal (formal 0.71, franglais 0.64) but it is **lexical**: BM25 meets or beats e5 on the diagonal (terse 0.436 vs 0.251; franglais 0.720 vs 0.636), so the semantic retriever *discounts* the match rather than being driven by it. Two texture details fall out of the grid: `formal` notes are a **general attractor** (their column is high even for casual/terse queries), and `franglais` is the most **self-contained** register (almost never picked by another tone's query — the 0.00–0.02 column).
 
-**Within-Claude author, own passage-query** (Opus / Sonnet / Haiku; chance 0.333):
+**Summary of the three shape questions.**
 
-| e5 · q \ note | opus | sonnet | haiku |
-|---|---|---|---|
-| **opus**   | 0.307 | 0.340 | 0.353 |
-| **sonnet** | 0.380 | 0.267 | 0.353 |
-| **haiku**  | 0.300 | 0.300 | 0.400 |
+| hypothesis | instrument | result |
+|---|---|---|
+| **H1 — self-recall** | 6-model same-content competition, own-note queries | self-*picking* is near-universal, but the *semantic residual* is **model-specific**: Qwen +0.207, Llama +0.107 (significant); Gemma/Opus/Sonnet null; Haiku lexical (−0.180). Pooled +0.049 (sig); **null within the Claude family** (−0.009). |
+| **H2 — tone alignment** | tone-matched query vs 4 registers | strong self-pick but **lexical** — BM25 ≥ e5 (pooled residual −0.056 [−0.081, −0.031]). |
+| **H3 — within-family author** | Opus/Sonnet/Haiku, same content | **null** — own-note residual −0.009; on passage-queries the diagonal sits at chance. |
 
-The diagonal sits *at* chance (mean ≈ 0.33; Opus and Sonnet even pick a sibling's note more often than their own) — **no within-family author self-preference**.
-
-**The residuals (the shape claim, paired e5−BM25 self-pick over facts):**
-
-| test | chance | e5 diag | BM25 diag | **residual** | reading |
-|---|---|---|---|---|---|
-| **1 — self-recall** (cross-family, own-note query) | .333 | .498 | .436 | **+0.062 [+0.002, +0.120]** | **real, positive** |
-| 2 — tone alignment | .250 | .492 | .548 | −0.056 [−0.081, −0.031] | lexical |
-| 3 — within-family author | .333 | .399 | .422 | −0.023 [−0.048, +0.001] | null |
-
-So H1 (self-recall) is **supported** — a small, significant semantic residual, and it collapses to chance (e5 ≈ 0.373) if the query is written from the passage instead of the model's own note. H2 (tone alignment) is real but **lexical**, not geometric. H3 (within-family author) is **null**. The self-recall effect is faint (the CI grazes zero) and measured under a paraphrase task that §8.1 argues under-powers it.
+The signal is in H1, but its honest form is narrow: models near-universally *pick* their own note, yet the part that survives a paraphrase-invariant embedder — the genuine geometry, not word-overlap — appears only in **some** models (Qwen most, Llama next) and **not within the Claude family**. H2 tone-matching is lexical, not geometric. And all of it is measured under a paraphrase note task that §8.1 argues under-powers the phenomenon.
 
 ### 6.5 What it means
 
 Pulling the threads together:
 
-- There is a **real, if faint, semantic self-recall effect** (Test 1): a model's own recall query aligns with its own note's shape beyond lexical overlap. The phenomenon that started this study is not an artifact — but it is small, and it lives specifically in the *self-recall* case, not in generic cross-author retrieval.
-- **Deliberate style-matching and human-vs-AI authorship are not geometric** (Test 2, §6.2): they move a lexical retriever, and e5 sees past them. Within-family author identity does not move retrieval at all (Test 3).
-- The one place the effect appears is also the place a paraphrase task least suppresses it — the model's own compressed framing of what it wrote. That points directly at the design limit in §8.1.
+- **Models near-universally recall their own writing** — self-pick is the row-max for five of six models — so the phenomenon that started this study is real at the behavioural level, not an artifact.
+- **But "genuine shape" (beyond word-overlap) is model-specific, not a law of language models.** It is pronounced in Qwen, real in Llama, and absent or purely lexical elsewhere — including the whole Claude family, where self-recall is either at chance (Opus/Sonnet) or lexical (Haiku). So the effect the original observation reached for exists, but it is a property of *particular* models rather than of models in general, and it did not reproduce within the family the observation came from.
+- **Deliberate style-matching and human-vs-AI authorship are not geometric** (§6.4 tones, §6.2): they move a lexical retriever, and e5 sees past them.
+- Every place the geometric effect *does* appear is the self-recall case — the model's own compressed framing of what it wrote — which is exactly where a paraphrase task least suppresses shape, pointing straight at the design limit in §8.1.
 
-For a memory-system builder today: coupling a memory to one model's voice carries, at most, a small semantic self-recall advantage and no penalty for using AI-written notes under a paraphrase-invariant embedder. Whether the effect grows under realistic memory formation (summaries, not paraphrases) is the open question.
+For a memory-system builder today: coupling a memory to one model's voice may carry a small self-recall advantage *for some base models* (notably Qwen), no reliable advantage for others, and no penalty for using AI-written notes under a paraphrase-invariant embedder. Whether the effect is larger and more general under realistic memory formation (summaries, not paraphrases) is the open question §8.1 exists to answer.
 
 ### 6.6 A note on method evolution and audits
 
@@ -221,4 +234,4 @@ Results reproduce from the **committed corpus** (generation is not bit-determini
 
 ---
 
-*Changelog.* `0.6.1-matrices` (2026-07-07) — §6.3 replaced with the full 7-author cross-author retrieval matrix in three metrics (HIT@1/HIT@5/MRR); §6.4 replaced with the full same-content competition grids (cross-family, tones, within-Claude) shown in e5 AND BM25 side by side, cell = who-picks-whose-note, plus the residual summary. `scripts/matrix_full.py`, `results/matrices.md`.  `0.6` (2026-07-07) — full professional rewrite: single clean narrative leading with the same-content self-recall finding; audit history compressed to §6.6; the retracted "illusion" reading removed from the body (recorded in `docs/decisions/0003`); §5 rewritten to the method actually run (MS MARCO corpus, cross-family models, imposed tones, own-note queries, same-content competition); §8 leads with the paraphrase-vs-summary limitation. Prior per-arm changelog and intermediate numbers are preserved in git history and the decision records.
+*Changelog.* `0.7-full-selfrecall` (2026-07-07) — generated Claude own-note recall queries (audit-parity with local models) and ran the complete 6-model self-recall competition. Key refinement: self-*picking* is near-universal but the semantic residual is MODEL-SPECIFIC (Qwen +0.207, Llama +0.107; null/lexical for Gemma/Opus/Sonnet/Haiku; pooled +0.049; null within-Claude). §6.4 rewritten with the full 6×6 matrix + per-model table; Abstract/§6.5 updated. `scripts/analysis_selfrecall.py`.  `0.6.1-matrices` (2026-07-07) — §6.3 replaced with the full 7-author cross-author retrieval matrix in three metrics (HIT@1/HIT@5/MRR); §6.4 replaced with the full same-content competition grids (cross-family, tones, within-Claude) shown in e5 AND BM25 side by side, cell = who-picks-whose-note, plus the residual summary. `scripts/matrix_full.py`, `results/matrices.md`.  `0.6` (2026-07-07) — full professional rewrite: single clean narrative leading with the same-content self-recall finding; audit history compressed to §6.6; the retracted "illusion" reading removed from the body (recorded in `docs/decisions/0003`); §5 rewritten to the method actually run (MS MARCO corpus, cross-family models, imposed tones, own-note queries, same-content competition); §8 leads with the paraphrase-vs-summary limitation. Prior per-arm changelog and intermediate numbers are preserved in git history and the decision records.
