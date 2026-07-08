@@ -78,9 +78,9 @@ The corpus is 150 facts, each realized as: the human passage; Opus/Sonnet/Haiku 
 
 Do real human queries retrieve a human-written note better than an AI rewrite of the same content? Using the self-distraction retrieval with mined hard negatives, the human note's advantage over the AI rewrites is **+0.011 at HIT@1 (CI [−0.011, +0.034]) and +0.007 on MRR (CI [−0.008, +0.021]) — not significant** on the semantic retriever. It is significant only on BM25 (+0.094), which is pure word-overlap and partly a selection artifact (MS MARCO passages are chosen for lexically matching their query). So, on a paraphrase-invariant embedder, **AI-authored memory notes are not a retrieval liability** — a directly useful result for memory-system builders. This is an *authorship* question, not a shape one: the human query and the note here do not share a voice.
 
-### 6.3 The cross-author retrieval matrix
+### 6.3 The cross-author retrieval matrix — recall in a realistic corpus (shape-blind by construction)
 
-The classic grid: for each note-author (column) we build a realistic corpus — that author's 150 notes plus the 8,828 mined hard negatives — and run each query-author's (row) own natural query, recording where the target note lands. Rows are query-authors, columns are note-authors; the diagonal is same-author on both sides. Seven authors span a human, three Claude tiers, and three model families.
+The first of two complementary views. The classic grid: for each note-author (column) we build a realistic corpus — that author's 150 notes plus the 8,828 mined hard negatives — and run each query-author's (row) own natural query, recording where the target note lands. Because the note competes only against *unrelated* passages, this view measures overall findability, not shape (§6.4 isolates shape). Rows are query-authors, columns are note-authors; the diagonal is same-author on both sides. Seven authors span a human, three Claude tiers, and three model families.
 
 **HIT@1 (e5).**
 
@@ -122,7 +122,9 @@ Read the grid two ways. **Down a column** (fix a note-author, vary who queries) 
 
 ### 6.4 Same-content competition: the shape test, cell by cell
 
-The primary instrument. Now the competing documents are the *same content written by the different authors/tones*, so **only phrasing can break the tie**. Each cell is the rate at which a query-author (row) ranks a note-author's (column) note #1 out of the group; the **diagonal is self-pick**, chance is 1/k, and showing e5 beside BM25 makes the *diagonal-minus-lexical* — the residual shape signal — visible directly.
+**Why a second matrix, and why the numbers are so different from §6.3.** §6.3 measures a different task and cannot, even in principle, reveal shape. There, note-author A's note is hidden among ~9,000 *unrelated* notes; finding it is easy (≈0.9) and depends only on whether the query is on-topic — since nothing else is about that fact, *who wrote the note is irrelevant*, so there is no room for a shape effect to show. This section removes that crutch. For each fact we place the **same content written by the different authors/tones side by side** and ask which version a query ranks first: the competitors are now identical in meaning, so **the only thing that can break the tie is phrasing / voice**. That makes the task hard — self-pick hovers near the 1/k chance line, not near 1.0 — and it makes it *diagnostic*: any lift above chance, and any gap between e5 and BM25, is shape rather than topicality. (So §6.3's ~0.9 cells and §6.4's ~0.3–0.7 cells are not in tension; they answer "can you find it at all" vs "when only voice differs, do you prefer your own".)
+
+Each cell below is the rate at which a query-author (row) ranks a note-author's (column) note #1 out of the same-content group; the **diagonal is self-pick**, chance is 1/k, and e5 is shown beside BM25 so the *diagonal-minus-lexical* — the residual shape signal — is visible directly.
 
 **Cross-family, own-note recall queries** (Llama / Qwen / Gemma; chance 0.333):
 
