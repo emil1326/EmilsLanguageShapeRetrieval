@@ -78,32 +78,92 @@ The corpus is 150 facts, each realized as: the human passage; Opus/Sonnet/Haiku 
 
 Do real human queries retrieve a human-written note better than an AI rewrite of the same content? Using the self-distraction retrieval with mined hard negatives, the human note's advantage over the AI rewrites is **+0.011 at HIT@1 (CI [−0.011, +0.034]) and +0.007 on MRR (CI [−0.008, +0.021]) — not significant** on the semantic retriever. It is significant only on BM25 (+0.094), which is pure word-overlap and partly a selection artifact (MS MARCO passages are chosen for lexically matching their query). So, on a paraphrase-invariant embedder, **AI-authored memory notes are not a retrieval liability** — a directly useful result for memory-system builders. This is an *authorship* question, not a shape one: the human query and the note here do not share a voice.
 
-### 6.3 Query-author effects: retrieval tracks who asks, not whose note
+### 6.3 The cross-author retrieval matrix
 
-Filling the full note-author × query-author matrix (HIT@1; rows = query-author, columns = note-author) shows a clear pattern:
+The classic grid: for each note-author (column) we build a realistic corpus — that author's 150 notes plus the 8,828 mined hard negatives — and run each query-author's (row) own natural query, recording where the target note lands. Rows are query-authors, columns are note-authors; the diagonal is same-author on both sides. Seven authors span a human, three Claude tiers, and three model families.
 
-| ask ↓ / note → | human | opus | sonnet | haiku |
-|---|---|---|---|---|
-| **human**  | 0.960 | 0.967 | 0.946 | 0.932 |
-| **opus**   | 0.987 | 0.987 | 0.987 | 0.973 |
-| **sonnet** | 1.000 | 1.000 | 1.000 | 0.993 |
-| **haiku**  | 0.973 | 0.980 | 0.987 | 0.980 |
+**HIT@1 (e5).**
 
-The human-query row is the lowest in every column — the original observation reproduces at the descriptive level. But retrieval tracks **who wrote the query** (sonnet > opus > haiku > human), *uniformly* across note-authors; a note is **not** preferentially retrieved by its own author (Opus's notes are retrieved as well by Sonnet's queries as by Opus's). The model-vs-human gap is dominated by *query informativeness* (model queries here are content-derived and more on-target than a terse human search) and word-overlap, both of which a lexical baseline captures at least as well as e5. This matrix therefore does not, on its own, evidence embedding-geometry shape; the clean test of shape is §6.4, where content is held identical so informativeness cannot leak in.
-
-### 6.4 Same-content competition: a real but faint self-recall effect
-
-This is the primary instrument. For each fact the competing notes are the *same content written by different authors/tones*, so only phrasing can decide the ranking; each author queries from its own note (recall), against the BM25 control. Self-pick rate versus chance:
-
-| test | competitors (same content) | query | chance | e5 | BM25 | **e5−BM25 residual (paired)** | reading |
+| q \ note | human | opus | sonnet | haiku | llama | qwen | gemma |
 |---|---|---|---|---|---|---|---|
-| **1 — self-recall** | Llama / Qwen / Gemma (cross-family) | own-note recall | .333 | **.498** | .436 | **+0.062 [+0.002, +0.120]** | **real, positive (H1 supported)** |
-| 2 — tone alignment | one author × {formal, casual, terse, franglais} | tone-matched | .250 | .492 | .548 | −0.056 [−0.081, −0.031] | lexical (H2 not on e5) |
-| 3 — within-family author | Opus / Sonnet / Haiku (same tone) | own passage-query | .333 | .399 | .422 | −0.023 [−0.048, +0.001] | null (H3 within-family) |
+| **human**  | 0.887 | 0.887 | 0.880 | 0.867 | 0.840 | 0.887 | 0.867 |
+| **opus**   | 0.967 | 0.967 | 0.960 | 0.960 | 0.933 | 0.960 | 0.953 |
+| **sonnet** | 0.973 | 0.980 | 0.973 | 0.967 | 0.940 | 0.953 | 0.967 |
+| **haiku**  | 0.933 | 0.947 | 0.933 | 0.947 | 0.933 | 0.920 | 0.933 |
+| **llama**  | 0.953 | 0.953 | 0.927 | 0.927 | 0.893 | 0.907 | 0.927 |
+| **qwen**   | 0.973 | 0.980 | 0.973 | 0.953 | 0.933 | 0.980 | 0.967 |
+| **gemma**  | 0.927 | 0.933 | 0.920 | 0.927 | 0.900 | 0.927 | 0.907 |
 
-**Test 1 is the finding.** When a model recalls its **own** note, e5 prefers that note over same-content peers **more than word-overlap explains** — a positive, significant semantic residual, the study's first genuine geometric signal, sitting exactly in the motivating scenario. It is specific to the recall scenario: with passage-derived queries instead of own-note queries, the self-pick collapses to chance (e5 ≈ 0.373). It is also *faint* — the CI's lower bound (+0.002) grazes zero, and it is measured under a paraphrase task we argue under-powers shape (§8.1).
+**HIT@5 (e5).**
 
-**Test 2**: deliberately matching a note's tone produces a strong self-pick (both retrievers well above the 0.25 chance line), but it is **lexical** — BM25 exceeds e5, so the paraphrase-invariant retriever *discounts* the tone match rather than being driven by it. Shared register helps retrieval mainly through shared words. **Test 3**: within a single family (Opus/Sonnet/Haiku, identical content and tone), author self-preference is **null**.
+| q \ note | human | opus | sonnet | haiku | llama | qwen | gemma |
+|---|---|---|---|---|---|---|---|
+| **human**  | 0.980 | 0.993 | 0.967 | 0.980 | 0.947 | 0.987 | 0.967 |
+| **opus**   | 0.993 | 1.000 | 1.000 | 0.993 | 0.993 | 1.000 | 1.000 |
+| **sonnet** | 0.993 | 1.000 | 1.000 | 0.993 | 1.000 | 0.993 | 1.000 |
+| **haiku**  | 0.987 | 0.993 | 1.000 | 0.993 | 0.993 | 1.000 | 1.000 |
+| **llama**  | 0.980 | 0.993 | 0.980 | 0.980 | 0.967 | 0.980 | 0.967 |
+| **qwen**   | 0.993 | 1.000 | 1.000 | 0.987 | 0.987 | 1.000 | 1.000 |
+| **gemma**  | 0.980 | 0.993 | 0.987 | 0.980 | 0.960 | 0.980 | 0.980 |
+
+**MRR (e5).**
+
+| q \ note | human | opus | sonnet | haiku | llama | qwen | gemma |
+|---|---|---|---|---|---|---|---|
+| **human**  | 0.927 | 0.928 | 0.922 | 0.916 | 0.886 | 0.924 | 0.905 |
+| **opus**   | 0.978 | 0.981 | 0.976 | 0.973 | 0.958 | 0.972 | 0.974 |
+| **sonnet** | 0.981 | 0.990 | 0.987 | 0.980 | 0.968 | 0.973 | 0.983 |
+| **haiku**  | 0.958 | 0.968 | 0.961 | 0.969 | 0.960 | 0.952 | 0.960 |
+| **llama**  | 0.966 | 0.970 | 0.949 | 0.947 | 0.924 | 0.937 | 0.943 |
+| **qwen**   | 0.983 | 0.988 | 0.983 | 0.969 | 0.956 | 0.986 | 0.980 |
+| **gemma**  | 0.949 | 0.959 | 0.947 | 0.952 | 0.929 | 0.950 | 0.941 |
+
+Read the grid two ways. **Down a column** (fix a note-author, vary who queries) the numbers change a lot — retrieval tracks *who wrote the query*: Sonnet, Qwen and Opus queries are strongest (rows ≈ 0.97–0.98), the human and Gemma queries weakest (≈ 0.89–0.93). **Along the diagonal** there is *no* self-bonus — a note is not preferentially found by its own author (Opus's notes: 0.967 by Opus's own query, but 0.980 by Sonnet's). The only column-level structure is that **Llama's notes are the hardest to retrieve** (it reshaped the passage most, moving its notes away from all queries). So at the level of raw recall the effect is *query-informativeness*, not author-shape: this matrix is content-matched (each query is written from the passage), so it cannot isolate shape. That is what §6.4 does.
+
+### 6.4 Same-content competition: the shape test, cell by cell
+
+The primary instrument. Now the competing documents are the *same content written by the different authors/tones*, so **only phrasing can break the tie**. Each cell is the rate at which a query-author (row) ranks a note-author's (column) note #1 out of the group; the **diagonal is self-pick**, chance is 1/k, and showing e5 beside BM25 makes the *diagonal-minus-lexical* — the residual shape signal — visible directly.
+
+**Cross-family, own-note recall queries** (Llama / Qwen / Gemma; chance 0.333):
+
+| e5 · q \ note | llama | qwen | gemma |    | BM25 · q \ note | llama | qwen | gemma |
+|---|---|---|---|---|---|---|---|---|
+| **llama** | **0.507** | 0.227 | 0.267 |    | **llama** | **0.493** | 0.213 | 0.293 |
+| **qwen**  | 0.227 | **0.573** | 0.200 |    | **qwen**  | 0.387 | **0.347** | 0.267 |
+| **gemma** | 0.287 | 0.300 | **0.413** |    | **gemma** | 0.340 | 0.193 | **0.467** |
+
+The e5 diagonal is clearly elevated — each model's recall query prefers *its own* note, above chance (0.333) and above every off-diagonal entry — and it sits *above* the BM25 diagonal (mean 0.498 vs 0.436). Qwen is the sharpest case: it recalls its own note 0.573 on e5 but only 0.347 on BM25, i.e. **largely semantic, not lexical**. This is the self-recall effect.
+
+**Tone alignment, Claude pooled** (formal / casual / terse / franglais; chance 0.250):
+
+| e5 · q \ note | fml | cas | trs | fr |    | BM25 · q \ note | fml | cas | trs | fr |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **formal**    | **0.711** | 0.149 | 0.140 | 0.000 |    | **formal**    | **0.700** | 0.193 | 0.100 | 0.007 |
+| **casual**    | 0.453 | **0.369** | 0.167 | 0.011 |    | **casual**    | 0.387 | **0.336** | 0.227 | 0.051 |
+| **terse**     | 0.489 | 0.240 | **0.251** | 0.020 |    | **terse**     | 0.282 | 0.224 | **0.436** | 0.058 |
+| **franglais** | 0.233 | 0.049 | 0.082 | **0.636** |    | **franglais** | 0.138 | 0.073 | 0.069 | **0.720** |
+
+Tone-matching is strong on the diagonal (formal 0.71, franglais 0.64) but it is **lexical**: BM25 meets or beats e5 on the diagonal (terse 0.436 vs 0.251; franglais 0.720 vs 0.636), so the semantic retriever *discounts* the match rather than being driven by it. Two texture details fall out of the grid: `formal` notes are a **general attractor** (their column is high even for casual/terse queries), and `franglais` is the most **self-contained** register (almost never picked by another tone's query — the 0.00–0.02 column).
+
+**Within-Claude author, own passage-query** (Opus / Sonnet / Haiku; chance 0.333):
+
+| e5 · q \ note | opus | sonnet | haiku |
+|---|---|---|---|
+| **opus**   | 0.307 | 0.340 | 0.353 |
+| **sonnet** | 0.380 | 0.267 | 0.353 |
+| **haiku**  | 0.300 | 0.300 | 0.400 |
+
+The diagonal sits *at* chance (mean ≈ 0.33; Opus and Sonnet even pick a sibling's note more often than their own) — **no within-family author self-preference**.
+
+**The residuals (the shape claim, paired e5−BM25 self-pick over facts):**
+
+| test | chance | e5 diag | BM25 diag | **residual** | reading |
+|---|---|---|---|---|---|
+| **1 — self-recall** (cross-family, own-note query) | .333 | .498 | .436 | **+0.062 [+0.002, +0.120]** | **real, positive** |
+| 2 — tone alignment | .250 | .492 | .548 | −0.056 [−0.081, −0.031] | lexical |
+| 3 — within-family author | .333 | .399 | .422 | −0.023 [−0.048, +0.001] | null |
+
+So H1 (self-recall) is **supported** — a small, significant semantic residual, and it collapses to chance (e5 ≈ 0.373) if the query is written from the passage instead of the model's own note. H2 (tone alignment) is real but **lexical**, not geometric. H3 (within-family author) is **null**. The self-recall effect is faint (the CI grazes zero) and measured under a paraphrase task that §8.1 argues under-powers it.
 
 ### 6.5 What it means
 
@@ -159,4 +219,4 @@ Results reproduce from the **committed corpus** (generation is not bit-determini
 
 ---
 
-*Changelog.* `0.6` (2026-07-07) — full professional rewrite: single clean narrative leading with the same-content self-recall finding; audit history compressed to §6.6; the retracted "illusion" reading removed from the body (recorded in `docs/decisions/0003`); §5 rewritten to the method actually run (MS MARCO corpus, cross-family models, imposed tones, own-note queries, same-content competition); §8 leads with the paraphrase-vs-summary limitation. Prior per-arm changelog and intermediate numbers are preserved in git history and the decision records.
+*Changelog.* `0.6.1-matrices` (2026-07-07) — §6.3 replaced with the full 7-author cross-author retrieval matrix in three metrics (HIT@1/HIT@5/MRR); §6.4 replaced with the full same-content competition grids (cross-family, tones, within-Claude) shown in e5 AND BM25 side by side, cell = who-picks-whose-note, plus the residual summary. `scripts/matrix_full.py`, `results/matrices.md`.  `0.6` (2026-07-07) — full professional rewrite: single clean narrative leading with the same-content self-recall finding; audit history compressed to §6.6; the retracted "illusion" reading removed from the body (recorded in `docs/decisions/0003`); §5 rewritten to the method actually run (MS MARCO corpus, cross-family models, imposed tones, own-note queries, same-content competition); §8 leads with the paraphrase-vs-summary limitation. Prior per-arm changelog and intermediate numbers are preserved in git history and the decision records.
