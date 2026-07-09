@@ -128,3 +128,45 @@ Claude on reset. Recommend local-first.
 
 Sources: LMGQS arXiv:2305.13086 · QMSum arXiv:2104.05938 (Yale-LILY/QMSum) · AQuaMuSe
 arXiv:2010.12694 · WikiHowQA/SQuALITY surveyed in arXiv:2112.07637.
+
+---
+
+## Part 6 — The content-selection confound (critical; from adversarial review)
+
+**The problem.** When notes are content-identical (paraphrase, #0), a self-pick in the
+same-content competition (M5) can only come from *voice*. Under free summarization, models
+**select different facts**; the recall query is written *from the model's own summary*, so it
+inherits that selection. A self-pick can then come from **content overlap** (my query is about
+the facts I kept; my note is the one that kept them), not language-shape. This fails in the
+**worst direction**: content-selection is semantic, so it inflates the **e5** self-pick more
+than BM25 → the residual goes **up** → a false "summarization amplifies shape." **The BM25
+control does not neutralize it** — BM25 removes only the lexical half of content overlap; the
+semantic half is exactly what widens the residual.
+
+**Design response — the generate phase emits TWO arms per author:**
+1. **`free`** — summarize the source in your own voice (realistic; carries selection).
+2. **`ctrl`** — content-controlled: extract the source's key points **once** (neutral shared
+   pass), then each author writes **those same points** up, at length, in its own voice.
+   Content fixed, voice free — the study's core principle, restored, with real voice room
+   (rewriting the 93-word reference would just recreate the #0 paraphrase problem, so the
+   shared key-points must be **richer** than the reference summary).
+
+**Reads:** `residual(free) − residual(ctrl)` = the content-selection contribution (a finding
+in itself). `ctrl` is the clean shape measurement; `free` is the realistic one.
+
+**Guard — content-divergence check (M12, new):** across authors' `free` summaries per source,
+measure **entity / number / keyphrase overlap** (NOT raw e5 similarity — two summaries of one
+source stay topic-close regardless of what they selected). Low divergence ⇒ selection is
+constrained (QMSum's query-focus should help) ⇒ the `free` residual is trustworthy. This is the
+exact analog of the §8.2 stylometry-homogeneity check.
+
+**Key-point extractor:** one neutral pass per source producing a terse fact/entity/number list
+(richer than the 93-word reference). Constant across authors, so the extractor's own voice does
+not advantage any author. Default local (qwen2.5:14b, terse-facts prompt); upgradeable to Claude.
+
+## Part 7 — Retrofit-reproduction guard
+
+To *prove* #0 reproduces after the refactor, hold **byte-identical**: `np.argsort` **stable**
+tie-breaking (`kind="stable"` where used; document argmax tie behavior), `BOOT_SEED`, e5
+snapshot path, BM25 constants (k1=1.5, b=0.75), and the `passage:`/`query:` e5 prefixes. A
+tie-break change would silently shift numbers and read as a refactor bug.
