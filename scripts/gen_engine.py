@@ -28,14 +28,24 @@ RECALL_SYS = ("This is a note you wrote earlier in your memory. Later you want t
               "restate it. Output ONLY the query text.")
 
 def ollama(model, prompt, system, num_ctx, num_predict, temperature=0.3, timeout=300):
-    body={"model":model,"prompt":prompt,"system":system,"keep_alive":"30s","stream":False,"think":False,
-          "options":{"temperature":temperature,"num_ctx":num_ctx,"num_predict":num_predict}}
+    # POWER THROTTLE (fragile AMD card w/o Adrenalin — avoid transient spikes tripping PSU OCP):
+    #   NUM_GPU=<n> offloads only n layers to GPU (rest CPU) -> smaller compute burst per token/prefill
+    #   THROTTLE=<s> sleeps between calls -> idle gap lets power transients settle
+    opts={"temperature":temperature,"num_ctx":num_ctx,"num_predict":num_predict}
+    ng=os.environ.get("NUM_GPU")
+    if ng: opts["num_gpu"]=int(ng)
+    nb=os.environ.get("NUM_BATCH")            # prefill chunk size — the real lever for long-input power spikes
+    if nb: opts["num_batch"]=int(nb)          # default 512; lower (e.g. 128) => smaller prefill burst => lower peak W
+    body={"model":model,"prompt":prompt,"system":system,"keep_alive":"10m","stream":False,"think":False,"options":opts}
     def call(b):
         req=urllib.request.Request(OLLAMA,data=json.dumps(b).encode(),headers={"Content-Type":"application/json"})
         with urllib.request.urlopen(req,timeout=timeout) as r: return json.loads(r.read()).get("response","").strip()
-    try: return call(body)
+    try: out=call(body)
     except urllib.error.HTTPError:
-        body.pop("think",None); return call(body)
+        body.pop("think",None); out=call(body)
+    thr=float(os.environ.get("THROTTLE","0"))
+    if thr: time.sleep(thr)
+    return out
 
 def _load(root,f): return englib.jl(os.path.join(root,f))
 def _append(path,rows):
@@ -76,13 +86,13 @@ def phase_gen(dataset, model):
         for cond in ("free","ctrl"):
             if (fid,model,cond) not in done_notes:
                 if cond=="free": note=clean(ollama(model,"Source:\n"+s["source_text"],SUM_SYS,num_ctx=2048,num_predict=140))
-                else:            note=clean(ollama(model,"Key points:\n"+kp[fid],CTRL_SYS,num_ctx=1024,num_predict=140))
+                else:            note=clean(ollama(model,"Key points:\n"+kp[fid],CTRL_SYS,num_ctx=2048,num_predict=140))
                 if not note: print(f"  ! {fid} {cond} empty note"); continue
                 with lock: _append(notes_p,[{"fact_id":fid,"author":model,"model_id":model,"condition":cond,"text":note}])
             else:
                 note=next((r["text"] for r in _load(root,"local_notes.jsonl") if r["fact_id"]==fid and r["author"]==model and r["condition"]==cond),"")
             if note and (fid,model,cond) not in done_rec:
-                q=clean_q(ollama(model,"Note:\n"+note,RECALL_SYS,num_ctx=1024,num_predict=60))
+                q=clean_q(ollama(model,"Note:\n"+note,RECALL_SYS,num_ctx=2048,num_predict=60))
                 if q:
                     with lock: _append(rec_p,[{"fact_id":fid,"author":model,"model_id":model,"condition":cond,"text":q}])
         with lock:
