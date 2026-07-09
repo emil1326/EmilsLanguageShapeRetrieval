@@ -2696,3 +2696,303 @@
 {"fact_id": "as0148", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "ctrl", "text": "union sources north carolina soldiers comparison Theodore F. Davidson 1904 speech"}
 {"fact_id": "as0149", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "free", "text": "low_cost_plants_strategic_placement_gaining_cities_dual_fuel_sources"}
 {"fact_id": "as0149", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "ctrl", "text": "buy-plants-dual-fuel-skip-early-strategy-cost-saving"}
+{"fact_id": "as0000", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Antarctica travel options cost weather researcher jobs"}
+{"fact_id": "as0000", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Antarctica jobs researcher vs cruise options"}
+{"fact_id": "as0001", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "difference between sick and ill illness vs sickness usage"}
+{"fact_id": "as0001", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "difference between ill and sickness vs illness definitions"}
+{"fact_id": "as0002", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "read foundation series in publication order vs prequels"}
+{"fact_id": "as0002", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Isaac Asimov Seldon Saga Elijah Bailey Chaos Triumph list note"}
+{"fact_id": "as0003", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "fingerboard tapes temporary tools train ears vs permanent crutches"}
+{"fact_id": "as0003", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "fingerboard tapes temporary aids beginners avoid dependency"}
+{"fact_id": "as0004", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Presta tube Schrader rim safety tips"}
+{"fact_id": "as0004", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Presta vs Schrader valves tube herniation oversized holes"}
+{"fact_id": "as0005", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "flight time logging regulations passenger vs pilot in command"}
+{"fact_id": "as0005", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "pilots log passenger flight time rules medical certificate endorsements"}
+{"fact_id": "as0006", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "incorporation vs sole proprietorship costs benefits clients"}
+{"fact_id": "as0006", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "incorporation vs sole proprietorship liability tax fees legal advice"}
+{"fact_id": "as0007", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Keep butter at room temperature in a covered container like a crock or glass dish for up to two weeks if it is salted and stored below 65°F (18°C). While refrigeration extends shelf life further, unsalted butter spoils faster due to microorganisms. Always discard"}
+{"fact_id": "as0007", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "salted butter opaque covered container below 65F no refrigeration"}
+{"fact_id": "as0008", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Terrence Malick brother's death biblical universality vs specific circumstances"}
+{"fact_id": "as0008", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Malick omitting brother suicide details for spiritual themes"}
+{"fact_id": "as0009", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "ice axe length selection walking utility vs technical climbing self arrest safety"}
+{"fact_id": "as0009", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "ice axe pick height mid-calf standing balance shear forces impalement risk"}
+{"fact_id": "as0010", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Team Fortress 2 sniper strategies against specific classes and rifle types"}
+{"fact_id": "as0010", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Master Heavy Huntsman full charges vs uncharged headshots query"}
+{"fact_id": "as0011", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to rapidly cool sealed beverages water salt mixture"}
+{"fact_id": "as0011", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to rapidly cool large liquid volumes below -20°C using salted water or CO2 extinguishers"}
+{"fact_id": "as0012", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "resume advice listing Nov-2016 for single day of volunteering implies working entire month"}
+{"fact_id": "as0012", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "November 2016 volunteering note clarification"}
+{"fact_id": "as0013", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Holy Roman Empire dissolved 1806 Napoleon"}
+{"fact_id": "as0013", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Holy Roman Empire collapse Napoleon 1806 Pressburg"}
+{"fact_id": "as0014", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "iDominion app vs manual randomization card selection note"}
+{"fact_id": "as0014", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "iDominion app card selection BoardGameGeek dividers long boxes"}
+{"fact_id": "as0015", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to grow mango trees in cool zones like Phoenix from seed vs grafted"}
+{"fact_id": "as0015", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to germinate mango seeds in a damp towel and grow from seed vs grafting"}
+{"fact_id": "as0016", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Russia 2012 presidential election record largest eligible voters direct single-position contest"}
+{"fact_id": "as0016", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Brazil Russia Indonesia India electoral turnout statistics comparison"}
+{"fact_id": "as0017", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "top-fermenting vs bottom-fermenting yeast temperature ranges"}
+{"fact_id": "as0017", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Ale vs lager yeast temperature ranges and characteristics"}
+{"fact_id": "as0018", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to prevent boxing gloves from molding and remove odors"}
+{"fact_id": "as0018", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "boxing glove hygiene tips newspaper Lysol freeze baking soda"}
+{"fact_id": "as0019", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Buddhist suttas karma law Samsara no temporal beginning origin point futile"}
+{"fact_id": "as0019", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Buddhism Samsara karma ignorance vs linear start and craving present moment liberation"}
+{"fact_id": "as0020", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "repair vs replace broken bandsaw blades fatigue welding"}
+{"fact_id": "as0020", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "blade failure causes fatigue cracks gullets replacement"}
+{"fact_id": "as0021", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "football offside rule definition"}
+{"fact_id": "as0021", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Wikipedia article on \"offside\" IFAB rules body parts second-last defender exceptions throw-ins goal kicks assistant referees flag backward passes"}
+{"fact_id": "as0022", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how musical genres are defined by shared patterns and limitations of Spotify vs Discogs for track-specific genre data"}
+{"fact_id": "as0022", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how are songs classified into techno or trance genres on Discogs OYM and Spotify?"}
+{"fact_id": "as0023", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "ebook from website tools HTTrack wget Calibre EpubPress Sigil"}
+{"fact_id": "as0023", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Save websites using wget Httrack zip email Amazon convert HTML to e-books Calibre epub-convert EpubPress Sigil table of contents note"}
+{"fact_id": "as0024", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "reclaimed building materials sustainable alternatives garden barriers drywall gypsum carpet repurposed"}
+{"fact_id": "as0024", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Planet Reuse Habitat for Humanity reclaimed materials waste reduction repurposing drywall carpet plastic containers wood scraps horse bedding"}
+{"fact_id": "as0025", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "tandem partnerships native speakers libraries Polyglot Club Discord servers oral skills improvement"}
+{"fact_id": "as0025", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "improve spoken English italki Discord FORCE Cycle shadowing"}
+{"fact_id": "as0026", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Bharat Mata nationalist personification origin 1873-1905 vs ancient goddess"}
+{"fact_id": "as0026", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Bharat Mata coined by Kiran Chandra Bandyopadhyay and popularized by Bankim Chandra Chattopadhyay Anandamath"}
+{"fact_id": "as0027", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Tennyson's Charge of the Light Brigade irony praise bravery criticize officers human error"}
+{"fact_id": "as0027", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Carol Rumens analysis Charge of Light Brigade irony bravery incompetence"}
+{"fact_id": "as0028", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "cost effective strategy for international travel SIM cards vs roaming fees"}
+{"fact_id": "as0028", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "affordable local pay-as-you-go SIMs Asian kiosks airports alternatives Global SIM services GoSim Vodafone Passport pocket hotspots Glocalme U2 Pokefi 3G Kindle Skype international calls"}
+{"fact_id": "as0029", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Time flies like an arrow vs Fruit flies like a banana ambiguity explanation"}
+{"fact_id": "as0029", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Time flies like an arrow fruit flies like a banana parsing ambiguity note"}
+{"fact_id": "as0030", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "J. Michael Straczynski The Lost Tales budget halted reboot 2014-2015"}
+{"fact_id": "as0030", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "JMS The Lost Tales Warner Bros budget July 2008"}
+{"fact_id": "as0031", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "piano practice relaxed forearms rest vs finger muscles guide"}
+{"fact_id": "as0031", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "1-3-5-2-4 sequence finger drill rest isolation Hanon Schmitt visualization"}
+{"fact_id": "as0032", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "cycling padded spandex shorts comfort vs loose jersey"}
+{"fact_id": "as0032", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "moisture-wicking spandex padded shorts vs cotton cycling gear benefits"}
+{"fact_id": "as0033", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to choose landing runway at uncontrolled airport without complex math"}
+{"fact_id": "as0033", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "runway alignment visualization wind conditions visual scanning techniques"}
+{"fact_id": "as0034", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Canadian tax return filing requirement even with withheld taxes"}
+{"fact_id": "as0034", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Canadian resident employment income mandatory tax filing requirements CRA"}
+{"fact_id": "as0035", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "YouTube knife skills visual learning vs books experts"}
+{"fact_id": "as0035", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Ann Burrell Gordon Ramsay knife skills YouTube vs book"}
+{"fact_id": "as0036", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "critique The Matrix trilogy logical inconsistencies unplanned sequel structure machine harvesting Neo powers continuity errors"}
+{"fact_id": "as0036", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Matrix Reloaded Cypher helped Neo reach real world vs Architect anomaly contradiction"}
+{"fact_id": "as0037", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "external vs internal frame packs ventilation load forgiveness maneuverability comparison"}
+{"fact_id": "as0037", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "external vs internal frame backpacks comparison note"}
+{"fact_id": "as0038", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "why do pro gamers use their own equipment gaming mats vs desk friction precision speed"}
+{"fact_id": "as0038", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "professional gamers mouse pads surface friction preferences smooth vs textured"}
+{"fact_id": "as0039", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "cleaning vertical blinds effectively"}
+{"fact_id": "as0039", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to clean window blinds effectively unhook remove mechanical parts vacuum crevices soak slats hot soapy water degreaser rinse"}
+{"fact_id": "as0040", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "imitate boss style analyze correspondence patterns tone structure phrases"}
+{"fact_id": "as0040", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to master a correspondent's unique writing style by analyzing their tone and sentence structure"}
+{"fact_id": "as0041", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Jared Diamond Old World advantages domesticable plants animals east-west trade routes Americas population base resist European diseases"}
+{"fact_id": "as0041", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Jared Diamond Guns Germs Steel environment domesticable animals north-south trade routes tin deposits peninsula geography New World smallpox"}
+{"fact_id": "as0042", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Italy weakest nation strategy avoid early aggression rally forces Trieste Venice Austria Russia Turkey"}
+{"fact_id": "as0042", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "weak Italian underdog strategy Year One Trieste Austrian alliance attack Turkey France Marseilles"}
+{"fact_id": "as0043", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "raised bed soil mix sandy topsoil compost garden soil desert climate"}
+{"fact_id": "as0043", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "raised bed mix topsoil compost organic matter desert regions master gardener program nutrient test"}
+{"fact_id": "as0044", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Congress avoiding direct salary hikes and using indirect methods like lobbying to enrich themselves"}
+{"fact_id": "as0044", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Twenty-Seventh Amendment salary changes House elections lobbying transitions informal norms moral constraints judiciary review constituency funds misuse public resources"}
+{"fact_id": "as0045", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how do brewers make beer stronger than 20% ABV without adding spirits"}
+{"fact_id": "as0045", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "BrewDog high gravity beer production fractional freezing technique"}
+{"fact_id": "as0046", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "X-stance tactical advantages reach rotational mobility defense counterattacks"}
+{"fact_id": "as0046", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "X-stance mobility power generation 180-degree rotation reach advantages strikes kicks throws evasions Silat Karate self-defense"}
+{"fact_id": "as0047", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "statues as symbolic reminders not objects of worship buddha teachings vs idolatry mindfulness practice"}
+{"fact_id": "as0047", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Buddhist statues purpose vs idolatry Lord Buddha formless venerate mindfulness teachings qualities Dana focus peace diligence practice attachment truth investigation"}
+{"fact_id": "as0048", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "turning green wood cracking prevention drying storage methods"}
+{"fact_id": "as0048", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "green lumber moisture control ventilated cabinets plastic wet rags bowl turning pith removal"}
+{"fact_id": "as0049", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "history of baseball rules regarding foul tips and King Kelly stalling strategies"}
+{"fact_id": "as0049", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "counting half fouls as strikes rule balance competitive edges"}
+{"fact_id": "as0050", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "difference between hip hop and rap elements"}
+{"fact_id": "as0050", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Hip Hop four pillars rap DJing b-boying graffiti art definition"}
+{"fact_id": "as0051", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to convert DOCX file for Kindle Calibre or email subject line convert"}
+{"fact_id": "as0051", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Calibre convert DOCX AZW3 email Amazon documents PDF to EPUB tools"}
+{"fact_id": "as0052", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "recycling plastic at home thermoplastics melt temperature toxic fumes safety advice"}
+{"fact_id": "as0052", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "thermoplastic recycling toaster oven safety hazards vs thermoset"}
+{"fact_id": "as0053", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Esperanto speaking platforms Telegram Discord italki"}
+{"fact_id": "as0053", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Esperanto voice recordings Telegram Discord Skype Second Life Italki Duolingo Ekparolu Fluent in Three Months Paralela Universo Langademy"}
+{"fact_id": "as0054", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "saffron symbolism Hinduism Sikhism Buddhism Jainism fire sacrifice transition darkness light"}
+{"fact_id": "as0054", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "saffron spiritual significance Indian traditions Hindu Sikh Buddhist"}
+{"fact_id": "as0055", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to pack paperback books for travel without damaging spines"}
+{"fact_id": "as0055", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "protect paperback books bubble wrap custom plastic covers"}
+{"fact_id": "as0056", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "taxi vs private car service safety Lima Peru"}
+{"fact_id": "as0056", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "safe taxi tips and avoiding scams in Lima"}
+{"fact_id": "as0057", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "English feminine forms of occupational titles rules"}
+{"fact_id": "as0057", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "male occupations ending in -man vs woman examples list"}
+{"fact_id": "as0058", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Obi-wan lied about Anakin's death to Luke"}
+{"fact_id": "as0058", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Obi-Wan lying about Darth Vader's death to Luke"}
+{"fact_id": "as0059", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "fix stubborn book bindings won't stay open plastic cover spiral coils replace binding"}
+{"fact_id": "as0059", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to open stiff book spines without damaging them"}
+{"fact_id": "as0060", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "road vs mountain bike pedals weight platform durability release mechanisms"}
+{"fact_id": "as0060", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "bike pedal selection criteria weight durability power transfer flexibility terrain"}
+{"fact_id": "as0061", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "sea plane landing rules by state vs federal FAA regulation"}
+{"fact_id": "as0061", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "National Park Service vs FAA jurisdiction sea plane landing regulations state laws"}
+{"fact_id": "as0062", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "dollar cost averaging vs lump sum investment performance statistics"}
+{"fact_id": "as0062", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "pros cons dollar cost averaging vs lump sum investing market volatility risk"}
+{"fact_id": "as0063", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to prevent food from sticking to grill"}
+{"fact_id": "as0063", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "grill seasoning tips avoiding sticking with fat newspaper vs paper towels"}
+{"fact_id": "as0064", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Pulp Fiction briefcase contents Roger Avary"}
+{"fact_id": "as0064", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Roger Avary Pulp Fiction briefcase contents mystery"}
+{"fact_id": "as0065", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "backpack fit comfort load test in-store before buying online"}
+{"fact_id": "as0065", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to choose a hiking backpack based on fit and durability"}
+{"fact_id": "as0066", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to move steam games to different drive using add library folder and symbolic links"}
+{"fact_id": "as0066", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Windows 7 XP mklink Command Prompt symbolic links games move secondary drive Steam library"}
+{"fact_id": "as0067", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "DIY channels stacked Styrofoam cups plastic bottles fill large containers without splashing"}
+{"fact_id": "as0067", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "kitchen faucet water flow management hacks Styrofoam cups dustpan"}
+{"fact_id": "as0068", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "harassment property interference supervisor HR escalation tampering with car witness details dates photos note"}
+{"fact_id": "as0068", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Document prank incidents dates times witnesses photographic evidence report confirmed bullying or property damage like car pranks to HR without confronting the individual first."}
+{"fact_id": "as0069", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "True intercontinental trade began around 1700 BC cloves Syria obsidian Europe Africa European Age of Discovery"}
+{"fact_id": "as0069", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "define intercontinental as ancient exchange distinct civilizations artifacts Indus Valley pottery Iran obsidian Melos Egypt Neolithic"}
+{"fact_id": "as0070", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Seafarers small islands efficiency wood sheep strategy vs settlers"}
+{"fact_id": "as0070", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Seafarers strategy ore hay wood brick island bonuses"}
+{"fact_id": "as0071", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to prolong basil life pinch flowers avoid potassium chloride"}
+{"fact_id": "as0071", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "basil flower pinching propagation morning watering schedule"}
+{"fact_id": "as0072", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "sewage disposal history respected well-paid vs necessary roles unpleasant society culture"}
+{"fact_id": "as0072", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "sanitation workers labor value vs coercion note"}
+{"fact_id": "as0073", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "fermented beer shelf life oxidation vs safety best by date"}
+{"fact_id": "as0073", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "beer shelf life and best before dates"}
+{"fact_id": "as0074", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to clean karate gi with Oxi-Clean vs bleach"}
+{"fact_id": "as0074", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to wash gi with Oxi-Clean baking soda avoid chlorine bleach"}
+{"fact_id": "as0075", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "karma magnitude depends on mental state and intent vs physical action"}
+{"fact_id": "as0075", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "karma determined by intent mental states giver receiver virtuous beings merit vs physical actions"}
+{"fact_id": "as0076", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "belt vs orbital sander use cases speed finish"}
+{"fact_id": "as0076", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "belt sander vs orbital sander paint removal biscuit joints"}
+{"fact_id": "as0077", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "fielding captain selects starting end consultation with opening bowlers no specific laws dictate choice factors wind direction pitch conditions personal superstition"}
+{"fact_id": "as0077", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "fielding captain consults opening bowlers about wind conditions before selecting match end"}
+{"fact_id": "as0078", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Jack White hidden tracks variable speeds locked grooves techniques"}
+{"fact_id": "as0078", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Jack White Lazaretto vinyl tricks holograms locked grooves secret tracks"}
+{"fact_id": "as0079", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "scan old books digitize workflow Tesseract ScanTailor ABBYY proofread scannos DJVU EPUB Calibre"}
+{"fact_id": "as0079", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Tesseract OCR open source alternatives Homer ScanTailor workflow"}
+{"fact_id": "as0080", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "homemade bone sauce deer repellent tree trunks garlic crops distraction tactics dogs electric fence"}
+{"fact_id": "as0080", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "bone salve screened bones clay pots tree trunks natural deterrent deer-resistant crops elderberries garlic dogs fence electric options"}
+{"fact_id": "as0081", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "auxiliary languages excluding English Russian Mandarin Chinese France Spain Portugal"}
+{"fact_id": "as0081", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "list highlighting support for ten major global languages including Mandarin Spanish French Hindi Bengali Portuguese Arabic Japanese Russian and German"}
+{"fact_id": "as0082", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Hindu scriptures karma forgiveness repentance divine pardon offenses against devotees"}
+{"fact_id": "as0082", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Hindu view on sin as offense against oneself vs God"}
+{"fact_id": "as0083", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "New Zealand Lord of the Rings locations free tours vs guided hikes Weta Studios Hobbiton Tongariro Crossing Queenstown Wellington self-guided drive guidebook remote sites operator advice prepare for rapidly changing alpine weather conditions explore majestic scenery feel like movies"}
+{"fact_id": "as0083", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "LOTR location guidebook Hobbiton Weta Studios Tongariro Crossing"}
+{"fact_id": "as0084", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "meaning of Nope vs no informal tone"}
+{"fact_id": "as0084", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "informal variant of no meaning nope"}
+{"fact_id": "as0085", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Star Trek canon counts of Soong-type androids including Data Lore B-4 Juliana Tainer and Lal"}
+{"fact_id": "as0085", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Noonien Soong built four complete androids including Data and Lore"}
+{"fact_id": "as0086", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "ear training games tools Theta Music Trainer GNU Solfege TENUTO 8 NOTES Band-in-a-Box Pitch Invasion Sibelius Auralia Loom game"}
+{"fact_id": "as0086", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "ear training tools apps games Rock Band Sibelius Aquaria Zelda Pitch Invasion"}
+{"fact_id": "as0087", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "bike maintenance frequency based on commute distance road conditions storage location daily tire pressure check brake response weekly headset adjustment"}
+{"fact_id": "as0087", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "bike maintenance schedule tire pressure brake inspection chain lube"}
+{"fact_id": "as0088", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Class F airspace hybrid ATC advisory services vs mandatory control Europe transition to Radio Mandatory Zones"}
+{"fact_id": "as0088", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "ICAO Class F hybrid uncontrolled status ATC advisory UK Germany FAA Canada EU phaseout"}
+{"fact_id": "as0089", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "bulk buying pros cons convenience vs storage costs"}
+{"fact_id": "as0089", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "bulk buying pros cons inventory storage risks EOQ"}
+{"fact_id": "as0090", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "fleur de sel harvesting method minerals texture vs standard salts"}
+{"fact_id": "as0090", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Fleur de sel definition manual harvest sun evaporation"}
+{"fact_id": "as0091", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Back to the Future George Lorraine Calvin scene removed logic"}
+{"fact_id": "as0091", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "George and Lorraine noticing Marty resembles a cat in their youth"}
+{"fact_id": "as0092", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Zanfel IvyX poison ivy treatment prevention"}
+{"fact_id": "as0092", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "IvyBlock Zanfel water soluble cream poison ivy treatment vs petroleum products"}
+{"fact_id": "as0093", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "FPS camping definition vs holding objective"}
+{"fact_id": "as0093", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "camping definition fortified position advantage enemy respawn points defending multiple areas briefly before retreating"}
+{"fact_id": "as0094", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "DIY laptop hinge repair solutions books styrofoam duct tape superglue"}
+{"fact_id": "as0094", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "repair black electrical tape loosening super glue carved Styrofoam press-fit temporary stabilization"}
+{"fact_id": "as0095", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "mandatory fun videos at work team-building vs dysfunction strategies decline volunteer"}
+{"fact_id": "as0095", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to creatively decline optional fun activities at work"}
+{"fact_id": "as0096", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "World War I Battle of Vimy Ridge creeping barrage bite and hold tactics"}
+{"fact_id": "as0096", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "WWI Allied offensives logistical challenges Vimy Ridge tank infantry coordination"}
+{"fact_id": "as0097", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Go beginner tips 5x5 board Strasbourg rules American Go Association clubs"}
+{"fact_id": "as0097", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "AGA clubs teaching software vs Dragon Go Server beginners 5x5 boards Goban GoGrinder Kiseido Elementary Strasbourg Rules"}
+{"fact_id": "as0098", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "do I need to turn my compost pile?"}
+{"fact_id": "as0098", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to maintain a home compost pile layering browns and greens moisture levels turning frequency curing time"}
+{"fact_id": "as0099", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "felony disenfranchisement debate 14th Amendment Section 2 Sicily Rome organized crime"}
+{"fact_id": "as0099", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Felony disenfranchisement 14th Amendment Richardson v Ramirez impact on voting rights"}
+{"fact_id": "as0100", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "best practices for storing different types of beer"}
+{"fact_id": "as0100", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Guinness serving temp vs grocery store chiller"}
+{"fact_id": "as0101", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to stop a nosebleed quickly lean forward pinch soft part of nose 10 minutes"}
+{"fact_id": "as0101", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to treat a nosebleed with Vaseline and teabags"}
+{"fact_id": "as0102", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Burma nats Thailand phǐ Buddhist syncretism karmic punishment greed"}
+{"fact_id": "as0102", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "indigenous spirits Buddhism mainland Southeast Asia preta rakshasa"}
+{"fact_id": "as0103", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "repair large crack turned wood avoid forcing pieces back together flexible epoxy sawdust fillers maple turquoise no clamping"}
+{"fact_id": "as0103", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "epoxy vs CA glue repairing wood cracks sawdust blue tape"}
+{"fact_id": "as0104", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Chris McDougal landing feet center of gravity vs forefoot striking injury"}
+{"fact_id": "as0104", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Chris McDougal Born to Run forefoot landing technique beginner tips"}
+{"fact_id": "as0105", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "vinyl single A-side vs B-side purpose"}
+{"fact_id": "as0105", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "vinyl singles instrumental remixes alternate versions not found on albums"}
+{"fact_id": "as0106", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "markdown ebook format pandoc leanpub gitbook limitations"}
+{"fact_id": "as0106", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Markdown vs LaTeX DocBook Pandoc Kramdown EPUB conversion"}
+{"fact_id": "as0107", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "fruit flies in compost bin excess greens moisture fix"}
+{"fact_id": "as0107", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "greens dominate bin excess moisture add shredded paper fruit flies manage stop over-feeding cover scraps"}
+{"fact_id": "as0108", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "benefits of watching movies in target language vs real conversation"}
+{"fact_id": "as0108", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "watching target-language films for vocabulary and listening speed"}
+{"fact_id": "as0109", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "free accommodation alternatives Couchsurfing vs Craigslist safety risks"}
+{"fact_id": "as0109", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "safe accommodation alternatives to couchsurfing airbnb wwoof reddit craigslist care taker house sitting volunteering"}
+{"fact_id": "as0110", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "English grammar specifying female friends without noun"}
+{"fact_id": "as0110", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "English writing guide on avoiding unnecessary gendered nouns and distinguishing platonic friendships."}
+{"fact_id": "as0111", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Henry Evans Derrial Book Shepherd Book Cortez"}
+{"fact_id": "as0111", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Henry Evans history Shepherd Book"}
+{"fact_id": "as0112", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Logic Pro MAX MSP Timidity++ Tuning Systems comparison"}
+{"fact_id": "as0112", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Logic Pro temperament controls vs Pianoteq Korg Yamaha Alt-tuner Denemo MAX MSP"}
+{"fact_id": "as0113", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "chain maintenance cleaning lubing wipe excess oil little and often"}
+{"fact_id": "as0113", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "bike chain maintenance guide wipe clean before lubing"}
+{"fact_id": "as0114", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "FAA standard traffic patterns uncontrolled airports safety vs straight-in approaches"}
+{"fact_id": "as0114", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "non-towered airport standard traffic pattern procedures straight-in approach limitations"}
+{"fact_id": "as0115", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "source advice eliminating most credit cards vs keeping 1-2 for emergency fund and Costco"}
+{"fact_id": "as0115", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "optimize finances emergency fund credit card strategy limit"}
+{"fact_id": "as0116", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "rougher wood boards vegetables self-heal safer slippery smooth plastic meats cross-contamination glass granite dull knives end-grain wooden board oiling sink dishwasher maintenance small boards"}
+{"fact_id": "as0116", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "smooth thick plastic mats vs end-grain wood cutting board sanitation meats vegetables"}
+{"fact_id": "as0117", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Quentin Tarantino bleeps The Bride's name Kill Bill volume 1 vs volume 2 reveal"}
+{"fact_id": "as0117", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Beatrix Kiddo Black Mamba revenge mission secret identity Elle Driver volume 2 death daughter BB"}
+{"fact_id": "as0118", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "glacier snow blindness dark lenses vs polarized sunglasses"}
+{"fact_id": "as0118", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "sunglasses category 3 polarization driving skiing"}
+{"fact_id": "as0119", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "TF2 melee practice offline bots Medieval Mode tips"}
+{"fact_id": "as0119", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "offline practice Eyelander vs empty servers weapon speed hit timing distance control tactics Persian Persuader swing patterns avoiding Pyros and Heavies"}
+{"fact_id": "as0120", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "prevent windshield freezing ice buildup waterproof material aluminum foil wiper fluid"}
+{"fact_id": "as0120", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to protect windshield from frost using aluminum foil or electric heating pad"}
+{"fact_id": "as0121", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "sertraline withdrawal sick days psychiatrist disclosure workplace"}
+{"fact_id": "as0121", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "strategic workplace communication sertraline withdrawal sick days HR boss psychiatrist note side effects bathroom safe space"}
+{"fact_id": "as0122", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Yugoslav Wars focus Croatia Bosnia Slovenia Serbia Milošević Greater Serbia Macedonia independence"}
+{"fact_id": "as0122", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Milošević Garašanin Greater Serbia 1980s wars Bosnia Croatia Slovenia Macedonia"}
+{"fact_id": "as0123", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "game strategy identify starting resources select appropriate approach prioritize securing ports early trade scarce commodities"}
+{"fact_id": "as0123", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "assess strengths weaknesses prioritize diverse settlements align initial resource placements ports mitigate shortages strategically trade development cards 3:1 rates"}
+{"fact_id": "as0124", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "tomato trellis vs cage stability and DIY methods"}
+{"fact_id": "as0124", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "tomato support systems bamboo teepees rebar fences nylon nets pruning guide"}
+{"fact_id": "as0125", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "US consulate shipments accidental deliveries to ISIS Benghazi weapons Iraq"}
+{"fact_id": "as0125", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "ISIS weapons funding Libyan consulates accidental transfers Iraq units"}
+{"fact_id": "as0126", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "beer flavoring techniques by ingredient addition stage"}
+{"fact_id": "as0126", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Basic brewing process heating wort boiling hops cooling yeast fermentation flavored variants spices herbs seeds pre-boil post-cool syrups bacon smoked malt honey extracts piney fruity notes"}
+{"fact_id": "as0127", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "ninjutsu classification as traditional martial art vs espionage focus"}
+{"fact_id": "as0127", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "ninjushu definition stealth sabotage infiltration shinobi-no-jutsu vs jujitsu"}
+{"fact_id": "as0128", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Buddhism metaphor leaving behind boat teachings attachment"}
+{"fact_id": "as0128", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Buddhism warning against clinging to enlightenment and killing the Buddha metaphorically"}
+{"fact_id": "as0129", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "staining wood before vs after gluing adhesive penetration issues"}
+{"fact_id": "as0129", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "stain application timing relative to gluing and sanding joints"}
+{"fact_id": "as0130", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "tennis legal switch racket handedness or drop racquet between shots rule"}
+{"fact_id": "as0130", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "tennis rule switching rackets or using two forehands legal"}
+{"fact_id": "as0131", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "house vs techno origins Chicago Detroit post-disco differences"}
+{"fact_id": "as0131", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "House music vs Detroit Techno history Chicago Warehouse club DR-909 samples"}
+{"fact_id": "as0132", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Kindle view stored images by folder shortcut Alt+Z vs zip epub workaround"}
+{"fact_id": "as0132", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to send photos to Kindle by email and organize folders"}
+{"fact_id": "as0133", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "remove stubborn label glue methods WD-40 heat oil"}
+{"fact_id": "as0133", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to remove label glue from plastic using solvents"}
+{"fact_id": "as0134", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "European Spanish learning resources edX FutureLearn Assimil Supermemo Ben and Marina podcasts"}
+{"fact_id": "as0134", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Rocket Spanish vs Duolingo plus edX Universitat Politècnica de Valencia course FutureLearn Open University program Instituto Cervantes AVE Assimil Supermemo flashcards Notes in Spanish podcast Good Spanish Book practical guide foundational skills formal study supplement resources diverse resources build real-life application normative texts basic start prioritize"}
+{"fact_id": "as0135", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Maldives travel regulations permits outer islands vs Male affordability"}
+{"fact_id": "as0135", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "IATP update 2018 Male resorts independent travel restrictions"}
+{"fact_id": "as0136", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Here Be Dragons\" medieval illiteracy Old English subjunctive construction West Country speech"}
+{"fact_id": "as0136", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Here Be Dragons\" Old English sentence meaning"}
+{"fact_id": "as0137", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Star Trek Universal Translator brainwave patterns vs metaphors Darmok"}
+{"fact_id": "as0137", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Star Trek Universal Translator metaphors Darmok Hoshi Sato"}
+{"fact_id": "as0138", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "61 vs 88 key keyboard limitations Chopin Liszt"}
+{"fact_id": "as0138", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Chopin Liszt piano range vs digital keyboard keys"}
+{"fact_id": "as0139", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "isolated leg exercises pedaling efficiency trainer hill clipping out one foot"}
+{"fact_id": "as0139", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "mud-scraping pedaling visualization + Computrainer spin scan single-leg drills mountain bike training note"}
+{"fact_id": "as0140", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "why can't FlightAware show General Aviation aircraft"}
+{"fact_id": "as0140", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "light GA aircraft VFR transponder 1200 FlightAware FR24 ADS-B Out IFR flight plan ATC data"}
+{"fact_id": "as0141", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "extended warranties poor investment experts advice self-insure"}
+{"fact_id": "as0141", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "extended warranties poor returns vs self insurance electronics"}
+{"fact_id": "as0142", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "how to slice mango efficiently around the pit"}
+{"fact_id": "as0142", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Alton Brown mango peeling technique"}
+{"fact_id": "as0143", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Daniel Craig reboot shift away from gadget-heavy plots to address unrealistic technology criticisms Die Another Day Spy Who Loved Me Bourne influence grounded literary James Bond personal ability vs superhuman tech feats"}
+{"fact_id": "as0143", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Daniel Craig grounded approach Die Another Day vs From Russia with Love gadgets"}
+{"fact_id": "as0144", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "camping frostbite prevention tips layers extremities"}
+{"fact_id": "as0144", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to prevent frostbite on ears and noses with heating packs"}
+{"fact_id": "as0145", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "StarCraft multitasking hotkey efficiency audio awareness building shortcuts"}
+{"fact_id": "as0145", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "StarCraft Terran hotkeys space key audio cues macro practice"}
+{"fact_id": "as0146", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "sneakers tumble dry damage machine vs air drying tips"}
+{"fact_id": "as0146", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "how to dry wet shoes effectively without damaging them"}
+{"fact_id": "as0147", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Are late night job applications acceptable?"}
+{"fact_id": "as0147", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "federal jobs midnight hiring manager application timestamp ignore"}
+{"fact_id": "as0148", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "Virginia vs North Carolina Confederate troops 1912 analysis casualties"}
+{"fact_id": "as0148", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "Josh Howard North Carolina vs Virginia Civil War troop contributions 1904 Theodore Davidson"}
+{"fact_id": "as0149", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "free", "text": "dual-fuel plants vs bidding wars top-tier models expansion strategy 1-2-3-4-5-6-6"}
+{"fact_id": "as0149", "author": "qwen3.5:9b", "model_id": "qwen3.5:9b", "condition": "ctrl", "text": "1-2-3-4-5-6-6 method dual-fuel plants avoid bidding wars veterans game note"}
