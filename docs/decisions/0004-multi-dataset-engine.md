@@ -109,17 +109,18 @@ gap of Part 3.3**: the attached query *is* the human query (M3/M4) and the refer
 
 **Candidates (recorded for the full arc — do one, evaluate, then decide on the rest):**
 
-| dataset | source | query | structure | fit |
-|---------|--------|-------|-----------|-----|
-| **WikiHowQA** | how-to article | real "how do I…" query | single-doc, factual, human summary | **#1 — cleanest factual-retrieval fit; matches "a fact you'd store"** |
-| **QMSum** | meeting transcript | real query | long, conversational, human summary; 1,808 q / 232 meetings | on-theme with the memory scenario; queries are summary-style |
-| **SQuALITY** | short story (Gutenberg) | real question | single-doc, **4 human reference summaries** each; fiction | cleanest single-doc design; narrative not factual |
-| AQuaMuSe | ~6 Common-Crawl docs | real NQ query | **multi-document** → messier same-content framing | backup only |
+| dataset | source | query | structure | availability / fit |
+|---------|--------|-------|-----------|--------------------|
+| **QMSum** `pszemraj/qmsum-cleaned` | meeting transcript (~4.7k words) | real, specific ("How did the PM introduce the prototype?") | query + transcript in `input`, human summary (~93w) in `output`; self-contained | **#1 — available, real query, ~50× compression, factual meeting content, on-theme with the memory scenario** |
+| **SQuALITY** `pszemraj/SQuALITY-v1.3` | short story (~6.3k words) | real but **generic** ("What is the plot?") | single-doc, **4 human ref summaries** each; fiction | available, but generic queries hurt retrieval distinctiveness; fiction not facts |
+| ~~WikiHowQA~~ | how-to article | real how-to query | — | **UNAVAILABLE** — only `wanicca/WikiHowQA-mnbvc` (Chinese) on the hub |
+| AQuaMuSe | ~6 Common-Crawl docs | real NQ query | **multi-document** → messier | backup only |
 | ~~LMGQS~~ | — | **machine-generated** query | excluded — query is inferred | ✗ |
 
-**Order:** start with **#1 WikiHowQA** (factual, real search query, one article to compress, free
-human note + query), run the full pipeline, compare to #0. Then decide whether QMSum and/or
-SQuALITY add signal. **HF-hub availability to be confirmed before the build.**
+**Order:** start with **#1 QMSum** (WikiHowQA's factual angle was preferred but it isn't on the hub;
+QMSum keeps a real specific query + long source + free human note, and meeting summaries are
+factual memory content). Query is the first line of `input`; the transcript follows — split on the
+first newline. Run the full pipeline, compare to #0; then decide whether SQuALITY adds signal.
 
 **Remaining decision:** include Claude authors in #1 now (subscription cost, session-limited) or
 start **local-first** (Qwen/Llama/Gemma + size ladder — the harness-free clean signal) and add
