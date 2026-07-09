@@ -2438,3 +2438,12 @@
 {"fact_id": "as0019", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "ctrl", "text": "samsara buddhism karma physics holographic universe ignorance craving present life actions"}
 {"fact_id": "as0020", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "free", "text": "bandsaw blade breakage causes and recycling options"}
 {"fact_id": "as0020", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "ctrl", "text": "blades breakage reasons bandsaw maintenance"}
+{"fact_id": "as0021", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "free", "text": "football offside rule explanation"}
+{"fact_id": "as0021", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "ctrl", "text": "Wikipedia offside rules FIFA Laws of the Game"}
+{"fact_id": "as0022", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "free", "text": "genres in music defined by patterns rhythm speed instrumentation"}
+{"fact_id": "as0022", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "ctrl", "text": "genre determination factors BPM sound elements DiscoGenes Spotify OYM"}
+{"fact_id": "as0023", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "free", "text": "mirroring website with wget and converting to ebook"}
+{"fact_id": "as0023", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "ctrl", "text": "wget OR Httrack OR website backup OR Calibre ebook-convert OR Sigil OR EpubPress OR dotepub.com OR folder conversion"}
+{"fact_id": "as0024", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "free", "text": "reclaimed building materials repurposing ideas donation recycling"}
+{"fact_id": "as0024", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "ctrl", "text": "reclaimed materials Planet Reuse DIY projects Habitat for Humanity"}
+{"fact_id": "as0025", "author": "qwen2.5:7b", "model_id": "qwen2.5:7b", "condition": "free", "text": "improving speaking skills by finding tandem partners online"}
