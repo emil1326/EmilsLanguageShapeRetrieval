@@ -1697,3 +1697,102 @@
 {"fact_id": "as0099", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Felony disenfranchisement: a practice that allows convicted felons to vote, undermining democratic principles by allowing those who have committed crimes to influence elections and potentially manipulate political outcomes."}
 {"fact_id": "as0099", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "What are some historical contexts that have influenced the use of felony disenfranchisement as a tool by Republicans for political control and suppression of minority votes?"}
 {"fact_id": "as0100", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "chill beer before serving"}
+{"fact_id": "as0100", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "How to chill beer properly?"}
+{"fact_id": "as0101", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "How to prevent nosebleeds?"}
+{"fact_id": "as0101", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "how to stop a nosebleed without using any medical aid"}
+{"fact_id": "as0102", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Thai phǐ can be either malevolent or benign. Thai light bulb ad: It's not always clear as 'good' or 'evil'."}
+{"fact_id": "as0102", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "good or bad, and the state of deprivation is a common theme in Thai culture"}
+{"fact_id": "as0103", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What should I do if my wooden bowl has a crack?"}
+{"fact_id": "as0103", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "crack repair techniques"}
+{"fact_id": "as0104", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "running barefoot shoe size 7-8"}
+{"fact_id": "as0104", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Chris McDougal's \"Born to Run\" notes on proper running technique, beginners' center-of-gravity placement, lean forward, local clubs offering instruction, video analysis of posture and form, trail running considerations, minimalist footwear alternatives, and personal training by coaches."}
+{"fact_id": "as0105", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Singles from albums or compilations often featured two sides with the A-side containing the original song and the B-side featuring an instrumental version."}
+{"fact_id": "as0105", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Singles were typically released with alternate tracks for airplay, featuring different tracks not on the album. Some singles had instrumental versions or remixes as B-sides."}
+{"fact_id": "as0106", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "ebook generator"}
+{"fact_id": "as0106", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "What is the best way to convert Markdown to EPUB 2 or 3?"}
+{"fact_id": "as0107", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "How do you keep an overfed worm bin?"}
+{"fact_id": "as0107", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "How to make a fruit fly trap?"}
+{"fact_id": "as0108", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What are some benefits of watching movies for improving language learning?"}
+{"fact_id": "as0108", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Watching movies to improve language learning"}
+{"fact_id": "as0109", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Couchsurfing, WWOOF, house sitting"}
+{"fact_id": "as0109", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Couchsurfing, Airbnb, Reddit, ExchangeMouse"}
+{"fact_id": "as0110", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What time will your friend Sidney arrive?"}
+{"fact_id": "as0110", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "What is this note about?"}
+{"fact_id": "as0111", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What is Derrial Book's known history?"}
+{"fact_id": "as0111", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Henry Evans: original name Henry, then changed to Derrial Book, later adopted Derrial Book identity after joining Alliance, eventually becoming a preacher and introducing himself as Shepherd Book."}
+{"fact_id": "as0112", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "MIDI to Timidity converter"}
+{"fact_id": "as0112", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Synth plugins with built-in temperaments in Logic Pro or Max/MSP"}
+{"fact_id": "as0113", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "How do I add chain lube?"}
+{"fact_id": "as0113", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "how often should i change my chain lubricant?"}
+{"fact_id": "as0114", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "enter 45 degree teardrop pattern at non-towered airport"}
+{"fact_id": "as0114", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "position report format for non-towered airports"}
+{"fact_id": "as0115", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Emergency Fund for 3-6 Months Worth of Expenses"}
+{"fact_id": "as0115", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "how to build a credit card emergency fund"}
+{"fact_id": "as0116", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "wood boards, plastic cutting mats, bamboo, wood boards, plastic boards, bamboo boards, plastic cutting boards, wood boards and plastic boards, bamboo boards and plastic boards, wooden boards, wood boards and plastic boards, bamboo boards, plastic boards and wooden boards, wooden boards and plastic boards"}
+{"fact_id": "as0116", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Smooth plastic cutting boards > Gentle and less germy"}
+{"fact_id": "as0117", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Who is the Bride in \"The Bride\"?"}
+{"fact_id": "as0117", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Black Mamba: A mysterious character who uses a sword to protect herself. She has several names: Black Mamba, The Bride, and Beatrix Kiddo. Her identity is kept secret by Elle Driver after Volume 2. Several hints about her name were given in the script. Her names change"}
+{"fact_id": "as0118", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "regular polarized sunglasses outdoor activities skiing goggles UV protection"}
+{"fact_id": "as0118", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "What are the best sunglasses for driving and skiing?"}
+{"fact_id": "as0119", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "melee skills vs. computer players"}
+{"fact_id": "as0119", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Melee practice notes"}
+{"fact_id": "as0120", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "cover windshield aluminium waterproof cover wiper fluid windshield wipers cold weather car maintenance extensions"}
+{"fact_id": "as0120", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "What is recommended for frost prevention on windshield?"}
+{"fact_id": "as0121", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "sertraline withdrawal symptoms, sertraline withdrawal, sertraline side effects"}
+{"fact_id": "as0121", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "withdrawal sertraline side effects workplace"}
+{"fact_id": "as0122", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Serbs' population in Bosnia and Herzegovina and Croatia"}
+{"fact_id": "as0122", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Serb population, Yugoslav Wars, Serbs, Bosnia-Herzegovina, Croatia, Montenegro, Belgrade, funding, supplies, Serbia, Bosnia-Herzegovina, Slovenia, EU/US support, Russia, Serbian population, conflict escalation, ethnic perception, Slovenians,"}
+{"fact_id": "as0123", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "develop settlements early, focus on building early, avoid setups, and stick to open layouts."}
+{"fact_id": "as0123", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "What are the strengths and weaknesses before strategizing, how should I focus on aligning with initial placement, use ports to capitalize on resource shortages, trade development cards strategically, prioritize number diversity in settlement claims, seek 3:1 or better trades for valuable resources, aim for a variety of resources rather"}
+{"fact_id": "as0124", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "tomato trellises fences"}
+{"fact_id": "as0124", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Picket fence, hog wire, bamboo, tomato teepee made of three pieces of trim and jute twine. Sturdy rebar-type fencing used as support. Black plastic or cardboard mulch placed between supports. Metal fence/sign supports from Home Depot. Chicken-wire columns with open ends."}
+{"fact_id": "as0125", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "U.S. consulates in Benghazi and Syria could be sources of weapons for ISIS."}
+{"fact_id": "as0125", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "U.S. consulates in Libya, Syria and Iraq likely did not directly help ISIS through consulates."}
+{"fact_id": "as0126", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What is the basic brewing process for flavored beers?"}
+{"fact_id": "as0126", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "What is the key point about brewing beer?"}
+{"fact_id": "as0127", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Ninja arts notes: https://www.ninjas.com/ninjutips/"}
+{"fact_id": "as0127", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Is ninjutsu a martial art?"}
+{"fact_id": "as0128", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What are some Zen schools' views on killing the Buddha?"}
+{"fact_id": "as0128", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Buddhism, but instead see it as an ongoing journey toward understanding and wisdom."}
+{"fact_id": "as0129", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "How can I prevent stains from penetrating wood?"}
+{"fact_id": "as0129", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "glue stain management"}
+{"fact_id": "as0130", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "how to switch racket handedness in tennis?"}
+{"fact_id": "as0130", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Switching hands while playing squash is allowed."}
+{"fact_id": "as0131", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "House music with claps on the second beat"}
+{"fact_id": "as0131", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "House music: origin, evolution, characteristics"}
+{"fact_id": "as0132", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What are the steps to use the image viewer on Kindle devices?"}
+{"fact_id": "as0132", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Note: How do I create a zip file of all my Kindle ebooks?"}
+{"fact_id": "as0133", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What are some effective methods for removing label glue from household or car lubricating oils?"}
+{"fact_id": "as0133", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "How to remove stubborn glue residue with WD-40 or 3-in-One oil?"}
+{"fact_id": "as0134", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Spanish flashcards; Spanish vocabulary; Spanish grammar; Online Spanish course; Self-study tools"}
+{"fact_id": "as0134", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Notes in Spanish: edX, FutureLearn, AVE, notes in spanish, assimil's course, supermemo flashcards, rocket spanish"}
+{"fact_id": "as0135", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Maldives tourism regulations: You can travel independently in the Maldives without a permit if you want to stay there."}
+{"fact_id": "as0135", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Maldives independent travel tours: Maldives tourist visa requirements, Maldives island tours, Maldives island tours, Maldives island tours, Maldives island tours, Maldives island tours, Maldives island tours, Maldives island tours, Maldives island tours, Maldives island tours, Maldives island"}
+{"fact_id": "as0136", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What are some examples of Old English sentence ordering that has been inverted?"}
+{"fact_id": "as0136", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Old English sentence structure example of 'here be dragons' with archaic subjunctive plural form of \"be'"}
+{"fact_id": "as0137", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "universal translator, inter-species communication, Darmok episode, alien words, universal translator, language learning, TNG, magic, metaphor"}
+{"fact_id": "as0137", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "universal translator star trek alien grammar brainwave language comprehension darmok"}
+{"fact_id": "as0138", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What are the differences between modern and traditional piano keys?"}
+{"fact_id": "as0138", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "What is the difference between a 61-key keyboard and an 88-key keyboard?"}
+{"fact_id": "as0139", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Isolated Leg Technique for Mountain Biking"}
+{"fact_id": "as0139", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Isolated leg exercise, trainer, imagining mud scraping to visualize pedaling motion, mountain biking recommended, pedal with one foot once a week at end of rides, practice circular rotations in low gear, use rollers and visualization techniques for improvement, computrainer tool has spin scan feature, powercranks force"}
+{"fact_id": "as0140", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "FlightAware, FlightRadar24, and FR24 all show General Aviation (GA) aircraft in their flight tracking systems. However, most GA aircraft don't show up on these sites due to ATC data limitations. If you're flying VFR, you can use ADS-B receivers to"}
+{"fact_id": "as0140", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "FlightAware GA aircraft tracking VFR flight plans with ADS-B technology"}
+{"fact_id": "as0141", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "what are extended warranties? what do they protect against? how much does it cost? why would you choose one over another?"}
+{"fact_id": "as0141", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "third-party electronic appliance providers offering extended warranties"}
+{"fact_id": "as0142", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "How do I prepare ripe, juicy mango?"}
+{"fact_id": "as0142", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "How do I store a mango?"}
+{"fact_id": "as0143", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Bond movie notes"}
+{"fact_id": "as0143", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Daniel Craig Bond film reboot 2019"}
+{"fact_id": "as0144", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Frostbite prevention: Chemical foot/hand heating, moving, staying dry, staying out of the wind, wearing 4-season gear, avoiding exhalation."}
+{"fact_id": "as0144", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "frostbite prevention, cold weather, cold temperatures, cold extremities, cold exposure, cold weather activities, cold water immersion, hypothermia, frostbite treatment, frostbite prevention tips, frostbite care, frostbite recovery, frostbite healing, frostbite risk factors, frostbite first aid"}
+{"fact_id": "as0145", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "StarCraft notes: StarCraft notes: Terran's 1, 2, 3, 4, and 5 are for command centers, initial scouting SCV usage, general unit usage, starports and factories, and groups of units in the mid- and late-game respectively."}
+{"fact_id": "as0145", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "StarCraft hotkeys, audio cues, battle areas, terrain management, resource allocation, worker maintenance, battlefield control, priority over music."}
+{"fact_id": "as0146", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "dry your sneakers"}
+{"fact_id": "as0146", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "dryer, shoe drying, dry shoes"}
+{"fact_id": "as0147", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "Apply for jobs with a deadline by 10:00 PM EST."}
+{"fact_id": "as0147", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "What is a good time to apply for a job?"}
+{"fact_id": "as0148", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "What is the most number of soldiers that North Carolina supplied?"}
+{"fact_id": "as0148", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "Union states information is accurate in this table."}
+{"fact_id": "as0149", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "free", "text": "buy the biggest one you can afford - remember that you have to afford fuel as well try to get a plant with dual fuel sources don't buy a coal only plant if 2 other people already have coal fired plants don't get into bidding wars with more experienced players If the above isn't working out"}
+{"fact_id": "as0149", "author": "qwen2.5:0.5b", "model_id": "qwen2.5:0.5b", "condition": "ctrl", "text": "buy the biggest affordable plant, upgrade later, use 1-2-3-4-5-6-6 strategy, cheap resources, free connections, electricity, buy plants early, prioritize plants with multiple cities, electrify cities, strategic planning"}
