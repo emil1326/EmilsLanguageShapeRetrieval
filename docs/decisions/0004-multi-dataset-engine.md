@@ -170,3 +170,27 @@ To *prove* #0 reproduces after the refactor, hold **byte-identical**: `np.argsor
 tie-breaking (`kind="stable"` where used; document argmax tie behavior), `BOOT_SEED`, e5
 snapshot path, BM25 constants (k1=1.5, b=0.75), and the `passage:`/`query:` e5 prefixes. A
 tie-break change would silently shift numbers and read as a refactor bug.
+
+---
+
+## Part 8 — Empirical dataset findings (test-first, 2026-07-08)
+
+**Small-model summarization capability** (one real 2,418-word QMSum transcript, num_ctx=4096):
+- `qwen2.5:0.5b` — **fails**: regurgitates the transcript verbatim, no compression.
+- `gemma 2b` — **good**: faithful 56-word summary.
+- `qwen2.5:3b` — rambly/over-includes, minor confusion.
+- `qwen2.5:7b` — **good**: tight 53-word summary.
+→ **Summarization floor ≈ 2B.** The size ladder's 0.5B rung can't summarize (a finding in
+itself); the summarization roster should start ~2B.
+
+**QMSum — rejected.** Only **162 distinct meetings** total; ≤3000w (safe num_ctx) = **14**,
+≤5000w = 34. Reaching ~100 distinct sources needs 10–12k-word transcripts → num_ctx≈16k
+(VRAM-crash territory) and lengths the small models can't handle. Not viable.
+
+**Relaxation:** a 300–800w source already gives 6–10× compression (vs MS MARCO ~1×) — enough
+voice room, and safe/handleable. We do NOT need 3000-word sources.
+
+**#1 dataset → PubMedQA** (`qiaojin/PubMedQA`, `pqa_labeled`): real research **question** (query),
+~271-word **abstract** (`context.contexts`, the source), 97-word **long_answer** (free human note),
+1,000 expert-labeled examples, factual. Compression ~5× (modest but real). Fits all constraints:
+real attached query, moderate source, human note+query, hundreds of distinct examples, 2B+ handle it.
