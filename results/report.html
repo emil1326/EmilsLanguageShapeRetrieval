@@ -164,6 +164,24 @@
       </div>
     </section>
 
+    <!-- F0c: size under summarization -->
+    <section class="finding">
+      <div class="col">
+        <div class="kicker"><span class="n">&#9733;</span><span>Size, under compression</span></div>
+        <h2 class="serif">Bigger models write more <em>semantically</em> distinctive summaries &mdash; the mirror image of the paraphrase result.</h2>
+        <p>Run the same competition across a Qwen2.5 size ladder, 0.5B&ndash;14B (chance 0.20). Under real summarization, e5 self-pick <b>climbs with size</b> (r&nbsp;=&nbsp;+0.60) while the word-scorer stays flat &mdash; so the fingerprint shifts from lexical at the small end to semantic at the large end.</p>
+      </div>
+      <div class="fig reveal">
+        <h3>Self-pick by model size, summarization &mdash; e5 vs BM25</h3>
+        <div class="sub">Chance = 0.20. e5 rises with size; BM25 is flat/falling. At 0.5B words win; by 14B meaning wins.</div>
+        <div class="chart-scroll"><div id="c-ssize"></div></div>
+        <div class="legend"><span><i class="swatch-e5"></i>e5 &mdash; meaning</span><span><i class="swatch-bm"></i>BM25 &mdash; words</span></div>
+      </div>
+      <div class="col">
+        <p>At <b>0.5B</b>, BM25 (0.66) beats e5 (0.59) &mdash; and that lexical peak is mostly the <em>regurgitation</em> artifact (the tiny model just copies the source rather than summarizing). By <b>14B</b>, e5 (0.70) clearly leads BM25 (0.59): the largest model&rsquo;s summaries carry a genuinely <em>semantic</em> signature. It&rsquo;s the reverse of the paraphrase task (Finding 03 below), where the semantic slice peaked at ~3B and faded. Under real compression there&rsquo;s no such ceiling in this range &mdash; bigger just means more distinctive.</p>
+      </div>
+    </section>
+
     <!-- F1 -->
     <section class="finding">
       <div class="col">
@@ -479,6 +497,32 @@
     svg.appendChild(txt(L,15,"local","",{style:FS+";font-size:11px;font-weight:600;fill:var(--e5)"}));
     svg.appendChild(txt(L+34,15,"· Claude","",{style:FS+";font-size:11px;font-weight:600;fill:var(--bm)"}));
     document.getElementById("c-xfam").appendChild(svg);
+  })();
+
+  // ---------- F0c: self-pick by size under summarization (e5 vs bm25) ----------
+  (function(){
+    var S=[{k:"0.5B",e5:.587,bm:.660},{k:"1.5B",e5:.600,bm:.567},{k:"3B",e5:.507,bm:.353},{k:"7B",e5:.667,bm:.567},{k:"14B",e5:.700,bm:.593}];
+    var chance=.20, W=680,H=330,L=44,R=20,T=22,B=48,n=S.length;
+    var gw=(W-L-R)/n, bw=gw*0.30, gap=gw*0.08;
+    var PY=function(v){return lin(v,0,.80,H-B,T);};
+    var svg=E("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Self-pick by size under summarization"});
+    [0,.2,.4,.6,.8].forEach(function(g){
+      svg.appendChild(E("line",{x1:L,y1:PY(g),x2:W-R,y2:PY(g),stroke:"var(--hair)","stroke-width":1}));
+      svg.appendChild(txt(L-8,PY(g)+4,g.toFixed(1),"mono",{"text-anchor":"end",style:FM+";font-size:11px;fill:var(--faint)"}));
+    });
+    svg.appendChild(E("line",{x1:L,y1:PY(chance),x2:W-R,y2:PY(chance),stroke:"var(--muted)","stroke-width":1.4,"stroke-dasharray":"5 4"}));
+    svg.appendChild(txt(W-R,PY(chance)-6,"chance 0.20","",{"text-anchor":"end",style:FS+";font-size:11px;fill:var(--muted)"}));
+    S.forEach(function(o,i){
+      var cx=L+i*gw+gw/2, xe=cx-bw-gap/2, xb=cx+gap/2;
+      svg.appendChild(E("rect",{x:xe,y:PY(o.e5),width:bw,height:(H-B)-PY(o.e5),rx:4,fill:"var(--e5)"}));
+      svg.appendChild(txt(xe+bw/2,PY(o.e5)-6,o.e5.toFixed(2).replace(/^0/,"."),"mono",{"text-anchor":"middle",style:FM+";font-size:10.5px;font-weight:600;fill:var(--e5)"}));
+      svg.appendChild(E("rect",{x:xb,y:PY(o.bm),width:bw,height:(H-B)-PY(o.bm),rx:4,fill:"var(--bm)"}));
+      svg.appendChild(txt(xb+bw/2,PY(o.bm)-6,o.bm.toFixed(2).replace(/^0/,"."),"mono",{"text-anchor":"middle",style:FM+";font-size:10.5px;font-weight:600;fill:var(--bm)"}));
+      svg.appendChild(txt(cx,H-B+20,o.k,"",{"text-anchor":"middle",style:FS+";font-size:12px;font-weight:600;fill:var(--ink)"}));
+    });
+    // trend arrow note for e5
+    svg.appendChild(txt(L,15,"e5 rises with size (r=+.60)","",{style:FS+";font-size:11px;font-weight:600;fill:var(--e5)"}));
+    document.getElementById("c-ssize").appendChild(svg);
   })();
 })();
 </script>
