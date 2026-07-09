@@ -101,11 +101,29 @@ scripts/engine.py               # orchestrator:  python scripts/engine.py <datas
 
 **#0 baseline** — `msmarco` (paraphrase), retrofitted, numbers frozen for comparison.
 
-**Candidates** (reference summaries give a free human note in every case):
-- **Dialogue** — SAMSum / DialogSum (chat transcript → human summary). Truest to the memory scenario; strong compression; less content-distinctive for retrieval.
-- **News** — CNN/DailyMail / XSum (article → highlights). Factual, topic-focused → summaries converge → content stays well-matched *and* retrieval-clean. Strongest all-rounder.
-- **Wiki** — WikiHow / Wikipedia-lead. Encyclopedic, continuous with the current factual framing.
+**Requirement (Emil, 2026-07-08):** the source must carry a **real, attached query — no
+inferred/synthesized queries.** This points to **query-focused summarization (QFS)** datasets,
+which ship *(query · source document · human summary)* triples. This **closes the human-query
+gap of Part 3.3**: the attached query *is* the human query (M3/M4) and the reference summary
+*is* the human note — both real, both free.
 
-**Sourcing note:** live web search for "best dataset" is blocked by the Claude session limit (resets ~01:30 Toronto), but **HF-hub download is not** (it doesn't use the subscription) — the exact set is confirmable and pullable independently. Pick **one** to start, run the full pipeline, compare to #0.
+**Candidates (recorded for the full arc — do one, evaluate, then decide on the rest):**
 
-**Open decisions before build:** (i) human-query strategy (Part 3.3); (ii) which dataset first; (iii) include Claude authors now (subscription cost, session-limited) or start local-only and add Claude on reset.
+| dataset | source | query | structure | fit |
+|---------|--------|-------|-----------|-----|
+| **WikiHowQA** | how-to article | real "how do I…" query | single-doc, factual, human summary | **#1 — cleanest factual-retrieval fit; matches "a fact you'd store"** |
+| **QMSum** | meeting transcript | real query | long, conversational, human summary; 1,808 q / 232 meetings | on-theme with the memory scenario; queries are summary-style |
+| **SQuALITY** | short story (Gutenberg) | real question | single-doc, **4 human reference summaries** each; fiction | cleanest single-doc design; narrative not factual |
+| AQuaMuSe | ~6 Common-Crawl docs | real NQ query | **multi-document** → messier same-content framing | backup only |
+| ~~LMGQS~~ | — | **machine-generated** query | excluded — query is inferred | ✗ |
+
+**Order:** start with **#1 WikiHowQA** (factual, real search query, one article to compress, free
+human note + query), run the full pipeline, compare to #0. Then decide whether QMSum and/or
+SQuALITY add signal. **HF-hub availability to be confirmed before the build.**
+
+**Remaining decision:** include Claude authors in #1 now (subscription cost, session-limited) or
+start **local-first** (Qwen/Llama/Gemma + size ladder — the harness-free clean signal) and add
+Claude on reset. Recommend local-first.
+
+Sources: LMGQS arXiv:2305.13086 · QMSum arXiv:2104.05938 (Yale-LILY/QMSum) · AQuaMuSe
+arXiv:2010.12694 · WikiHowQA/SQuALITY surveyed in arXiv:2112.07637.
