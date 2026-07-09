@@ -2096,3 +2096,303 @@
 {"fact_id": "as0148", "author": "qwen2.5:1.5b", "model_id": "qwen2.5:1.5b", "condition": "ctrl", "text": "historical sources on north carolina's contribution to confederate army 1904"}
 {"fact_id": "as0149", "author": "qwen2.5:1.5b", "model_id": "qwen2.5:1.5b", "condition": "free", "text": "locate coal plant project proposal focusing on cost efficiency and proximity to urban centers"}
 {"fact_id": "as0149", "author": "qwen2.5:1.5b", "model_id": "qwen2.5:1.5b", "condition": "ctrl", "text": "affordable high-quality plants, dual fuel sources efficiency, coal-only plants avoidance, inexpensive power upgrades, start with low-cost resources, stock early cheap materials, connect cities for free connections, avoid 1-13 initial purchases, electrify multiple cities first, strategically place based on competitors' usage"}
+{"fact_id": "as0000", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how much do cruises to antarctica cost"}
+{"fact_id": "as0000", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "what are work opportunities in antarctica for researchers"}
+{"fact_id": "as0001", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How does the term \"sick\" differ from \"ill\" in medical contexts?"}
+{"fact_id": "as0001", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does the word sick differ in usage across British English and everyday speech, including its colloquial connotations in India?"}
+{"fact_id": "as0002", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "what-is-the-best-order-to-read-asimovs-foundation-series-and-why"}
+{"fact_id": "as0002", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "what novels explore themes of psychohistory, robot ethics, and societal crises in science fiction?"}
+{"fact_id": "as0003", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how fingerboard markers affect early musical learners particularly pianists"}
+{"fact_id": "as0003", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to use fingerboard tapes for guitar beginners"}
+{"fact_id": "as0004", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do you fix a blown schrader seal on a tire using presta components"}
+{"fact_id": "as0004", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do you adapt schrader valves for use with presta tires"}
+{"fact_id": "as0005", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to properly use a flight logbook and logbook vs cockpit logs"}
+{"fact_id": "as0005", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how PIC roles impact medical certification and logbook accuracy in aviation"}
+{"fact_id": "as0006", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do i incorporate for client protection and asset separation costs?"}
+{"fact_id": "as0006", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does federal incorporation provide flexibility for future growth?"}
+{"fact_id": "as0007", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how long does butter last at room temperature versus in the refrigerator?"}
+{"fact_id": "as0007", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do you properly store butter to extend its shelf life"}
+{"fact_id": "as0008", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does malcolm malick's film deal with themes of suicide and spirituality?"}
+{"fact_id": "as0008", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did gristly incidents during the vietnam war era influence malick's spiritual narrative on family responses to loss?"}
+{"fact_id": "as0009", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to choose the right length for an ice axe?"}
+{"fact_id": "as0009", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to properly use an ice climbing axe and what is the ideal length"}
+{"fact_id": "as0010", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to prioritize shots based on enemy movement speed and health status in first person shooter games"}
+{"fact_id": "as0010", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to optimize weapon usage in Call of Duty based on enemy types and conditions"}
+{"fact_id": "as0011", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does adding salt to water affect the cooling of beverages?"}
+{"fact_id": "as0011", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to efficiently cool drinks using various methods and materials"}
+{"fact_id": "as0012", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How to accurately represent volunteering experiences without misrepresentation? Examples or guidelines."}
+{"fact_id": "as0012", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to list volunteer work with specific dates instead of month-year format"}
+{"fact_id": "as0013", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "when.did.holy roman.emperor.crash."}
+{"fact_id": "as0013", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "when.did.the.holy.roman.empire.end_and_what_happened.subsequently"}
+{"fact_id": "as0014", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does iDominion app improve Dominion card selection process?"}
+{"fact_id": "as0014", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to replace removed kingdoms in iDominion game"}
+{"fact_id": "as0015", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-grow-mango-from-seed-and-grafted-varieties-differences"}
+{"fact_id": "as0015", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do you care for mango seedlings and grafting benefits"}
+{"fact_id": "as0016", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "search result for 2014 brazil presidential election turnout and final vote count"}
+{"fact_id": "as0016", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "election turnout and voter participation worldwide"}
+{"fact_id": "as0017", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do ale and lager beers differ in yeast usage and fermentation process?"}
+{"fact_id": "as0017", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does yeast affect the flavor of different types of ale and lager beers?"}
+{"fact_id": "as0018", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-sanitize-golfing-gloves-with-baking-soda-and-lysol-spray"}
+{"fact_id": "as0018", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How to properly clean and preserve stuffed animals: steps and materials involved"}
+{"fact_id": "as0019", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does the concept of samsara in Buddhism relate to modern physics theories"}
+{"fact_id": "as0019", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does the concept of samsara in buddhism relate to modern physics theories?"}
+{"fact_id": "as0020", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to resharpen a broken bandsaw blade and what are its benefits"}
+{"fact_id": "as0020", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do you properly maintain and repair industrial bandsaw blades"}
+{"fact_id": "as0021", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "what_are-the-criteria-for-offside-in-football-and-when-does-it-not-apply"}
+{"fact_id": "as0021", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does the offside rule work in football and what do assistant referees signal for?"}
+{"fact_id": "as0022", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to determine the genre of a song based on its elements"}
+{"fact_id": "as0022", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do different music platforms classify and identify musical genres?"}
+{"fact_id": "as0023", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to use calibre to create mobi from web scraped epub with toc"}
+{"fact_id": "as0023", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to convert html to epub using calibre and sigil"}
+{"fact_id": "as0024", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-use-reclaimed-materials-for-diy-gardening-and-home-improvement_projects"}
+{"fact_id": "as0024", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-repurpose-removable-materials-in-gardening-and-home-improvement_projects"}
+{"fact_id": "as0025", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to find tandem language practice partners using the force learning method"}
+{"fact_id": "as0025", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to find tandem language learning partners and practice effectively"}
+{"fact_id": "as0026", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how did bharat mata originate during indian independence movement?"}
+{"fact_id": "as0026", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did bharat mata originate and spread in india?"}
+{"fact_id": "as0027", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "what poetically describes the Charge of the Light Brigade and its outcome"}
+{"fact_id": "as0027", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does \"the charge\" critique flawed military leadership and soldier morale?"}
+{"fact_id": "as0028", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do i avoid international roaming charges when traveling abroad?"}
+{"fact_id": "as0028", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-find-pay-as-you-go-sim-cards-at-airports-and-kiosks-for-cheap-roaming-and-international-calls"}
+{"fact_id": "as0029", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does the phrase \"fruit flies like a banana\" work as an idiom and what does it mean?"}
+{"fact_id": "as0029", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how is the phrase \"time flies like an arrow, fruit flies like a banana\" interpreted differently by non-native and native speakers?"}
+{"fact_id": "as0030", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "when did jms end production on the lost tales and why?"}
+{"fact_id": "as0030", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "when did jms announce the end of lost tales and what was his future plans for science fiction projects?"}
+{"fact_id": "as0031", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to incorporate practice sequence 1-3-5-2-4 with different exercises for muscle development and even rhythm execution"}
+{"fact_id": "as0031", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to improve hand-eye coordination through practice and exercises"}
+{"fact_id": "as0032", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do bike shorts with padding enhance cycling comfort and performance?"}
+{"fact_id": "as0032", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do different types of sportswear materials compare in terms of comfort and performance?"}
+{"fact_id": "as0033", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How do I quickly select a runway using a directional gyro or compass card for runways aligned with wind direction?"}
+{"fact_id": "as0033", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-align-runway-on-kneeboard-for-precision-and-vision-guidance-in-windy-condition"}
+{"fact_id": "as0034", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-file-canadian-tax-return-as-a-resident-with-employment-income"}
+{"fact_id": "as0034", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do i file taxes as a canadian resident for employment income and what are the implications of not filing?"}
+{"fact_id": "as0035", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to videos knife skills like jullien and chiffonade"}
+{"fact_id": "as0035", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-improve-knife-skills-through-videos-and-books"}
+{"fact_id": "as0036", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "What are some major plot holes in The Matrix franchise?"}
+{"fact_id": "as0036", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did machines and humans coexist and what are the implications for future evolution?"}
+{"fact_id": "as0037", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do external and internal hiking backpack frames compare"}
+{"fact_id": "as0037", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "what-are-the-differences-between-exterior-and-interior-backpack-frames-and-which-is-better-for-heavy-lifting-and-ventilation"}
+{"fact_id": "as0038", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do different mouse pad textures affect gaming performance"}
+{"fact_id": "as0038", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do surface materials affect gaming mouse performance and what are the best practices for pad maintenance?"}
+{"fact_id": "as0039", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-remove-dirt-from-plastic-electronics-parts-and-clean-blinds"}
+{"fact_id": "as0039", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-clean-wallpaper-blinds-step-by-step-guide"}
+{"fact_id": "as0040", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to analyze a writer's style in their correspondence for tone, structure, language use, and common phrases"}
+{"fact_id": "as0040", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to analyze and improve letter writing style through pattern recognition and reading diverse texts"}
+{"fact_id": "as0041", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how did old world civilization differ from new world in terms of agricultural development and technological advancement"}
+{"fact_id": "as0041", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did agriculture and trade routes influence the development of civilization in old and new worlds according to diamond's argument"}
+{"fact_id": "as0042", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How did Italy's strategy change throughout the war focusing on early aggression and alliances?"}
+{"fact_id": "as0042", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to position as an underdog in european strategy games and win by 1904"}
+{"fact_id": "as0043", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to achieve 15-20% organic matter in raised bed soil"}
+{"fact_id": "as0043", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to create raised beds with a mix of cheap topsoil and expensive garden materials for good drainage"}
+{"fact_id": "as0044", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how congress avoids directly benefiting itself financially through laws and insider information"}
+{"fact_id": "as0044", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do politicians avoid self-enrichment in congress?"}
+{"fact_id": "as0045", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does fractional freezing increase beer alcohol content above the typical limit"}
+{"fact_id": "as0045", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "what_are_the_limits_of_abv_for_different_beer_strains_and_techs"}
+{"fact_id": "as0046", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does the x-stance martial arts technique facilitate movement and strike execution"}
+{"fact_id": "as0046", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does the x-stance enable different martial arts techniques and movements?"}
+{"fact_id": "as0047", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do statues represent and impact Buddhist worship and practice?"}
+{"fact_id": "as0047", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how buddhism views statues and their role in meditation and understanding the dharma"}
+{"fact_id": "as0048", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does one use a low-tech humidifier cabinet to control moisture during woodworking?"}
+{"fact_id": "as0048", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How to properly dry wood for bowls and maintain its quality throughout the process?"}
+{"fact_id": "as0049", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do foul ball rules affect baseball gameplay and fairness"}
+{"fact_id": "as0049", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does the rule affecting at bats ending in hits benefit batters in baseball?"}
+{"fact_id": "as0050", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does hip hop differ from rap music?"}
+{"fact_id": "as0050", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does hip hop include elements of other music genres?"}
+{"fact_id": "as0051", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to convert docx files to different formats (azw3, epub, pdf) using calibre and other methods"}
+{"fact_id": "as0051", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do different software tools handle document conversions for e-readers like kindle?"}
+{"fact_id": "as0052", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does melting plastics for recycling affect the environment and what precautions are necessary?"}
+{"fact_id": "as0052", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to properly melt plastic bottles for recycling without health risks"}
+{"fact_id": "as0053", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to find an Esperanto community for real-time conversations and lessons"}
+{"fact_id": "as0053", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to find esperanto speaking communities and tutors"}
+{"fact_id": "as0054", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does saffron represent different concepts in hinduism, buddhism, and siksm?"}
+{"fact_id": "as0054", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does saffron symbolize devotion and renunciation in Hinduism, Buddhism, Sikhism, and Jainism?"}
+{"fact_id": "as0055", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-pack-paperback-books-for-safe-transport-and-storage"}
+{"fact_id": "as0055", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-store-books-using-custom-covers-and-padded-compartment-Methods"}
+{"fact_id": "as0056", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-find-reliable-taxis-in-foreign-countries-with-safety-guarantees"}
+{"fact_id": "as0056", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to choose safe transportation in an unfamiliar city"}
+{"fact_id": "as0057", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do you determine feminine occupational terms in English?"}
+{"fact_id": "as0057", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do gendered suffixes change in English occupational terms and new female titles?"}
+{"fact_id": "as0058", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how did obi-wan deceive luke about anakin's fate in star wars"}
+{"fact_id": "as0058", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did obi-wan handle luke regarding anakin's fate and vader's survival in the original trilogy?"}
+{"fact_id": "as0059", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to properly fix open book/spine issues for better reading and memorization for performances"}
+{"fact_id": "as0059", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-bind-non-valuable-books-without-expensive-tools-and-supplies"}
+{"fact_id": "as0060", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do road and mtb pedal differences affect bike riding style?"}
+{"fact_id": "as0060", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "MTB feature comparison: weight, stiffness, durability, interface, power transmission, pedal release, mud-resistance, mobility, and comfort"}
+{"fact_id": "as0061", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "local sea plane landing rules by state National Park Service regulation"}
+{"fact_id": "as0061", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do state laws affect sea plane operations in national parks"}
+{"fact_id": "as0062", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does dollar cost averaging reduce investment risk and what are its limitations?"}
+{"fact_id": "as0062", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does dollar cost averaging affect long term investment performance compared to lump sum investing?"}
+{"fact_id": "as0063", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-cook-delicate-foods-like-fish-effectively-and-avoid-sticking"}
+{"fact_id": "as0063", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-prevent-sticking-with-different-mats-and-oils-for-grilling-Methods"}
+{"fact_id": "as0064", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how did the briefcase in the original剧本杀 avoid predictable plot twists?"}
+{"fact_id": "as0064", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "What did Quentin Tarantino initially consider for the gold amount represented by \"Number 666\" in Pulp Fiction and why did he choose diamonds instead?"}
+{"fact_id": "as0065", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to properly fit a backpack based on intended use and weight capacity"}
+{"fact_id": "as0065", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to choose the right backpack considering comfort and durability"}
+{"fact_id": "as0066", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to use mklink to symlink steam apps to different drives"}
+{"fact_id": "as0066", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to use mklink command for steam game symbolic links"}
+{"fact_id": "as0067", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-drain-large-urns-various-methods-and-tools"}
+{"fact_id": "as0067", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to drain water efficiently using household items like cups and bottles"}
+{"fact_id": "as0068", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-document-incidents-and-car-damage-for-legal-action-in-work-environment"}
+{"fact_id": "as0068", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how_to_document_and_report_prankster_behavior_in_workplace"}
+{"fact_id": "as0069", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "when-did-intercontinental-trade-began-and-where-cloves-were-discovered"}
+{"fact_id": "as0069", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "when did modern intercontinental trade begin and what were its main drivers?"}
+{"fact_id": "as0070", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How do I effectively manage resources and build settlements in Seafarers?"}
+{"fact_id": "as0070", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to strategize seafarer game maximizing island bonuses and using resources wisely"}
+{"fact_id": "as0071", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how often should I pinch back basil plants"}
+{"fact_id": "as0071", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-grow-basil-from-scratch"}
+{"fact_id": "as0072", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how would dirty jobs be handled in a communist/anarchist society?"}
+{"fact_id": "as0072", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "What are the historical and modern examples of people performing unpleasant jobs driven by societal choices?"}
+{"fact_id": "as0073", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how long do beers stay fresh and how does storage affect their quality"}
+{"fact_id": "as0073", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how long do beers stay fresh after opening and what are the best storage conditions?"}
+{"fact_id": "as0074", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-wash-heavy-soil-items-while-preserving-fabric-longevity-Methods-and-products-used"}
+{"fact_id": "as0074", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-wash-clothes-for-yoga-and-stores-undershirt-and-tools"}
+{"fact_id": "as0075", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-karma-varies-based-on-doer-and-receiver-mindset-and-material-valueffects-impact"}
+{"fact_id": "as0075", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does the intensity of karma depend on intent and recipient's mental state?"}
+{"fact_id": "as0076", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how belt sanders compare to orbital sanders in different scenarios"}
+{"fact_id": "as0076", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-use-orbital-random-orbit-vs-belt-sanders-for-different-jobs-and-grits"}
+{"fact_id": "as0077", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do captains decide which bowlers to start in cricket matches"}
+{"fact_id": "as0077", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how fielding captain decides on starting end in cricket"}
+{"fact_id": "as0078", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does jack white's album lazaretto include hidden tracks and what are they?"}
+{"fact_id": "as0078", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does the center label of jack white's lazaretto contain secret tracks at different speeds?"}
+{"fact_id": "as0079", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does tesseract handle ocr in google books"}
+{"fact_id": "as0079", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How does ScanTailor optimize scanned images for OCR processing?"}
+{"fact_id": "as0080", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-deter-deer-from-planting-in-garden-with-electric-fencing-and-other-methods"}
+{"fact_id": "as0080", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-use-bone-sauce-for-deer-deterrent-around-trees-and-which-natural-deterrent-is-best"}
+{"fact_id": "as0081", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "what_are_key_languages_for_global_communication_and_their_popularity_and_use_cases"}
+{"fact_id": "as0081", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to learn the basics of 10 languages: Mandarin, Spanish, Arabic, Portuguese, Russian, Japanese, German, Hindi, Bengali, and French"}
+{"fact_id": "as0082", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How does Hinduism deal with the concept of sin and its forgiveness?"}
+{"fact_id": "as0082", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does hinduism view sin and its overcoming methods"}
+{"fact_id": "as0083", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How to get to and explore Hobbiton, Tongariro National Park, and other Lord of the Rings filming locations in NZ?"}
+{"fact_id": "as0083", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How do I plan a trip to see Lord of the Rings filming locations in New Zealand?"}
+{"fact_id": "as0084", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to use Nope as a response in informal vs professional settings"}
+{"fact_id": "as0084", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-use-informal-no-word-in-casual-speech-and-communication-contexts"}
+{"fact_id": "as0085", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how many total androids were created based on the Four Soong Type design?"}
+{"fact_id": "as0085", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how many total androids were built by Soong before八科长"}
+{"fact_id": "as0086", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to use earmaster pro trial version"}
+{"fact_id": "as0086", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "what are some tools for music ear training and theory?"}
+{"fact_id": "as0087", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How often should I check and maintain different components of a bicycle?"}
+{"fact_id": "as0087", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How often should I visually inspect my bike's brakes?"}
+{"fact_id": "as0088", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does class f airspace differ between the us and canada"}
+{"fact_id": "as0088", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do different countries implement ICAO Class F airspace and what are the visibility rules?"}
+{"fact_id": "as0089", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How does buying in bulk balance convenience with financial independence? Considerations include inventory costs, spoilage, space limitations, and emergency preparedness."}
+{"fact_id": "as0089", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to balance bulk buying and economic order quantity for efficient inventory management"}
+{"fact_id": "as0090", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how is fleur de sel harvested and what makes it different from sea salt?"}
+{"fact_id": "as0090", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how is fleur de sel harvested and what makes it unique?"}
+{"fact_id": "as0091", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how did they avoid the parent noticing marty's resemblance to his friend in back to the future"}
+{"fact_id": "as0091", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did george and lorraine miss marty's resemblance in back to the future and why would they forget?"}
+{"fact_id": "as0092", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-treat-poison-ivy-allergy-and-swelling-corticosteroids-vs-antihistamines-Methods"}
+{"fact_id": "as0092", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-treat-urticaria-from-nettles-and-preventing-reactions"}
+{"fact_id": "as0093", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to effectively hold positions during camping encounters in multiplayer games"}
+{"fact_id": "as0093", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to identify legitimate holding positions in sniper games like camp camping"}
+{"fact_id": "as0094", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-attach-laptop-screen-with-duct-tape-and-other-solutions"}
+{"fact_id": "as0094", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-create-3d-printed-object-with-support-materials-and-adhesives"}
+{"fact_id": "as0095", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to handle forced company holiday celebrations from a professional standpoint"}
+{"fact_id": "as0095", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to creatively avoid mandatory video tasks for work projects"}
+{"fact_id": "as0096", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how did canadian forces use innovative tactics like creeping barrage during the battle of vimy ridge?"}
+{"fact_id": "as0096", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did technological advancements impact trench warfare in world wars one and two?"}
+{"fact_id": "as0097", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to start learning go with resources and practice setups"}
+{"fact_id": "as0097", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do i start learning go围棋 from the basics?"}
+{"fact_id": "as0098", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how often should i turn compost pile and why"}
+{"fact_id": "as0098", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-turn-compost-every-week-and-layer-mix-correctly-for-optimal-decomposition"}
+{"fact_id": "as0099", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how did felony disenfranchisement laws historically impact minority voting rights in the United States"}
+{"fact_id": "as0099", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did felony disenfranchisement become a tool for suppressing minority votes in the US and what are its historical roots?"}
+{"fact_id": "as0100", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to store and chill different types of beer"}
+{"fact_id": "as0100", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do different types of beer require specific storage conditions?"}
+{"fact_id": "as0101", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do you stop a nose bleed and what are the different methods?"}
+{"fact_id": "as0101", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-prevent-and-treat-chronic-nosebleeds-Methods-and-home-remedies"}
+{"fact_id": "as0102", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does syncretism affect beliefs about indigenous spirits in Buddhist belief systems?"}
+{"fact_id": "as0102", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how thai beliefs blend into buddhism specifically phǐ spirits and their classification"}
+{"fact_id": "as0103", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to fill and finish wood cracks using different glues and treatments"}
+{"fact_id": "as0103", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-use-epoxy-for-color-matching-crack-repair-vs-ca-glue-and-other-methods"}
+{"fact_id": "as0104", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How does Chris McDouglas suggest beginners should land when running?"}
+{"fact_id": "as0104", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does proper running technique include forefoot landing and what are the beginner steps for balance in running?"}
+{"fact_id": "as0105", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how vinyl singles utilized b-sides for promotion and album sales"}
+{"fact_id": "as0105", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did singles on vinyl in the 1970s typically differ from today's singles?"}
+{"fact_id": "as0106", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does markdown facilitate ebook creation and conversion processes?"}
+{"fact_id": "as0106", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does markdown differ from commonmark and what are their use cases?"}
+{"fact_id": "as0107", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-control-fruit-flies-in-wormBins"}
+{"fact_id": "as0107", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to effectively control fruit flies in a worm bin"}
+{"fact_id": "as0108", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do movies aid language learning and what are the best practices?"}
+{"fact_id": "as0108", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How do movies and sub-titles enhance language learning? Recommendations included."}
+{"fact_id": "as0109", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-find-hosting-volunteering-experiences-with-integrity"}
+{"fact_id": "as0109", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-find-accommodation-through-couchsurfing-and-other-platforms-ideas-for-volunteering-and-treat-services-appropriately"}
+{"fact_id": "as0110", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to write a gender-neutral and inclusive friend introduction sentence using terms like my friend, platonic friend"}
+{"fact_id": "as0110", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How to write gender-neutral language in family-friendly contexts?"}
+{"fact_id": "as0111", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how book of the former Alliance commander protagonist fits into the Serenity universe"}
+{"fact_id": "as0111", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did shepheard book become a preacher discharged from alliance military after persephone war"}
+{"fact_id": "as0112", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "what are the different built-in tuning options in Logic Pro and MAX/MSP?"}
+{"fact_id": "as0112", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does each music software/app handle different musical tuning systems and what are their limitations?"}
+{"fact_id": "as0113", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how often should I be lubing my bike chain and what are the best practices?"}
+{"fact_id": "as0113", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how often should I lubricate my bike chain and what are the steps to do it correctly?"}
+{"fact_id": "as0114", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do pilots handle straight-in approaches at uncontrolled airports?"}
+{"fact_id": "as0114", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "standard traffic patterns for all aircraft and airport procedures without radio setups"}
+{"fact_id": "as0115", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to manage multiple credit cards effectively for personal finance management"}
+{"fact_id": "as0115", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to use credit cards responsibly for benefits like no monthly bills and a good credit score without harming my finances"}
+{"fact_id": "as0116", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "what_are_the_best_materials_for_different_types_of_kitchen_cutting_boards_and_safety_requirments"}
+{"fact_id": "as0116", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do you choose the right cutting board material and size?"}
+{"fact_id": "as0117", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "What are the different aliases used by The Bride in different volumes of the series and their significance?"}
+{"fact_id": "as0117", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how the Bride character evolves from The Dark Knight movie in comic form"}
+{"fact_id": "as0118", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do i choose the right goggles/sunglasses for outdoor activities like skiing or glacier trekking?"}
+{"fact_id": "as0118", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "Category 3/4 sunglasses with polarized lenses UV protection and glare reduction"}
+{"fact_id": "as0119", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to improve melee combat skills in video games"}
+{"fact_id": "as0119", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to effectively practice as a new player in first person shooter games"}
+{"fact_id": "as0120", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do you prevent ice and frost on car windows?"}
+{"fact_id": "as0120", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-prevent-car-parts-from-freezing-and-corrosion-during-winter-cleaning-and-protection-Methods"}
+{"fact_id": "as0121", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to manage sertraline withdrawal symptoms safely"}
+{"fact_id": "as0121", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-manage-withdrawal-side-effects-and-disclose-health-issues-at-workplace"}
+{"fact_id": "as0122", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how did slovenia's homogeneous population contribute to its quick independence from yugoslavia"}
+{"fact_id": "as0122", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did the greater serbia concept affect balkan conflicts in the 1980s"}
+{"fact_id": "as0123", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to effectively use trade and resource management strategies in game theory applications"}
+{"fact_id": "as0123", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-strategically-manage-resources-and-trade-in-a-game-or-simulation"}
+{"fact_id": "as0124", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-build-a-tomato-trellis-with-different-materials-and-pruning-strategy"}
+{"fact_id": "as0124", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-prune-tomatoes-with-videos"}
+{"fact_id": "as0125", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how did u.s. arms wind up with isis in syria/Syria?"}
+{"fact_id": "as0125", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did u.s.-backed groups contribute to isis growth in syria/iraq"}
+{"fact_id": "as0126", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how flavors are incorporated into different stages of beer brewing"}
+{"fact_id": "as0126", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do you flavor different types of beer"}
+{"fact_id": "as0127", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does ninjutsu fit into the classification of martial arts?"}
+{"fact_id": "as0127", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how ninjutsu differs from traditional martial arts and incorporates esoteric practices"}
+{"fact_id": "as0128", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to master detachment in buddhism without abandoning practice prematurely"}
+{"fact_id": "as0128", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how buddha teaches detachment versus clinging to beliefs for enlightenment"}
+{"fact_id": "as0129", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to prevent stains from bleeding through when gluing wood joints"}
+{"fact_id": "as0129", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to apply water soluble stains to glues without affecting wood finish"}
+{"fact_id": "as0130", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how players can legally switch hands in tennis比赛中球员如何合法地在比赛中切换手部使用？"}
+{"fact_id": "as0130", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-switch-rackets-table-tennis-squash-USTA-rules"}
+{"fact_id": "as0131", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how house and techno differ in rhythm and tempo differences"}
+{"fact_id": "as0131", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How did house music and Detroit techno develop differently in terms of beats, samples, and origins?"}
+{"fact_id": "as0132", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to create and use image folders for different kindle models"}
+{"fact_id": "as0132", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How do I create zip collections of images stored in different folders (pics/images) on an old/new Kindles and convert them into EPUB/PDF formats using Python/LibreOffice? How can I upload these files directly to a Kindle via email or through Amazon's settings?"}
+{"fact_id": "as0133", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how_to_remove_tough_labels_without_harmful_solvents_or_flame"}
+{"fact_id": "as0133", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how_to_remove_different_types_of_label_glue_and_residues_effectively"}
+{"fact_id": "as0134", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "what are the options for learning european spanish through edx open university and instituto cervantes"}
+{"fact_id": "as0134", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to learn spanish through different platforms and resources"}
+{"fact_id": "as0135", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to travel independently to the maldives without a permit"}
+{"fact_id": "as0135", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How much does island hopping cost in the Maldives?"}
+{"fact_id": "as0136", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "How is the phrase \"Here Be Dragons\" used and what does it mean in modern contexts?"}
+{"fact_id": "as0136", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How to properly explain and use the archaic phrase \"Here Be Dragons\" in modern context while maintaining its original meaning?"}
+{"fact_id": "as0137", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does the universal translator work in star trek and what limitations does it have?"}
+{"fact_id": "as0137", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does the universal translator work in star trek and what improvements were made"}
+{"fact_id": "as0138", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do different key count keyboards affect playing classical piano compositions?"}
+{"fact_id": "as0138", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "what are the key considerations in choosing a piano or keyboard for classical music composers like Chopin and Liszt?"}
+{"fact_id": "as0139", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to practice isolated leg pedaling techniques effectively"}
+{"fact_id": "as0139", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to incorporate isolated leg exercises into cycling workouts for improved efficiency"}
+{"fact_id": "as0140", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how does flightradar24 show general aviation traffic with atc data?"}
+{"fact_id": "as0140", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how does fr24 compare to other aviation tracking systems like flightaware and ads-b"}
+{"fact_id": "as0141", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do extended warranties benefit manufacturers and what products are they typically offered on?"}
+{"fact_id": "as0141", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do extended warranties benefit tech products with frequent use?"}
+{"fact_id": "as0142", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-remove-mango-seed-and-cube-flesh"}
+{"fact_id": "as0142", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to properly prepare a mango for eating"}
+{"fact_id": "as0143", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how did daniel craig's james bond approach differ from previous installments?"}
+{"fact_id": "as0143", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how did the daniel craig james bond reboot change the franchise focus from gadgets to tech support"}
+{"fact_id": "as0144", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how-to-prevent-and-treat-frostbite-in-the-extremes-of-cold-weather"}
+{"fact_id": "as0144", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how-to-prevent-and-treat-hypothermia-effectively-for-outdoor-adventures"}
+{"fact_id": "as0145", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to use hotkeys effectively for quick production checks in army management"}
+{"fact_id": "as0145", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to improve multitasking skills in starcraft through strategic use of hotkeys and trainers"}
+{"fact_id": "as0146", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to properly dry sneakers without damaging them"}
+{"fact_id": "as0146", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how to properly dry shoes and prevent odor"}
+{"fact_id": "as0147", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how do hiring managers view application submission times?"}
+{"fact_id": "as0147", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "how do federal job postings work in terms of timing and application process?"}
+{"fact_id": "as0148", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "what were the actual casualty figures for north carolina vs virginia during the civil war?"}
+{"fact_id": "as0148", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "What were the estimated troop numbers for the Confederate army and their distribution among key states?"}
+{"fact_id": "as0149", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "free", "text": "how to strategically use low-cost plants and auctions in a resource management game初期四步战略"}
+{"fact_id": "as0149", "author": "qwen2.5:3b", "model_id": "qwen2.5:3b", "condition": "ctrl", "text": "How to allocate city power efficiently using the strategy of 1-2-3-4-5-6 and prioritize early upgrades in a city planning game"}
