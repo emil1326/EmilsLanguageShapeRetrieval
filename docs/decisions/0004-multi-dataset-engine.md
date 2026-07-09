@@ -1,0 +1,111 @@
+# 0004 — Multi-dataset engine: metric inventory + architecture
+
+**Status:** proposed (2026-07-08) · **Supersedes nothing; extends 0002/0003**
+
+## Context
+
+The current corpus is a *paraphrase* task over 1–3 sentence MS MARCO answers. The
+passages are **24–109 words (median 60)**, so "summarizing" one barely compresses it —
+models restate the passage near-verbatim and their compression *voice* never imprints.
+This is the root of why every shape effect is faint (it is the §8.1 limitation, now
+promoted to the main work).
+
+**Directive (Emil, 2026-07-08).** Keep the current engine and corpus as **dataset #0
+(baseline)**. Add **three summarization/rewrite datasets** (dialogue, news, wiki), and
+re-run the *entire* analysis on each. Before building: **inventory every metric**, find
+gaps, document how each is computed. Then build **one reliable, dataset-agnostic engine**
+that stores the generation prompts, drives Ollama cleanly (one model resident at a time),
+takes a per-dataset path/config, keeps each dataset cleanly separated, and runs the whole
+pipeline reproducibly. Source the best-fitting data (check online first; Wikipedia as
+fallback), run **one** dataset, and compare to baseline before doing all three.
+
+This record: (1) the metric inventory, (2) the input-dependency map, (3) what the
+summarization setting breaks or adds, (4) the engine, (5) the dataset plan.
+
+---
+
+## Part 1 — Metric inventory
+
+Every effect is reported as **residual = e5 − BM25** with a **fact-level 10k bootstrap CI**;
+the bare e5 number is never the claim. `[C]` = has a committed script; `[W]` = workflow.
+
+| id | metric | definition (statistic) | § | source |
+|----|--------|------------------------|---|--------|
+| **M1** | Fidelity gate | blinded judge (Fable-5) scores each note for faithfulness to its source — over- and under-inclusion | 6.1 | `[W]` |
+| **M2** | Corpus stats | counts; source/note lengths; **compression ratio** (source÷note) | 6.1 | ad-hoc |
+| **M3** | Authorship (human vs AI) | human query self-pick of the human note vs an AI note, same content; residual | 6.2 | `[C]` quartet |
+| **M4** | Cross-author retrieval matrix | rows=query-author × cols=note-author; **HIT@1 / HIT@5 / MRR** (e5); corpus = note-author's notes + hard-negative pool | 6.3 | `[C]` matrix_full A |
+| **M5** | **Self-recall competition** (primary) | same-content notes compete; own-note **recall** query picks own note; per-model + pooled + K×K matrix; e5/BM25/residual | 6.4 | `[C]` analysis_selfrecall |
+| **M6** | Tone alignment | tone-X query picks tone-X note among 4 registers; e5/BM25 | 6.4 | `[C]` quartet / matrix_full B |
+| **M7** | Within-family author | opus/sonnet/haiku, same content, own query; e5/BM25 | 6.4 | `[C]` quartet |
+| **M8** | Size ladder | Qwen2.5 0.5–14B self-recall residual + trend vs log-params | 6.4 | `[C]` analysis_size |
+| **M9** | Tone interference (hazard) | correct note vs N tone-matched wrong decoys (random + topically-hard); gold@1 gap matched vs control; e5/BM25 | 6.5 | `[C]` analysis_interference |
+| **M10** | Interference margins | e5 cosine structure (q·gold vs q·best-decoy) validating M9 difficulty | 6.5 | `[C]` interference_margins |
+| **M11** | Stylometry | surface-style distance (function words, length, punctuation) within/cross author groups | 8.2 | `[C]` stylometry |
+
+**Cross-cutting:** BM25 lexical control + 10k fact-level bootstrap CI on every residual (`BOOT_SEED` configurable; verified seed-invariant to ~0.007).
+
+**Missing / deferred (tracked, not yet run):**
+- **H4 migration cost** — re-author a note with model B, measure retrieval drop by a fixed query. Defined in §4, never run.
+- **2nd embedder** (nomic) — robustness axis; is the Qwen/size effect e5-specific?
+- **Generation test-retest** (gen-2) — re-generate the corpus with fresh sampling; is +0.207 stable to generation noise (not just fact resampling)? Teed up.
+- **NEW — cross-dataset comparison** — the whole point of this record: every residual (M3–M11) compared across datasets #0–#3, plus a between-dataset test (does the effect *grow* under summarization vs paraphrase?).
+
+---
+
+## Part 2 — Input-dependency map
+
+| data file | fields | feeds |
+|-----------|--------|-------|
+| `sources.jsonl` (was `passages.jsonl`) | fact_id, source_text, human_note, human_query? | all |
+| `notes.jsonl` / `local_notes.jsonl` | author, condition, text | M3–M11 |
+| `queries.jsonl` / `local_queries.jsonl` | passage-derived query | M4, M6, M7 |
+| `claude_recall.jsonl` / `local_recall.jsonl` | own-note recall query | **M5, M8** |
+| `hard_negatives.jsonl` | mined competitive negatives | M4 |
+
+Authors currently: `human, opus, sonnet, haiku, llama3.2:3b, qwen3.5:4b, gemma4:e2b` (+ Qwen2.5 size ladder for M8). Conditions: `default, formal, casual, terse, franglais`.
+
+---
+
+## Part 3 — What the summarization setting changes
+
+1. **Source ≫ note.** Sources run 200–800 words; the note is a **compressed summary** (~40–70 w). `NOTE_SYS` becomes a summarization prompt (read → keep what matters → write in your voice). This is where compression-voice finally has room.
+2. **Human note = the dataset's reference summary** — free, exactly as MS MARCO's passage doubled as the human note. Real human text on one side at no cost.
+3. **Human query = GAP.** Summarization datasets carry no queries. Options: **(a)** drop the human-query arms (M3, human row/col of M4); **(b)** derive a natural query from the source's title/headline; **(c)** synthesize one. **Decision needed** — recommend (b) where a title exists, else mark N/A and keep all AI arms (M5 self-recall, the primary, does **not** need a human query).
+4. **Hard negatives (M4) re-mined** from each dataset's own notes.
+5. **Fidelity (M1) re-run** per dataset (faithfulness now = coverage of key points + no hallucination, a harder bar than paraphrase).
+6. **Content-matching loosens** — summaries select different facts, so "content fixed" is weaker than in the paraphrase setting. Mitigate with **topic-focused sources** + a **fixed summary length**; measure and report the residual selection variance (an honest new limitation, not a hidden one).
+
+---
+
+## Part 4 — Engine architecture
+
+```
+datasets/<name>/config.json     # source spec · prompts (versioned) · lengths · model roster · human-query strategy
+corpus/<name>/                  # sources.jsonl · notes/queries/recall (claude+local) · hard_negatives.jsonl
+results/<name>/                 # every analysis .json/.md, namespaced
+scripts/engine.py               # orchestrator:  python scripts/engine.py <dataset> <phase>
+```
+
+**Phases** (each idempotent/resumable): `source → generate → mine → analyze → report`.
+- **generate** — Claude authors via **Workflow** (remote, zero VRAM); local authors via the **safe Ollama driver** (`ollama ps == 0` gate → load → generate → stop → verify, one model resident, ever). Prompts come from `config.json` so each dataset's exact wording is stored and diffable.
+- **analyze** — runs M1–M11 against `corpus/<name>/`, writes to `results/<name>/`; the existing scripts are parameterized by a `--dataset` root instead of the hard-coded `PUB`.
+- **report** — assembles `results/<name>/` + a **cross-dataset** table vs `#0`.
+- **Separation & reproducibility** — every artifact namespaced by `<name>`; `#0 (msmarco)` retrofitted into the same layout so nothing is special-cased; config + committed corpus are the anchor (results reproduce from data, not re-generation).
+
+**Refactor cost:** the analysis scripts share one loader block and hard-code `PUB`; the port is mechanical (parameterize the root, keep the math byte-identical) and must be verified to reproduce dataset #0's current numbers exactly before any new dataset is trusted.
+
+---
+
+## Part 5 — Dataset plan
+
+**#0 baseline** — `msmarco` (paraphrase), retrofitted, numbers frozen for comparison.
+
+**Candidates** (reference summaries give a free human note in every case):
+- **Dialogue** — SAMSum / DialogSum (chat transcript → human summary). Truest to the memory scenario; strong compression; less content-distinctive for retrieval.
+- **News** — CNN/DailyMail / XSum (article → highlights). Factual, topic-focused → summaries converge → content stays well-matched *and* retrieval-clean. Strongest all-rounder.
+- **Wiki** — WikiHow / Wikipedia-lead. Encyclopedic, continuous with the current factual framing.
+
+**Sourcing note:** live web search for "best dataset" is blocked by the Claude session limit (resets ~01:30 Toronto), but **HF-hub download is not** (it doesn't use the subscription) — the exact set is confirmable and pullable independently. Pick **one** to start, run the full pipeline, compare to #0.
+
+**Open decisions before build:** (i) human-query strategy (Part 3.3); (ii) which dataset first; (iii) include Claude authors now (subscription cost, session-limited) or start local-only and add Claude on reset.
