@@ -110,24 +110,43 @@
   <header class="masthead">
     <div class="eyebrow">Retrieval study · living draft</div>
     <h1 class="serif">Do models retrieve their&nbsp;own writing better than anyone&nbsp;else&rsquo;s?</h1>
-    <p class="lede">A note is stored once and later searched for. Hold the content fixed and the retriever fixed, and vary only <em>whose voice</em> wrote the query. What&rsquo;s left is language-shape &mdash; and it turns out to be real, faint, and specific.</p>
+    <p class="lede">A note is stored once and later searched for. Hold the content fixed, and vary only <em>whose voice</em> wrote it. Under a real <em>summarization</em> task, a model finds its <b>own</b> note among identical-content rivals <b>~3 times in 4</b> &mdash; a strong authorial fingerprint. The twist: it lives in the <em>words</em>, which is why a meaning-based retriever alone nearly misses it.</p>
     <div class="byline">
-      <span><b>150</b> MS&nbsp;MARCO facts</span>
+      <span><b>150</b> MS&nbsp;MARCO + <b>150</b> AnswerSumm facts</span>
       <span>retriever fixed: <b>e5-small</b></span>
       <span>lexical control: <b>BM25</b></span>
       <span><b>10k</b>-resample bootstrap CIs</span>
     </div>
 
     <div class="glance">
-      <div class="g"><div class="k">Self-recall</div><div class="v">Real but <b>model-specific</b> &mdash; strongest in Qwen</div></div>
-      <div class="g null"><div class="k">Within Claude</div><div class="v">Semantically <b>null</b> (residual &minus;0.009)</div></div>
-      <div class="g warn"><div class="k">Tone-matching</div><div class="v"><b>Lexical</b>, not geometric</div></div>
-      <div class="g"><div class="k">Size sweep</div><div class="v">Peaks at <b>~3B</b>, not monotonic</div></div>
-      <div class="g warn"><div class="k">Tone as hazard</div><div class="v">Fools <b>keywords</b>, not the embedder</div></div>
+      <div class="g"><div class="k">Summarization</div><div class="v">Own-note self-pick jumps to <b>~0.72</b> (from ~0.50)</div></div>
+      <div class="g warn"><div class="k">The reframe</div><div class="v">Both word &amp; meaning scorers see it &rarr; fingerprint is <b>lexical</b></div></div>
+      <div class="g"><div class="k">Semantic slice</div><div class="v"><b>Model-specific</b> &mdash; real in Qwen/Llama</div></div>
+      <div class="g"><div class="k">Size sweep</div><div class="v">Semantic part peaks at <b>~3B</b></div></div>
+      <div class="g warn"><div class="k">Tone</div><div class="v">A <b>lexical</b> match, and a keyword hazard</div></div>
     </div>
   </header>
 
   <main>
+    <!-- F0: the reframe -->
+    <section class="finding">
+      <div class="col">
+        <div class="kicker"><span class="n">&#9733;</span><span>The reframe</span></div>
+        <h2 class="serif">Under real compression, a model spots its own note 3 times in 4 &mdash; a huge fingerprint that hid in plain sight.</h2>
+        <p>The paraphrase task (#0, one-sentence facts) gave a model almost no room to impose a voice. The summarization task (#1, ~700-word StackExchange threads compressed ~10&times;) does. Ask each model to find its <em>own</em> summary among identical-content rivals and self-pick <b>doubles</b> &mdash; and, decisively, <em>both</em> a meaning-scorer (e5) and a word-scorer (BM25) see it, rising together.</p>
+      </div>
+      <div class="fig reveal">
+        <h3>Own-note self-pick rate &mdash; paraphrase vs. summarization, both scorers</h3>
+        <div class="sub">Chance = 0.333 (3 same-content notes). e5 = meaning, BM25 = words. They move together &mdash; that&rsquo;s the tell.</div>
+        <div class="chart-scroll"><div id="c-summ"></div></div>
+        <div class="legend"><span><i class="swatch-e5"></i>e5 &mdash; meaning</span><span><i class="swatch-bm"></i>BM25 &mdash; words</span><span><i style="background:var(--muted)"></i>chance 0.333</span></div>
+      </div>
+      <div class="col">
+        <p>Both scorers jump from ~0.50/0.43 (paraphrase) to <b>~0.72&ndash;0.75</b> (summarization), and they track each other the whole way. That&rsquo;s the signal: when a word-scorer and a meaning-scorer <em>independently</em> agree on the same self-pick bias, there is a real authorial fingerprint &mdash; but because it survives word-overlap just as well as meaning, it <b>lives in the lexicon</b>. The content-controlled arm (every model writes up the <em>same</em> key-points) holds at 0.736, so it isn&rsquo;t about which facts each kept &mdash; it&rsquo;s <em>how they say them</em>.</p>
+        <p class="callout">This corrects our own earlier lens. The <b>residual</b> (e5&minus;BM25, in the findings below) measures only the sliver of shape that beats word-overlap &mdash; small in both tasks. The <b>self-pick rate</b> measures the whole fingerprint &mdash; and it is large. We now lead with self-pick.</p>
+      </div>
+    </section>
+
     <!-- F1 -->
     <section class="finding">
       <div class="col">
@@ -394,6 +413,31 @@
     svg.appendChild(txt(PX(N.length-1)+10,PY(e5[e5.length-1])+4,"e5","",{style:FS+";font-size:12.5px;font-weight:600;fill:var(--e5)"}));
     svg.appendChild(txt((L+W-R)/2,H-6,"number of tone-matched wrong notes (decoys)","",{"text-anchor":"middle",style:FS+";font-size:12px;fill:var(--faint)"}));
     document.getElementById("c-intf").appendChild(svg);
+  })();
+
+  // ---------- F0: self-pick by task & scorer (summarization reframe) ----------
+  (function(){
+    var G=[{k:"Paraphrase (#0)",e5:.498,bm:.429},{k:"Summ — free",e5:.751,bm:.707},{k:"Summ — controlled",e5:.736,bm:.704}];
+    var chance=.333, W=680,H=340,L=48,R=20,T=22,B=64,n=G.length;
+    var gw=(W-L-R)/n, bw=gw*0.28, gap=gw*0.08;
+    var PY=function(v){return lin(v,0,.85,H-B,T);};
+    var svg=E("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Self-pick rate by task and scorer"});
+    [0,.2,.4,.6,.8].forEach(function(g){
+      svg.appendChild(E("line",{x1:L,y1:PY(g),x2:W-R,y2:PY(g),stroke:"var(--hair)","stroke-width":1}));
+      svg.appendChild(txt(L-8,PY(g)+4,g.toFixed(1),"mono",{"text-anchor":"end",style:FM+";font-size:11px;fill:var(--faint)"}));
+    });
+    svg.appendChild(E("line",{x1:L,y1:PY(chance),x2:W-R,y2:PY(chance),stroke:"var(--muted)","stroke-width":1.4,"stroke-dasharray":"5 4"}));
+    svg.appendChild(txt(W-R,PY(chance)-6,"chance 0.333","",{"text-anchor":"end",style:FS+";font-size:11px;fill:var(--muted)"}));
+    G.forEach(function(o,i){
+      var cx=L+i*gw+gw/2, xe=cx-bw-gap/2, xb=cx+gap/2;
+      svg.appendChild(E("rect",{x:xe,y:PY(o.e5),width:bw,height:(H-B)-PY(o.e5),rx:4,fill:"var(--e5)"}));
+      svg.appendChild(txt(xe+bw/2,PY(o.e5)-7,o.e5.toFixed(2).replace(/^0/,"."),"mono",{"text-anchor":"middle",style:FM+";font-size:11.5px;font-weight:600;fill:var(--e5)"}));
+      svg.appendChild(E("rect",{x:xb,y:PY(o.bm),width:bw,height:(H-B)-PY(o.bm),rx:4,fill:"var(--bm)"}));
+      svg.appendChild(txt(xb+bw/2,PY(o.bm)-7,o.bm.toFixed(2).replace(/^0/,"."),"mono",{"text-anchor":"middle",style:FM+";font-size:11.5px;font-weight:600;fill:var(--bm)"}));
+      svg.appendChild(txt(cx,H-B+22,o.k,"",{"text-anchor":"middle",style:FS+";font-size:12.5px;font-weight:600;fill:var(--ink)"}));
+    });
+    svg.appendChild(txt(L,16,"self-pick rate →","",{style:FS+";font-size:11px;fill:var(--faint)"}));
+    document.getElementById("c-summ").appendChild(svg);
   })();
 })();
 </script>
