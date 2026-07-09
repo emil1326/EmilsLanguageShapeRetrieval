@@ -194,3 +194,19 @@ voice room, and safe/handleable. We do NOT need 3000-word sources.
 ~271-word **abstract** (`context.contexts`, the source), 97-word **long_answer** (free human note),
 1,000 expert-labeled examples, factual. Compression ~5× (modest but real). Fits all constraints:
 real attached query, moderate source, human note+query, hundreds of distinct examples, 2B+ handle it.
+
+---
+
+## Part 9 — Final #1 dataset: AnswerSumm (register variety requirement)
+
+**PubMedQA rejected (Emil):** all sources are formal medical abstracts → a **uniform formal
+register** leaks into every summary and *compresses the voice variation we measure*. The source
+register must be **varied/random**, not uniformly formal.
+
+**#1 → AnswerSumm** (`alexfabbri/answersumm`): query-focused summarization over **28 StackExchange
+communities** (ell, scifi, travel, music, bicycles, aviation, cooking, money, gaming, history,
+buddhism, martialarts, gardening, politics, woodworking, …) → genuinely varied topics AND
+registers. Real **query** = question title; **source** = the community answers (~723w median);
+**human note** = the human summary (~84w). **~8× compression**, fits safe `num_ctx=2048`, 2B+ handle
+it. Built via **stratified round-robin across forums** (5–6 each) → n=150, no single register
+dominates. `scripts/engine.py source_answersumm`. QMSum corpus removed (non-viable, Part 8).
