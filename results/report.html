@@ -147,6 +147,23 @@
       </div>
     </section>
 
+    <!-- F0b: cross-family -->
+    <section class="finding">
+      <div class="col">
+        <div class="kicker"><span class="n">&#9733;</span><span>Across families</span></div>
+        <h2 class="serif">Every model has the fingerprint &mdash; but Claude&rsquo;s is weaker, and that&rsquo;s a clue.</h2>
+        <p>Put all five authors in one competition &mdash; local gemma/llama/qwen plus Claude haiku/sonnet, chance now 0.20. Every model finds its own summary well above chance, so the fingerprint is <em>cross-family</em>, not a local-model quirk. But its <em>size</em> splits cleanly by origin.</p>
+      </div>
+      <div class="fig reveal">
+        <h3>Own-note self-pick under summarization &mdash; 5-author competition (e5)</h3>
+        <div class="sub">Chance = 0.20. Teal = local models (no harness); amber = Claude (written through a workflow system prompt).</div>
+        <div class="chart-scroll"><div id="c-xfam"></div></div>
+      </div>
+      <div class="col">
+        <p>The <b>local models</b> sit at <b>0.58&ndash;0.68</b>; the <b>Claude tier</b> at <b>0.44&ndash;0.46</b> &mdash; still double chance, but visibly less self-identifiable. The likely reason ties back to the harness: the Claude notes were written through a workflow system prompt the local models never saw, which appears to <b>homogenize</b> the Claude voices (more alike &rarr; harder to tell apart &rarr; lower self-pick). That&rsquo;s the §8.2 confound made visible. And it stays <em>lexical</em> for everyone &mdash; e5 &asymp; BM25, pooled residual ~0.</p>
+      </div>
+    </section>
+
     <!-- F1 -->
     <section class="finding">
       <div class="col">
@@ -438,6 +455,30 @@
     });
     svg.appendChild(txt(L,16,"self-pick rate →","",{style:FS+";font-size:11px;fill:var(--faint)"}));
     document.getElementById("c-summ").appendChild(svg);
+  })();
+
+  // ---------- F0b: cross-family self-pick (5 authors, e5) ----------
+  (function(){
+    var X=[{k:"gemma",v:.678,loc:1},{k:"qwen",v:.644,loc:1},{k:"llama",v:.577,loc:1},{k:"sonnet",v:.456,loc:0},{k:"haiku",v:.436,loc:0}];
+    var chance=.20, W=680,H=330,L=44,R=20,T=22,B=48,n=X.length;
+    var bw=(W-L-R)/n*0.56, step=(W-L-R)/n;
+    var PY=function(v){return lin(v,0,.75,H-B,T);};
+    var svg=E("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Cross-family self-pick under summarization"});
+    [0,.2,.4,.6].forEach(function(g){
+      svg.appendChild(E("line",{x1:L,y1:PY(g),x2:W-R,y2:PY(g),stroke:"var(--hair)","stroke-width":1}));
+      svg.appendChild(txt(L-8,PY(g)+4,g.toFixed(1),"mono",{"text-anchor":"end",style:FM+";font-size:11px;fill:var(--faint)"}));
+    });
+    svg.appendChild(E("line",{x1:L,y1:PY(chance),x2:W-R,y2:PY(chance),stroke:"var(--muted)","stroke-width":1.4,"stroke-dasharray":"5 4"}));
+    svg.appendChild(txt(W-R,PY(chance)-6,"chance 0.20","",{"text-anchor":"end",style:FS+";font-size:11px;fill:var(--muted)"}));
+    X.forEach(function(o,i){
+      var x=L+i*step+(step-bw)/2, col=o.loc?"var(--e5)":"var(--bm)";
+      svg.appendChild(E("rect",{x:x,y:PY(o.v),width:bw,height:(H-B)-PY(o.v),rx:5,fill:col}));
+      svg.appendChild(txt(x+bw/2,PY(o.v)-7,o.v.toFixed(2).replace(/^0/,"."),"mono",{"text-anchor":"middle",style:FM+";font-size:12px;font-weight:600;fill:"+col}));
+      svg.appendChild(txt(x+bw/2,H-B+20,o.k,"",{"text-anchor":"middle",style:FS+";font-size:12.5px;font-weight:600;fill:var(--ink)"}));
+    });
+    svg.appendChild(txt(L,15,"local","",{style:FS+";font-size:11px;font-weight:600;fill:var(--e5)"}));
+    svg.appendChild(txt(L+34,15,"· Claude","",{style:FS+";font-size:11px;font-weight:600;fill:var(--bm)"}));
+    document.getElementById("c-xfam").appendChild(svg);
   })();
 })();
 </script>
