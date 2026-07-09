@@ -15,7 +15,7 @@ import os, re, json, sys
 sys.path.insert(0, os.path.dirname(__file__)); import englib
 import numpy as np
 
-AUTH=["gemma4:e2b","llama3.2:3b","qwen3.5:4b"]; LAB=["gemma","llama","qwen"]; DS="answersumm"
+AUTH=["gemma4:e2b","llama3.2:3b","qwen3.5:4b","haiku","sonnet"]; LAB=["gemma","llama","qwen","haiku","sonnet"]; DS="answersumm"
 FACTS=englib.facts(DS)
 
 def load_arm(arm):
@@ -44,7 +44,7 @@ def report_arm(arm):
     NOTE,RECALL=load_arm(arm); selfE,selfB=compete(NOTE,RECALL)
     have=[a for a in AUTH if selfE[a]]
     if not have: print(f"\n=== ARM={arm}: no data yet ==="); return None
-    print(f"\n=== ARM={arm} — self-recall (chance 0.333, n_facts up to {len(FACTS)}) ===")
+    print(f"\n=== ARM={arm} — self-recall (chance {1/len(AUTH):.3f}, {len(AUTH)} authors, n_facts up to {len(FACTS)}) ===")
     allE=[]; allB=[]
     for a,l in zip(AUTH,LAB):
         if not selfE[a]: continue
