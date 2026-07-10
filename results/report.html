@@ -142,15 +142,48 @@
         <div class="legend"><span><i class="swatch-e5"></i>e5 &mdash; meaning</span><span><i class="swatch-bm"></i>BM25 &mdash; words</span><span><i style="background:var(--muted)"></i>chance 0.333</span></div>
       </div>
       <div class="col">
-        <p>Both scorers jump from ~0.50/0.43 (paraphrase) to <b>~0.72&ndash;0.75</b> (summarization), and they track each other the whole way. That&rsquo;s the signal: when a word-scorer and a meaning-scorer <em>independently</em> agree on the same self-pick bias, there is a real authorial fingerprint &mdash; but because it survives word-overlap just as well as meaning, it <b>lives in the lexicon</b>. The content-controlled arm (every model writes up the <em>same</em> key-points) holds at 0.736, so it isn&rsquo;t about which facts each kept &mdash; it&rsquo;s <em>how they say them</em>.</p>
+        <p>Both scorers jump from ~0.50/0.44 (paraphrase) to <b>~0.72&ndash;0.75</b> (summarization), and they track each other the whole way &mdash; at a <em>matched competition size</em> (same three local models, chance ⅓). That&rsquo;s the signal: when a word-scorer and a meaning-scorer <em>independently</em> agree on the same self-pick bias, there is a strong authorial fingerprint &mdash; but because it survives word-overlap just as well as meaning, it <b>lives in the lexicon</b>. Two honest caveats: the recall query is written <em>from</em> the note it must find, so part of this is note→query derivation, not voice; and the content-controlled arm (every model writes up the <em>same</em> key-points) holds at 0.736, so it isn&rsquo;t about which facts each kept &mdash; it&rsquo;s <em>how they say them</em>.</p>
         <p class="callout">This corrects our own earlier lens. The <b>residual</b> (e5&minus;BM25, in the findings below) measures only the sliver of shape that beats word-overlap &mdash; small in both tasks. The <b>self-pick rate</b> measures the whole fingerprint &mdash; and it is large. We now lead with self-pick.</p>
+      </div>
+    </section>
+
+    <!-- Fx: cross-dataset relation -->
+    <section class="finding">
+      <div class="col">
+        <div class="kicker"><span class="n">&#9733;</span><span>The two datasets, in relation</span></div>
+        <h2 class="serif">Every metric, computed identically on both tasks &mdash; and compared only at a matched competition size.</h2>
+        <p>The paraphrase task (#0) and the summarization task (#1) run through <em>one engine</em> on the same metric set; each number is an append-only ledger row. Self-pick is compared only on the <b>same roster, own voice, same K</b>: three same-vendor local models, own-note recall, chance ⅓. (#1&rsquo;s content-controlled arm has no #0 twin, so it stays #1-internal.)</p>
+      </div>
+      <div class="fig reveal">
+        <h3>Cross-dataset parity &mdash; #0 paraphrase vs #1 summarization</h3>
+        <div class="sub">Every row computed identically on both. Teal = e5 (meaning), amber = BM25 (words).</div>
+        <div class="chart-scroll">
+        <table class="mono" style="width:100%;border-collapse:collapse;font-size:13.5px;">
+          <thead><tr style="text-align:left;color:var(--faint);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;">
+            <th style="padding:7px 10px;">metric</th><th style="padding:7px 10px;">#0 paraphrase</th><th style="padding:7px 10px;">#1 summarization</th><th style="padding:7px 10px;">reading</th></tr></thead>
+          <tbody>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">source length (median words)</td><td style="padding:7px 10px;">63</td><td style="padding:7px 10px;">731 (&times;11.6)</td><td style="padding:7px 10px;color:var(--muted);">the compression axis</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">self-pick e5 / bm25</td><td style="padding:7px 10px;"><b style="color:var(--e5)">.498</b> / <b style="color:var(--bm)">.436</b></td><td style="padding:7px 10px;"><b style="color:var(--e5)">.751</b> / <b style="color:var(--bm)">.707</b></td><td style="padding:7px 10px;color:var(--muted);">both rise together &rarr; <b>lexical</b></td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">self-pick residual (e5&minus;bm25)</td><td style="padding:7px 10px;">+.062</td><td style="padding:7px 10px;">+.044</td><td style="padding:7px 10px;color:var(--muted);">paraphrase-invariant slice: flat &amp; small</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">tone-match residual</td><td style="padding:7px 10px;">&minus;.056</td><td style="padding:7px 10px;">&minus;.058</td><td style="padding:7px 10px;color:var(--muted);"><span class="tag lex">lexical</span> in both</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">human-vs-AI authorship residual</td><td style="padding:7px 10px;">&minus;.213</td><td style="padding:7px 10px;">&minus;.120</td><td style="padding:7px 10px;color:var(--muted);"><span class="tag lex">lexical</span> in both</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">Claude&minus;local style distance</td><td style="padding:7px 10px;">&minus;1.43</td><td style="padding:7px 10px;">&minus;0.53</td><td style="padding:7px 10px;color:var(--muted);">Claude tighter in both; gap shrinks ~63%</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">size trend (e5-self vs log-params)</td><td style="padding:7px 10px;">r=&minus;.04</td><td style="padding:7px 10px;">r=+.60</td><td style="padding:7px 10px;color:var(--muted);">opposite by task (0.5B rung invalid)</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">fidelity (Fable-5, faithful rate)</td><td style="padding:7px 10px;color:var(--muted);">n/a (~1&times;)</td><td style="padding:7px 10px;">Claude .95&ndash;.97 &middot; <b style="color:var(--neg)">Llama/Qwen .73</b></td><td style="padding:7px 10px;color:var(--muted);">local models drift under compression</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <div class="legend"><span><i class="swatch-e5"></i>e5 (meaning)</span><span><i class="swatch-bm"></i>BM25 (words)</span></div>
+      </div>
+      <div class="col">
+        <p class="callout">The one honest caveat that binds the headline: the recall query is written <em>from</em> the note it must find, so part of the self-pick is note&rarr;query <em>derivation</em>, not voice &mdash; with passage-derived queries the effect collapses to chance. So &ldquo;authorial fingerprint&rdquo; here means <em>identifiable phrasing</em>, not hidden geometry.</p>
       </div>
     </section>
 
     <!-- F0b: cross-family -->
     <section class="finding">
       <div class="col">
-        <div class="kicker"><span class="n">&#9733;</span><span>Across families</span></div>
+        <div class="kicker"><span class="n">&#9733;</span><span>Across families &middot; dataset #1</span></div>
         <h2 class="serif">Every model has the fingerprint &mdash; but Claude&rsquo;s is weaker, and that&rsquo;s a clue.</h2>
         <p>Put all five authors in one competition &mdash; local gemma/llama/qwen plus Claude haiku/sonnet, chance now 0.20. Every model finds its own summary well above chance, so the fingerprint is <em>cross-family</em>, not a local-model quirk. But its <em>size</em> splits cleanly by origin.</p>
       </div>
@@ -204,17 +237,17 @@
     <!-- F2 -->
     <section class="finding">
       <div class="col">
-        <div class="kicker"><span class="n">02</span><span>Who picks whose note</span></div>
-        <h2 class="serif">The self-pick diagonal is real &mdash; and Claude&rsquo;s own family can&rsquo;t tell itself apart.</h2>
-        <p>The full 6&times;6 competition (e5), read as a grid: each row is a model&rsquo;s query, each column a model&rsquo;s note. Chance is 0.167. The diagonal &mdash; a query finding its own author&rsquo;s note &mdash; is the brightest cell in five of six rows.</p>
+        <div class="kicker"><span class="n">02</span><span>Who picks whose note &middot; dataset #0 (paraphrase)</span></div>
+        <h2 class="serif">Behaviourally, models pick their own note &mdash; but on paraphrase the effect is weak and the Claude tiers barely separate.</h2>
+        <p>The full 6&times;6 competition on <b>dataset&nbsp;#0 (paraphrase)</b>, e5, read as a grid: each row is a model&rsquo;s query, each column a model&rsquo;s note. Chance is 0.167. The diagonal &mdash; a query finding its own author&rsquo;s note &mdash; is the row-max in five of six rows, but the rates are low (0.19&ndash;0.41): this is the paraphrase task, where there is little room for a voice.</p>
       </div>
       <div class="fig reveal">
-        <h3>Rate a query-author (row) ranks a note-author&rsquo;s (column) note first</h3>
-        <div class="sub">Deeper teal = higher. Outlined cells are the self-pick diagonal. Chance = 0.167.</div>
+        <h3>Rate a query-author (row) ranks a note-author&rsquo;s (column) note first &mdash; dataset #0</h3>
+        <div class="sub">Deeper teal = higher. The outlined diagonal is a <em>reading guide</em> (each query vs its own note), not a highlighted result. Chance = 0.167.</div>
         <div class="chart-scroll"><div id="c-heat"></div></div>
       </div>
       <div class="col">
-        <p>Opus is the lone model edged out on its own diagonal &mdash; it ranks Haiku&rsquo;s version of a fact (0.213) slightly above its own (0.193). Read the three Claude cells as a block and they blur together; the local models sit far more sharply on their own diagonal (Qwen 0.380, Llama 0.327). Behaviourally, self-recall is nearly universal &mdash; it&rsquo;s the <em>semantic</em> half of it (Finding 01) that isn&rsquo;t.</p>
+        <p>The diagonal being the row-max says models behaviourally self-pick; it does <em>not</em> say the pick beats word-overlap &mdash; that is the <em>semantic</em> question (Finding&nbsp;01), and there it is model-specific (real in Qwen/Llama, null within Claude). The three Claude cells sit close together here, but under real summarization that homogeneity attenuates (see the cross-dataset relation, top of page). Read this grid as the weak-signal paraphrase baseline, not the headline.</p>
       </div>
     </section>
 
@@ -452,7 +485,7 @@
 
   // ---------- F0: self-pick by task & scorer (summarization reframe) ----------
   (function(){
-    var G=[{k:"Paraphrase (#0)",e5:.498,bm:.429},{k:"Summ — free",e5:.751,bm:.707},{k:"Summ — controlled",e5:.736,bm:.704}];
+    var G=[{k:"Paraphrase (#0)",e5:.498,bm:.436},{k:"Summ — free",e5:.751,bm:.707},{k:"Summ — controlled",e5:.736,bm:.707}];
     var chance=.333, W=680,H=340,L=48,R=20,T=22,B=64,n=G.length;
     var gw=(W-L-R)/n, bw=gw*0.28, gap=gw*0.08;
     var PY=function(v){return lin(v,0,.85,H-B,T);};

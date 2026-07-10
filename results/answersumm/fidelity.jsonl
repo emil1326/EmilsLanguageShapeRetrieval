@@ -1,0 +1,745 @@
+{"fact_id": "as0000", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0000", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0000", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0000", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0000", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0001", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0001", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0001", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0001", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0001", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0002", "author": "llama3.2:3b", "faithful": false, "issue": "Distorts the spoiler point: source says the Foundation series contains spoilers for the Robot series (hence read Robot first); note claims the Robot series 'provides genuine spoilers that enhance understanding' — garbled/invented."}
+{"fact_id": "as0002", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0002", "author": "gemma4:e2b", "faithful": false, "issue": "Says the author suggests reading the Foundation books chronologically; the source explicitly advises against chronological order and recommends publication order. Also misnames the sequel trilogy (Bear/Benford/Brin)."}
+{"fact_id": "as0002", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0002", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0004", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0004", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0004", "author": "gemma4:e2b", "faithful": false, "issue": "Misstates the key risk as 'tube movement under pressure' — the source explicitly says movement is NOT the concern; the concern is tube herniation/blowout, which the note omits."}
+{"fact_id": "as0004", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0004", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0005", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0005", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0005", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0005", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0005", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0006", "author": "llama3.2:3b", "faithful": false, "issue": "Conflates one-time setup cost with annual accountant fees ('$300 to $2,000 per year'), and misstates that clients require incorporation 'for tax purposes' rather than to distance themselves from liability."}
+{"fact_id": "as0006", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0006", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0006", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0006", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0007", "author": "llama3.2:3b", "faithful": false, "issue": "Claims storage is 'ideally between 65F-80F' — the source says 80F is problematic (butter gets overly soft and lasts only days); it presents 80F as an upper ideal, inverting the source's point."}
+{"fact_id": "as0007", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0007", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0007", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0007", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0008", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0008", "author": "qwen3.5:4b", "faithful": false, "issue": "Misattributes evidence: the source presents the telegram as implying a military-related death, not as evidence of suicide; the note fuses them into 'suicide via telegram delivery', distorting the source's reasoning."}
+{"fact_id": "as0008", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0008", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0008", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0009", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0009", "author": "qwen3.5:4b", "faithful": false, "issue": "Distorts the ankle-height guideline: source says the spike reaches the ankle when holding the axe at your side while standing, not 'during self-arrest drills'; it also swaps the impalement risks' framing slightly but the invented drill context is the main fabrication."}
+{"fact_id": "as0009", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0009", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0009", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0010", "author": "llama3.2:3b", "faithful": false, "issue": "Calls Scout a 'slower target' benefiting from charged headshots like Heavy — the source says the opposite: Scouts are fast enemies best handled with uncharged headshots or quick body shots."}
+{"fact_id": "as0010", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0010", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0010", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0010", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0011", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0011", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0011", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0011", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0011", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0012", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0012", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0012", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0012", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0012", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0013", "author": "llama3.2:3b", "faithful": false, "issue": "Mislabels the 1806 resignation as the 'de facto' collapse (source treats 1806 as the de jure/official end, with de facto decline dating to the Thirty Years War) and adds 'the rise of Prussia' as a consequence, which the source mentions only as a counterfactual rivalry, not an outcome of Napoleon's reforms."}
+{"fact_id": "as0013", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0013", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0013", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0013", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0014", "author": "llama3.2:3b", "faithful": false, "issue": "Presents only the anti-app/original-box viewpoint as the source's conclusion, omitting that the source's lead recommendation is the iDominion app and long-box organization; misleadingly frames the multi-voice debate as a single anti-app verdict."}
+{"fact_id": "as0014", "author": "qwen3.5:4b", "faithful": false, "issue": "Claims the long-box author recommends manual selection 'rather than apps', but that author explicitly recommends the iDominion app; conflates opposing contributors into one contradictory position."}
+{"fact_id": "as0014", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0014", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0014", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0015", "author": "llama3.2:3b", "faithful": false, "issue": "Invents a specific temperature range (75-85F) not in source and conflates the paper-towel method (week to month) with soil-planting (2 weeks)."}
+{"fact_id": "as0015", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0015", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0015", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0015", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0016", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0016", "author": "qwen3.5:4b", "faithful": false, "issue": "Presents Indonesia 2019 as the definitive answer, but the source explicitly states the correct answer by eligible voters is Russia 2012; Indonesia is only one competing answer in the thread."}
+{"fact_id": "as0016", "author": "gemma4:e2b", "faithful": false, "issue": "Claims 'presidential elections and referendums are excluded' — the source only excludes indirect elections like the US electoral system; direct presidential elections (Brazil, Indonesia, Russia) are central to the answer."}
+{"fact_id": "as0016", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0016", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0017", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0017", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0017", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0017", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0017", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0018", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0018", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0018", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0018", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0018", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0019", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0019", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0019", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0019", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0019", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0020", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0020", "author": "qwen3.5:4b", "faithful": false, "issue": "Claims repair is 'common and cost-effective for many users' — the source says the opposite: cheap consumables make repair 'not economically viable' and resharpening/rewelding is seen much less frequently today."}
+{"fact_id": "as0020", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0020", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0020", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0021", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0021", "author": "qwen3.5:4b", "faithful": false, "issue": "Claims offside cannot be called on direct free kicks; the source says a player CAN be offside from a free kick since the ball never left the pitch."}
+{"fact_id": "as0021", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0021", "author": "haiku", "faithful": false, "issue": "States backward passes are an exception to offside without qualification; the source explicitly corrects this — a player ahead of the passer receiving a backward pass is still offside."}
+{"fact_id": "as0021", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0022", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0022", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0022", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0022", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0022", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0023", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0023", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0023", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0023", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0023", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0024", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0024", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0024", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0024", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0024", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0025", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0025", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0025", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0025", "author": "haiku", "faithful": true, "issue": "Minor: conflates 'shadowing' with repeating difficult words and implies it builds fluency, whereas the source says shadowing mainly helps pronunciation — but not a material distortion of the main point."}
+{"fact_id": "as0025", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0026", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0026", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0026", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0026", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0026", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0027", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0027", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0027", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0027", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0027", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0028", "author": "llama3.2:3b", "faithful": false, "issue": "Mentions eSIM, which the source never discusses, and mislabels Glocalme U2/Pokefi as global SIMs/eSIMs when the source describes them as pocket hotspot devices."}
+{"fact_id": "as0028", "author": "qwen3.5:4b", "faithful": false, "issue": "Invents the claim that portable hotspots 'often cost more than direct SIM purchases' — the source says hotspots are much cheaper than roaming and makes no such comparison; also garbles the leave-phone-at-home advice."}
+{"fact_id": "as0028", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0028", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0028", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0029", "author": "llama3.2:3b", "faithful": false, "issue": "Distorts the ambiguity: implies the time sentence gets misread as referring to insects, whereas the source stresses the fruit-flies sentence is the ambiguous one and the time sentence is unambiguous to native speakers (no 'time flies' insects exist)."}
+{"fact_id": "as0029", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0029", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0029", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0029", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0030", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0030", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0030", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0030", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0030", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0031", "author": "llama3.2:3b", "faithful": false, "issue": "Omits the source's central point that rest and relaxation matter most, and adds unsupported framing that the tapping drill is 'essential' for fine motor skills."}
+{"fact_id": "as0031", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0031", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0031", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0031", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0032", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0032", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0032", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0032", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0032", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0033", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0033", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0033", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0033", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0033", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0034", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0034", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0034", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0034", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0034", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0035", "author": "llama3.2:3b", "faithful": false, "issue": "Mislabels Chowhound, Epicurious, Rouxbe, and Serious Eats as YouTube channels (they are separate sites, Rouxbe subscription-only), and omits the source's claim that in-person instruction is the absolute best way."}
+{"fact_id": "as0035", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0035", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0035", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0035", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0036", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0036", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0036", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0036", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0036", "author": "sonnet", "faithful": false, "issue": "Misstates the Cypher plot hole: the source asks how Cypher himself booted into the Matrix for his dinner with Smith, not how 'Cypher got Neo into the Matrix' for that scene — Neo was not at the dinner."}
+{"fact_id": "as0037", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0037", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0037", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0037", "author": "haiku", "faithful": false, "issue": "Says to pick external 'if you prioritize comfort' — source says internal is more comfortable; also invents that externals 'shine for casual hikers'."}
+{"fact_id": "as0037", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0038", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0038", "author": "qwen3.5:4b", "faithful": false, "issue": "Invents that high-friction pads aid precision specifically 'with optical sensors' — the source never ties high friction to optical mice; the precision preference is stated independent of sensor type."}
+{"fact_id": "as0038", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0038", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0038", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0039", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0039", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0039", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0039", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0039", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0040", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0040", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0040", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0040", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0040", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0041", "author": "llama3.2:3b", "faithful": false, "issue": "Claims New World's 'limited resources hindered growth of complex societies' — source explicitly says American civilizations matched the Old World in architecture, science, math, and literature, and that plague alone (not underdevelopment) enabled European takeover."}
+{"fact_id": "as0041", "author": "qwen3.5:4b", "faithful": false, "issue": "States 'only European societies developed on peninsulas with favorable climates' — source lists Egypt, Babylon, India, and China as peninsula civilizations; also distorts by saying sub-Saharan Africa 'struggled without external influence,' which the source doesn't claim."}
+{"fact_id": "as0041", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0041", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0041", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0042", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0042", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0042", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0042", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0042", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0043", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0043", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0043", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0043", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0043", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0044", "author": "llama3.2:3b", "faithful": false, "issue": "Misattributes indirect enrichment to industries/companies 'associated with their constituents' — the source says industries the representatives themselves are associated with or their campaign sponsors, a material distortion of who benefits."}
+{"fact_id": "as0044", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0044", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0044", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0044", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0045", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0045", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0045", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0045", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0045", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0046", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0046", "author": "qwen3.5:4b", "faithful": false, "issue": "Distorts the source: it says the stance 'provides stability similar to Silat's scissor take-downs' — the source only says the crossed position could transition into a silat-style scissor takedown, not that it gives similar stability; also garbles Yul-Gok as an 'intermediate base between techniques like the Yul-Gok pattern'."}
+{"fact_id": "as0046", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0046", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0046", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0047", "author": "llama3.2:3b", "faithful": false, "issue": "Opens by claiming statue worship 'is not considered idolatrous' — the source explicitly says worshiping the statue itself would be idolatry; worship/respect is meant for the Buddha, not the statue."}
+{"fact_id": "as0047", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0047", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0047", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0047", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0048", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0048", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0048", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0048", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0048", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0049", "author": "llama3.2:3b", "faithful": false, "issue": "Distorts the mechanism: source rejects 'half' strikes as confusing and says the first two fouls count as full strikes; note claims fouls are awarded as half strikes, and misattributes 'putting a ball in play' as how batters avoid being called out."}
+{"fact_id": "as0049", "author": "qwen3.5:4b", "faithful": false, "issue": "Invents 'three fouls as outs' — the source says only three specific foul situations (foul bunt with 2 strikes, caught foul tip with 2 strikes, caught foul fly) cause outs, not a third foul generally; also miscasts the anti-bunting history as the primary reason."}
+{"fact_id": "as0049", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0049", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0049", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0050", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0050", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0050", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0050", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0050", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0051", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0051", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0051", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0051", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0051", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0052", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0052", "author": "qwen3.5:4b", "faithful": false, "issue": "Adds unsupported claims: source never recommends professional recycling methods, and frames the whole source as 'highly discouraged' when only one contributor discourages it while others give how-to guidance."}
+{"fact_id": "as0052", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0052", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0052", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0053", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0053", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0053", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0053", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0053", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0054", "author": "llama3.2:3b", "faithful": false, "issue": "Invents that the three colors signify 'the cycle of birth, growth, and transformation' — the source ties yellow/orange/red to sunset and fire zones, not any birth/growth cycle."}
+{"fact_id": "as0054", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0054", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0054", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0054", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0055", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0055", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0055", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0055", "author": "haiku", "faithful": false, "issue": "Claims DIY covers 'work as well as commercial options' — the source never makes that comparison (the author simply prefers reuse and never bought premade covers), so this is an invented equivalence claim."}
+{"fact_id": "as0055", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0056", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0056", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0056", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0056", "author": "haiku", "faithful": false, "issue": "Overgeneralizes: claims taxi drivers 'frequently... commit theft' as a global fact, but the source attributes theft/violence specifically to Lima; overcharging is the general risk, theft is not."}
+{"fact_id": "as0056", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0057", "author": "llama3.2:3b", "faithful": false, "issue": "Claims 'rules for creating feminine versions exist' (-trix, -tress, -ess), inverting the source's central point that there is no general rule and these pointers explicitly 'are not rules you can count on'."}
+{"fact_id": "as0057", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0057", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0057", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0057", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0058", "author": "llama3.2:3b", "faithful": false, "issue": "Misstates the source: Obi-wan never initially believed Anakin literally died 'at Vader's hands' — he thought Anakin died from the wounds Obi-wan left him with on Mustafar; the 'Vader killed Anakin' line was the later metaphorical lie to Luke, not his initial belief."}
+{"fact_id": "as0058", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0058", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0058", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0058", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0059", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0059", "author": "qwen3.5:4b", "faithful": false, "issue": "Invents an unsupported claim: 'if the music is valuable enough to memorize anyway, a simple repair often solves the problem' — the source's memorization advice is about avoiding page flips, not about repairs or value."}
+{"fact_id": "as0059", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0059", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0059", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0060", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0060", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0060", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0060", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0060", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0061", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0061", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0061", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0061", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0061", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0062", "author": "llama3.2:3b", "faithful": false, "issue": "Distorts the source's conclusion: the source says DCA MAY BE USEFUL for investors concerned with downside risk/regret, but the note says DCA 'may not work better... especially if they're concerned with minimizing downside risk,' inverting that point."}
+{"fact_id": "as0062", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0062", "author": "gemma4:e2b", "faithful": false, "issue": "Misstates the inflation point: the source says the UNINVESTED cash loses value to inflation while waiting, not that 'accumulated investments lose value to inflation'; it also claims DCA 'avoids the risk of timing the market' while the source stresses delaying investment is itself market-timing."}
+{"fact_id": "as0062", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0062", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0063", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0063", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0063", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0063", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0063", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0064", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0064", "author": "qwen3.5:4b", "faithful": false, "issue": "Hallucinates the name 'Wallace Zimm'; misattributes to Tarantino the decision to reject specific props for the audience-imagination reason (that was Avary's account), and 'deliberate cinematic reference' is asserted as fact rather than a fan theory."}
+{"fact_id": "as0064", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0064", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0064", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0065", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0065", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0065", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0065", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0065", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0066", "author": "llama3.2:3b", "faithful": false, "issue": "Inverts the source's advice: source says to symlink games you aren't using as much onto the slower drive, not frequently played games."}
+{"fact_id": "as0066", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0066", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0066", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0066", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0067", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0067", "author": "qwen3.5:4b", "faithful": false, "issue": "States garden hoses are attached 'via the sink drain' — the source attaches the hose to the faucet with an adapter; the drain (unscrewing the U-trap) is a separate method. This conflation invents an unsupported mechanism."}
+{"fact_id": "as0067", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0067", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0067", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0068", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0068", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0068", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0068", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0068", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0069", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0069", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0069", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0069", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0069", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0070", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0070", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0070", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0070", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0070", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0071", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0071", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0071", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0071", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0071", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0072", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0072", "author": "qwen3.5:4b", "faithful": false, "issue": "Invents an unsupported conclusion that the 'glorious janitors' may vanish unless new mechanisms are created; the source uses moderators as evidence people DO volunteer, not as a warning of disappearance."}
+{"fact_id": "as0072", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0072", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0072", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0073", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0073", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0073", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0073", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0073", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0074", "author": "llama3.2:3b", "faithful": false, "issue": "Claims Oxi-Clean/baking soda/vinegar 'may not be as effective for bright-white gis' — unsupported invention; source instead says non-chlorine color-fast bleaches exist for bright-white gis"}
+{"fact_id": "as0074", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0074", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0074", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0074", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0075", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0075", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0075", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0075", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0075", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0076", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0076", "author": "qwen3.5:4b", "faithful": false, "issue": "Claims the orbital sander offers superior speed for fine finishing; the source explicitly says orbital sanders 'generally cannot perform at the same speed' as the belt sander — speed is the belt sander's advantage."}
+{"fact_id": "as0076", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0076", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0076", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0077", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0077", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0077", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0077", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0077", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0078", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0078", "author": "qwen3.5:4b", "faithful": false, "issue": "Misattributes 'Her Majesty' (a Beatles Abbey Road track) as a hidden song on Jack White's records, and invents unsupported claims (cassette hiding 'since the 1980s', concealment made 'obsolete' by digital)."}
+{"fact_id": "as0078", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0078", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0078", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0079", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0079", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0079", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0079", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0079", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0080", "author": "llama3.2:3b", "faithful": false, "issue": "Misstates the dog as a 'decoy/distraction' (source says get a dog plus fence; distraction refers to plants) and omits the source's bottom line that only a good fence reliably works."}
+{"fact_id": "as0080", "author": "qwen3.5:4b", "faithful": false, "issue": "Inverts garlic's role: calls it a 'distraction crop that attracts deer' when the source says deer avoided garlic and it may repel them."}
+{"fact_id": "as0080", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0080", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0080", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0081", "author": "llama3.2:3b", "faithful": false, "issue": "Invents 'Spanish-speaking messaging apps like Telegram' (source only mentions WhatsApp in Russia) and misattributes widespread English fluency to Mandarin speakers — the source says the opposite (off the beaten track in China you need Chinese; the English-fluency point was about India/Bangladesh)."}
+{"fact_id": "as0081", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0081", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0081", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0081", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0082", "author": "llama3.2:3b", "faithful": false, "issue": "Distorts the Bhagavata exception: source says offense against a Bhagavata is unforgivable by God and can only be forgiven by the Bhagavata himself (Durvasa had to seek Ambarisha's forgiveness); the note claims it is 'unforgivable without direct intervention from God' and that 'seeking forgiveness is not necessary' — both contradict the source."}
+{"fact_id": "as0082", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0082", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0082", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0082", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0083", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0083", "author": "qwen3.5:4b", "faithful": false, "issue": "Misplaces Tongariro (Mordor) as a South Island site — it's in the North Island's Tongariro National Park; also invents Wellington as a hub of 'smaller sets', unsupported by the source."}
+{"fact_id": "as0083", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0083", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0083", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0084", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0084", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0084", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0084", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0084", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0085", "author": "llama3.2:3b", "faithful": false, "issue": "Invents unsupported numbering ('Data (6)', 'Lore (3)', 'B-4 (7th prototype)') and asserts a definitive total of 8, distorting the source's point that counts vary by definition."}
+{"fact_id": "as0085", "author": "qwen3.5:4b", "faithful": false, "issue": "Misstates the 'four built directly by him' as two unnamed prototypes, B-4, and Lore — the source's four complete androids are B-4, Lore, Data, and Juliana; the arithmetic to eight is also wrong (4+2=6)."}
+{"fact_id": "as0085", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0085", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0085", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0086", "author": "llama3.2:3b", "faithful": false, "issue": "Misattributes Counterpoint as a SingStar game; the source says Counterpoint is a separate Mac/iTunes game made by the poster's friend, distinct from SingStar."}
+{"fact_id": "as0086", "author": "qwen3.5:4b", "faithful": false, "issue": "Conflates attributes across games: 'identify tunes from dense soundscapes' belongs to Counterpoint and 'diatonic scales' to Aquaria, not Zelda; Ocarina of Time's mechanic is playing back melodies."}
+{"fact_id": "as0086", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0086", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0086", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0087", "author": "llama3.2:3b", "faithful": false, "issue": "Invents a '3-6 months' interval for chain lubrication, brake adjustment, and cable checks; the source assigns chain lube/brake adjustment to monthly and gives no such interval for cables."}
+{"fact_id": "as0087", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0087", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0087", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0087", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0088", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0088", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0088", "author": "gemma4:e2b", "faithful": false, "issue": "Claims the Class F concept 'aims to manage visibility requirements for VFR aircraft near IFR operations' as a general purpose, but the source explicitly says those extra VFR visibility rules are Germany-specific and deviate from the ICAO definition."}
+{"fact_id": "as0088", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0088", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0089", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0089", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0089", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0089", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0089", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0090", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0090", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0090", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0090", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0090", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0091", "author": "llama3.2:3b", "faithful": false, "issue": "Misattributes content to the original script: the deleted scene actually shows George noticing Marty in a newspaper photo, not a suggestion the resemblance would go unnoticed; blends unrelated arguments into a fabricated script claim."}
+{"fact_id": "as0091", "author": "qwen3.5:4b", "faithful": false, "issue": "Garbled and invented: George saw a newspaper clipping, not 'Marty's photo of himself'; the source never gives the removal reason as 'unrealistic dialogue convenience' for that scene, and the note distorts the logic throughout."}
+{"fact_id": "as0091", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0091", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0091", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0092", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0092", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0092", "author": "gemma4:e2b", "faithful": false, "issue": "Misrepresents IvyBlock as a topical symptom-soother when the source describes it as a pre-exposure blocker, and implies ice breaks down the oil (source attributes that to dish soap; ice is an anesthetic/swelling reducer)."}
+{"fact_id": "as0092", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0092", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0093", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0093", "author": "qwen3.5:4b", "faithful": false, "issue": "Invents a legitimacy criterion not in the source: claims sniping vs spawn camping legitimacy hinges on 'whether the location offers a genuine tactical advantage over being exposed to enemy fire' — the source says legitimacy is subjective, and spawn camping is also advantageous; it also garbles Quake 3's Chemical Reaction (a camping-spot example) into a claim about subjectivity 'across genres'."}
+{"fact_id": "as0093", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0093", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0093", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0094", "author": "llama3.2:3b", "faithful": false, "issue": "Conflates distinct suggestions: the silver 'ears' belong to the binder-clip method, but the note attaches them to the card/hinge/duct-tape solution and never mentions binder clips, producing a garbled instruction not supported by the source."}
+{"fact_id": "as0094", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0094", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0094", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0094", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0095", "author": "llama3.2:3b", "faithful": false, "issue": "Presents the source as uniformly advising against participation; omits the prominent opposing view urging you to 'suck it up and do it' because management tracks team players."}
+{"fact_id": "as0095", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0095", "author": "gemma4:e2b", "faithful": false, "issue": "Claims 'the author advises against participating' as a single stance; source is a multi-voice debate where some explicitly advise doing it, and one says such videos are 'rarely designed to be demeaning' and 'can be pleasant.'"}
+{"fact_id": "as0095", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0095", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0096", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0096", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0096", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0096", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0096", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0097", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0097", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0097", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0097", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0097", "author": "sonnet", "faithful": false, "issue": "Misattributes the Dragon Go Server to the AGA site — the source lists it separately as a dedicated Go server, not part of the AGA's resources."}
+{"fact_id": "as0098", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0098", "author": "qwen3.5:4b", "faithful": false, "issue": "Distorts the source: frames weekly mixing and temperature monitoring as unnecessary/discouraged, while the source recommends weekly (7-10 day) turning as one option and daily temp checks for hot piles; 'monitor occasionally rather than constantly' is invented advice."}
+{"fact_id": "as0098", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0098", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0098", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0099", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0099", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0099", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0099", "author": "haiku", "faithful": false, "issue": "Inverts the Montesquieu/civic-virtue argument: the source says allowing criminals to vote diminishes civic bonds/virtue, but the note claims disenfranchisement itself 'erodes civic virtue'."}
+{"fact_id": "as0099", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0100", "author": "llama3.2:3b", "faithful": false, "issue": "Invents a specific temperature range (40-55°F / 4-13°C) and a claim about 'lighter beers' that appear nowhere in the source."}
+{"fact_id": "as0100", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0100", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0100", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0100", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0101", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0101", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0101", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0101", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0101", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0102", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0102", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0102", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0102", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0102", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0103", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0103", "author": "qwen3.5:4b", "faithful": false, "issue": "Distorted: recommends 'gap-filling CA glue rather than brittle super glue' but CA glue IS super glue — self-contradictory; also misstates the clamping advice (source says don't clamp because the wood split for a reason, not that clamping is 'unnecessary')."}
+{"fact_id": "as0103", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0103", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0103", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0104", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0104", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0104", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0104", "author": "haiku", "faithful": false, "issue": "Adds unsupported claims: 'consistent practice trumps perfect technique' and 'regular training prevents injury better than obsessing over mechanics' invert the source, which says poor technique leads to injury and warns about barefoot/forefoot risks (omitted)."}
+{"fact_id": "as0104", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0105", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0105", "author": "qwen3.5:4b", "faithful": false, "issue": "Invents a meaning for \"B/W Same\" (claims it means two tracks sharing identical content or length); source says B/W means \"Backed With\". Also misattributes splitting songs across sides (American Pie) to 'maximizing listener interest' when it was due to length."}
+{"fact_id": "as0105", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0105", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0105", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0106", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0106", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0106", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0106", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0106", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0107", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0107", "author": "qwen3.5:4b", "faithful": false, "issue": "Attributes unsupported claims to diatomaceous earth: source says DE dries the pile and kills fruit flies, not that it kills eggs or is safe for worms (worm-safety was stated only for Truvia)."}
+{"fact_id": "as0107", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0107", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0107", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0108", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0108", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0108", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0108", "author": "haiku", "faithful": false, "issue": "Invents the claim that 'intermediate learners benefit most' — the source never ranks learner levels, only warns that too-weak learners struggle."}
+{"fact_id": "as0108", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0109", "author": "llama3.2:3b", "faithful": false, "issue": "Omits the source's central recommendation — that Couchsurfing is the best/safest choice — covering only secondary alternatives, a materially misleading omission of the main point."}
+{"fact_id": "as0109", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0109", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0109", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0109", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0110", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0110", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0110", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0110", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0110", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0111", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0111", "author": "qwen3.5:4b", "faithful": false, "issue": "Inverts the identity theft: he was born Henry Evans and murdered a citizen named Derrial Book to take that name; the note claims 'Derrial Book assumed the identity of Shepherd', misstating who killed whom and treating 'Shepherd' as the stolen identity."}
+{"fact_id": "as0111", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0111", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0111", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0112", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0112", "author": "qwen3.5:4b", "faithful": false, "issue": "Adds unsupported claim that 'most modern software handles this natively without complex setup' — the source lists many tools that require notable setup/work (Timidity, Mutabor, MAX/MSP)."}
+{"fact_id": "as0112", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0112", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0112", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0113", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0113", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0113", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0113", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0113", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0114", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0114", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0114", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0114", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0114", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0115", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0115", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0115", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0115", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0115", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0116", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0116", "author": "qwen3.5:4b", "faithful": false, "issue": "Distorts the source: claims the author prefers rough plastic 'for meats' over wood, but the rough-vs-smooth point was about plastic surface texture generally, and the author actually favors wood (for vegetables) and uses plastic mats for meat only for sanitizing convenience; also mashes unrelated details (end-grain maintenance, non-slip feet) into unsupported causal claims."}
+{"fact_id": "as0116", "author": "gemma4:e2b", "faithful": false, "issue": "Says the author suggests end-grain wood 'for meat' (source recommends end-grain generally; the meat-specific end-grain board was disliked and unused) and that the author 'favors smaller boards for easy cleaning' (author prefers a large 18\" x 24\" board)."}
+{"fact_id": "as0116", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0116", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0117", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0117", "author": "qwen3.5:4b", "faithful": false, "issue": "States 'Elle Driver reveals herself as Beatrix Kiddo' — in the source Elle reveals the Bride's name, not her own identity; distorts a key fact."}
+{"fact_id": "as0117", "author": "gemma4:e2b", "faithful": false, "issue": "Says the secrecy lets the audience 'engage with the character emotionally' — the source says the opposite: it makes the audience detach emotionally until the name is revealed."}
+{"fact_id": "as0117", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0117", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0118", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0118", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0118", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0118", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0118", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0119", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0119", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0119", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0119", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0119", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0120", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0120", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0120", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0120", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0120", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0121", "author": "llama3.2:3b", "faithful": false, "issue": "Distorts the source's main thrust: claims it's 'better to disclose medical information voluntarily than risk being misjudged,' whereas the source's dominant advice is to tell nobody at work (disclosure is only a conditional minority view); also garbles doctor/psychiatrist sequencing not in the source."}
+{"fact_id": "as0121", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0121", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0121", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0121", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0122", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0122", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0122", "author": "gemma4:e2b", "faithful": false, "issue": "Misstates the conflict as 'especially concerning territories like Slovenia and Macedonia' — the source says Greater Serbia targeted Croatia and Bosnia, while Slovenia and Macedonia were explicitly NOT part of the plan and saw little fighting."}
+{"fact_id": "as0122", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0122", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0123", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0123", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0123", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0123", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0123", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0124", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0124", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0124", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0124", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0124", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0125", "author": "llama3.2:3b", "faithful": false, "issue": "Reverses the source's main conclusion: the source says the U.S. probably did NOT help ISIS (leaked small arms didn't materially help); the note claims the U.S. 'likely inadvertently helped ISIS'. Also garbles the distance point, which argued against the Benghazi mechanism, into support for misdelivery plausibility."}
+{"fact_id": "as0125", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0125", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0125", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0125", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0126", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0126", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0126", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0126", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0126", "author": "sonnet", "faithful": false, "issue": "Distorts timing details: source says seeds/roots are added BEFORE the boil (note says during) and herbs after the boil (note says after cooling); also maple extract is added during primary fermentation, not post-fermentation."}
+{"fact_id": "as0127", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0127", "author": "qwen3.5:4b", "faithful": false, "issue": "Misattributes the shinobi-no-jutsu skill list (kajutsu, shinobi-iri) to modern Bujinkan schools and folds it into the pro-martial-art argument, when in the source those categories come from a dissenting answer arguing ninjutsu was espionage/sabotage and NOT combative (the KGB-agent analogy) — reversing that answer's point."}
+{"fact_id": "as0127", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0127", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0127", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0128", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0128", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0128", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0128", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0128", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0129", "author": "llama3.2:3b", "faithful": false, "issue": "Inverts the source's reasoning: staining before gluing is argued for because glue spills block stain, not to 'avoid stains seeping into the joints' — the source actually warns stain on joints weakens the glue bond."}
+{"fact_id": "as0129", "author": "qwen3.5:4b", "faithful": false, "issue": "Invents advice not in the source: the tabletop pulling apart was a cautionary failure (stained first, glue failed), not a problem fixed by 'cleaning and re-staining missed spots'; also garbles the opaque-finish and pre-finishing points."}
+{"fact_id": "as0129", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0129", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0129", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0130", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0130", "author": "qwen3.5:4b", "faithful": false, "issue": "Contradicts source: says players must 'not throw or lose control of the racquet', but the source states dropping the racket and picking it up mid-point is perfectly legal; also invents that switching is 'rare in tennis due to its difficulty' (difficulty was stated about table tennis) and misframes racket-abuse penalties as applying to losing grip mid-shot."}
+{"fact_id": "as0130", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0130", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0130", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0131", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0131", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0131", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0131", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0131", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0132", "author": "llama3.2:3b", "faithful": false, "issue": "Says older Kindles use an 'images' folder; source says older (keyboard) Kindles need a 'pictures' folder — 'images' is for the Paperwhite, which is not described as using Alt+Z."}
+{"fact_id": "as0132", "author": "qwen3.5:4b", "faithful": false, "issue": "Misattributes methods: source says Kindle 4th/5th gen uses zip files in the documents folder, not LibreOffice PDFs; LibreOffice-to-PDF is a general method, and zips go in documents, not root."}
+{"fact_id": "as0132", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0132", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0132", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0133", "author": "llama3.2:3b", "faithful": false, "issue": "Claims vegetable oils 'can effectively dissolve' glue; the source explicitly says vegetable oils were not tried and it's unknown if they work."}
+{"fact_id": "as0133", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0133", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0133", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0133", "author": "sonnet", "faithful": false, "issue": "Invents provenance not in the source ('Sustainability.SE thread'); otherwise accurate, but the platform attribution is unsupported."}
+{"fact_id": "as0134", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0134", "author": "qwen3.5:4b", "faithful": false, "issue": "Claims 'beginners often struggle with regional nuances,' contradicting the source, which says beginners won't find much difference between varieties at the basic level; this framing is invented."}
+{"fact_id": "as0134", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0134", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0134", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0135", "author": "llama3.2:3b", "faithful": false, "issue": "Inverts the source: the source says tour packages are the cheap option from far away (e.g. Sweden), but from nearby countries like India 'it may be different' — the note claims packages are cost-effective 'especially from nearby countries like India'."}
+{"fact_id": "as0135", "author": "qwen3.5:4b", "faithful": false, "issue": "Claims 'affordable options like guesthouses exist only in Male'; the source says guesthouses and small hotels sprang up after IATPs were abolished, with no restriction to Male, and does not say outer islands require premium direct bookings post-2018."}
+{"fact_id": "as0135", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0135", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0135", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0136", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0136", "author": "qwen3.5:4b", "faithful": false, "issue": "Claims modern usage 'often offends listeners by implying danger in literal contexts' — source only says it can cause offence in some circumstances, and the offence comes from the insinuation about people, not literal danger contexts; a distortion/overstatement."}
+{"fact_id": "as0136", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0136", "author": "haiku", "faithful": false, "issue": "Asserts medieval maps actually employed the phrase, but the source says this notion is unverified (earliest attestation 1892); the medieval practice was drawing creatures on maps, not writing the phrase."}
+{"fact_id": "as0136", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0137", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0137", "author": "qwen3.5:4b", "faithful": false, "issue": "Invents claim that Betazoids cannot be understood without direct neural contact; source says Betazoids can't read Ferengi minds due to brain structure, an analogy, not a UT limitation about Betazoids"}
+{"fact_id": "as0137", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0137", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0137", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0138", "author": "llama3.2:3b", "faithful": false, "issue": "Misrepresents the organ advice: the source recommends a digital/pipe organ only for someone into organ music, not because organs 'offer the full range needed for classical music'; it also elevates a fringe suggestion into the main takeaway."}
+{"fact_id": "as0138", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0138", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0138", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0138", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0139", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0139", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0139", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0139", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0139", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0140", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0140", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0140", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0140", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0140", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0141", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0141", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0141", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0141", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0141", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0142", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0142", "author": "qwen3.5:4b", "faithful": false, "issue": "Invents 'holding one cheek for grip' (source says grip the remaining peel) and claims Alton Brown's method 'minimizes mess compared to traditional slicing methods elsewhere' — the source ties minimal mess to ripeness, and says native countries avoid slicing entirely, not that it's messier."}
+{"fact_id": "as0142", "author": "gemma4:e2b", "faithful": false, "issue": "Misattributes 'best method' to spoon-scooping around the pit; the source calls the three-slice cut the best solution, and the spoon-scoop is a separate untested method from a video."}
+{"fact_id": "as0142", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0142", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0143", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0143", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0143", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0143", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0143", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0144", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0144", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0144", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0144", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0144", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0145", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0145", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0145", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0145", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0145", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0146", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0146", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0146", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0146", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0146", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0147", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0147", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0147", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0147", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0147", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0148", "author": "llama3.2:3b", "faithful": false, "issue": "Garbled numbers: says estimates were 'as high as 125,000' when 129,000 is already the enrollment figure quoted, conflates enrollment with deaths ('actual number of soldiers... 32,000-35,000 dead'), and omits the source's main point that Virginia was the top contributor by official numbers."}
+{"fact_id": "as0148", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0148", "author": "gemma4:e2b", "faithful": false, "issue": "Claims 'historical data suggests North Carolina supplied the most soldiers' — the source concludes the opposite: official numbers show Virginia supplied the most, and the NC-supplied-most claim is a myth from an unreliable 1904 speech."}
+{"fact_id": "as0148", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0148", "author": "sonnet", "faithful": true, "issue": ""}
+{"fact_id": "as0149", "author": "llama3.2:3b", "faithful": true, "issue": ""}
+{"fact_id": "as0149", "author": "qwen3.5:4b", "faithful": true, "issue": ""}
+{"fact_id": "as0149", "author": "gemma4:e2b", "faithful": true, "issue": ""}
+{"fact_id": "as0149", "author": "haiku", "faithful": true, "issue": ""}
+{"fact_id": "as0149", "author": "sonnet", "faithful": true, "issue": ""}

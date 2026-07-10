@@ -3296,3 +3296,1203 @@
 {"fact_id": "as0148", "author": "qwen2.5:14b", "model_id": "qwen2.5:14b", "condition": "ctrl", "text": "theodore f davidson speech 1904 north carolina confederacy troops count comparison virginia tennessee sources 1912 book east tennessee union confederate soldiers casualties josh howard estimate"}
 {"fact_id": "as0149", "author": "qwen2.5:14b", "model_id": "qwen2.5:14b", "condition": "free", "text": "how to prioritize buying power plants in a strategy game using the 1-2-3-4-5-6-6 method"}
 {"fact_id": "as0149", "author": "qwen2.5:14b", "model_id": "qwen2.5:14b", "condition": "ctrl", "text": "how to buy affordable dual fuel power plants in city building games without coal only options"}
+{"fact_id": "as0000", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Antarctica tourism access methods cruise expedition flight costs"}
+{"fact_id": "as0000", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "cheap ways visit Antarctica November discount Ushuaia"}
+{"fact_id": "as0000", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Antarctica cruises flights November 50% off Ushuaia"}
+{"fact_id": "as0000", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Antarctique comment aller voyage cruise novembre travail"}
+{"fact_id": "as0001", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "illness sickness medical diagnosis social role distinction"}
+{"fact_id": "as0001", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "what's the difference between ill and sick"}
+{"fact_id": "as0001", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "ill sick American British regional usage"}
+{"fact_id": "as0001", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "difference ill sick English usage"}
+{"fact_id": "as0002", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Foundation series reading order publication chronological spoilers quality"}
+{"fact_id": "as0002", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "which order should i read foundation books"}
+{"fact_id": "as0002", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "foundation reading order spoilers publication chronological"}
+{"fact_id": "as0002", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "ordre lecture foundation series publication chronologique"}
+{"fact_id": "as0003", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "violin fingerboard tapes ear training dependency removal"}
+{"fact_id": "as0003", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "when to remove violin fingerboard tapes training wheels dependency"}
+{"fact_id": "as0003", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "fingerboard tapes beginner exit strategy pitch discrimination"}
+{"fact_id": "as0003", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "tapes de violon débutants quand enlever dépendance oreille"}
+{"fact_id": "as0004", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Presta Schrader valve hernia rim adapter"}
+{"fact_id": "as0004", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "using presta tube schrader rim compatibility"}
+{"fact_id": "as0004", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "grommet valve presta schrader"}
+{"fact_id": "as0004", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "presta schrader trou adapter grommet"}
+{"fact_id": "as0005", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "pilot logbook entries personal flight experience PIC requirements FAA"}
+{"fact_id": "as0005", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "can you log passenger hours in your pilot logbook"}
+{"fact_id": "as0005", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "logbook passenger PIC time FAA regulations"}
+{"fact_id": "as0005", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "logger temps passager logbook pilot FAA"}
+{"fact_id": "as0006", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "incorporation costs benefits federal provincial expansion liability"}
+{"fact_id": "as0006", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "do i need to incorporate costs expansion provinces accounting"}
+{"fact_id": "as0006", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "incorporation costs federal vs provincial GST CPP"}
+{"fact_id": "as0006", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "s'incorporer coûts avantages taxes federal provincial comptable"}
+{"fact_id": "as0007", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "room temperature butter storage covered container food safety salted unsalted"}
+{"fact_id": "as0007", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "butter on counter covered dish how long stays fresh"}
+{"fact_id": "as0007", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "butter storage temperature container salted unsalted weeks protection"}
+{"fact_id": "as0007", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "beurre counter dish couvert conservation frais température"}
+{"fact_id": "as0008", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "brother death omitted spiritual meaning Old Testament Malick intentional"}
+{"fact_id": "as0008", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why doesn't Malick show brother death telegram suicide spiritual"}
+{"fact_id": "as0008", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Malick omits death biblical universal spiritual"}
+{"fact_id": "as0008", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Malick frère mort pas montré spirituel Ancien Testament"}
+{"fact_id": "as0009", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "ice axe length sizing height ankle mid-calf measurement guidelines"}
+{"fact_id": "as0009", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how long should my ice axe be what size do i need"}
+{"fact_id": "as0009", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "axe length 50 60 70cm short long self-arrest climbing"}
+{"fact_id": "as0009", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "quelle longueur ice axe choisir height ankle sizing"}
+{"fact_id": "as0010", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Team Fortress 2 sniper rifle charge requirements by enemy class headshot strategy"}
+{"fact_id": "as0010", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "when to charge sniper heavy scout medic tf2 tips"}
+{"fact_id": "as0010", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "sniper charge class distance overhealing positioning"}
+{"fact_id": "as0010", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "TF2 sniper charge heavy medic overhealed tactics"}
+{"fact_id": "as0011", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "ice salt water cooling heat dissipation principle"}
+{"fact_id": "as0011", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "fast way chill drinks ice salt trick"}
+{"fact_id": "as0011", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "ice salt water rapid beverage cooling"}
+{"fact_id": "as0011", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "refroidir drinks ice sel eau mélange"}
+{"fact_id": "as0012", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "volunteer work month year misrepresentation hiring consequences"}
+{"fact_id": "as0012", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "don't lie one day volunteer work resume dates"}
+{"fact_id": "as0012", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "volunteer one day month year lying resume"}
+{"fact_id": "as0012", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "volunteering mensonge une journée resume"}
+{"fact_id": "as0013", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Holy Roman Empire 1806 Francis II Peace Westphalia collapse decline"}
+{"fact_id": "as0013", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "holy roman empire 1806 napoleon independent german states"}
+{"fact_id": "as0013", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "HRE 1806 collapse Thirty Years War Westphalia"}
+{"fact_id": "as0013", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Empire romain germanique 1806 Francis Napoléon fin"}
+{"fact_id": "as0014", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Dominion kingdom selection storage iDominion app setup efficiency"}
+{"fact_id": "as0014", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "dominion quick setup organize cards faster"}
+{"fact_id": "as0014", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "dominion labor division boxes setup"}
+{"fact_id": "as0014", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "organiser dominion cartes app setup boîtes"}
+{"fact_id": "as0015", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "mango grafted rootstock Phoenix zone 9 frost protection watering management"}
+{"fact_id": "as0015", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "mango Phoenix grafted tree frost tips watering"}
+{"fact_id": "as0015", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "mango Phoenix graft frost water microclimate care"}
+{"fact_id": "as0015", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "mangue Phoenix greffe frost protection eau tropicale"}
+{"fact_id": "as0016", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "largest direct single-position election worldwide Brazil Indonesia eligible voters"}
+{"fact_id": "as0016", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "what's the biggest direct election ever most people voted one position"}
+{"fact_id": "as0016", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Brazil 2014 Indonesia 2019 largest direct election eligible voters"}
+{"fact_id": "as0016", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "plus grande élection directe monde Brazil Indonesia électeurs"}
+{"fact_id": "as0017", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "ale lager yeast fermentation temperature top bottom fermenting differences"}
+{"fact_id": "as0017", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "what's the difference between ale and lager yeast temperature fermentation"}
+{"fact_id": "as0017", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "ale lager yeast temp top bottom ferment"}
+{"fact_id": "as0017", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "ale lager levure température fermentation différence"}
+{"fact_id": "as0018", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "boxing glove maintenance moisture control mold prevention drying"}
+{"fact_id": "as0018", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to keep boxing gloves from getting moldy and smelly"}
+{"fact_id": "as0018", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "boxing glove care drying absorbent"}
+{"fact_id": "as0018", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "gants de boxe comment sécher frais"}
+{"fact_id": "as0019", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "samsara no beginning craving ignorance Nibbana Buddhist suffering"}
+{"fact_id": "as0019", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "samsara infinite cycle craving greed nirvana buddhism"}
+{"fact_id": "as0019", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "samsara unknowable craving Nibbana fuel"}
+{"fact_id": "as0019", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "samsara pas commencement craving nirvana bouddhisme"}
+{"fact_id": "as0020", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "bandsaw blade fatigue breakage resharpening repair reuse economics"}
+{"fact_id": "as0020", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why do bandsaw blades break resharpen reweld cheap"}
+{"fact_id": "as0020", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "blade fatigue tension stress cracks recycled alternative tools"}
+{"fact_id": "as0020", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "lames bandsaw cassées fatigue resharpening reweld recycler"}
+{"fact_id": "as0021", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "offside rule active participation second defender football"}
+{"fact_id": "as0021", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how does offside work soccer exceptions"}
+{"fact_id": "as0021", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "offside position ball defender moment pass"}
+{"fact_id": "as0021", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "offside soccer règle deuxième défenseur"}
+{"fact_id": "as0022", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "genre classification music patterns"}
+{"fact_id": "as0022", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to find out what genre a song is"}
+{"fact_id": "as0022", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "genre patterns tempo rhythm"}
+{"fact_id": "as0022", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "genre patterns toune Spotify"}
+{"fact_id": "as0023", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "converting website HTML to ebook calibre MOBI EPUB format"}
+{"fact_id": "as0023", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to turn website into kindle ebook easily"}
+{"fact_id": "as0023", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "calibre website ebook conversion wget httrack"}
+{"fact_id": "as0023", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "site web ebook calibre convertir kindle"}
+{"fact_id": "as0024", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "building materials reuse markets reclaimed organizations"}
+{"fact_id": "as0024", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "free ways to reuse old building materials"}
+{"fact_id": "as0024", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "drywall carpet wood pallets reuse DIY"}
+{"fact_id": "as0024", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "matériaux récupérés réutiliser bâtiment gratuit"}
+{"fact_id": "as0025", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "language exchange partners FORCE Cycle preparation native speakers"}
+{"fact_id": "as0025", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "tandem partners discord speaking fluency practice"}
+{"fact_id": "as0025", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "FORCE Cycle solo practice native speakers"}
+{"fact_id": "as0025", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "tandem gens discord anglais FORCE Cycle"}
+{"fact_id": "as0026", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Bharat Mata Vedic goddess nationalism Bankim Chandra Tagore temples history"}
+{"fact_id": "as0026", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "Bharat Mata meaning independence movement Vande Mataram India mother goddess"}
+{"fact_id": "as0026", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Bharat Mata 1873 1905 temples Benaras monuments"}
+{"fact_id": "as0026", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Bharat Mata déesse-mère Inde nationalisme temples indépendance"}
+{"fact_id": "as0027", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Tennyson Light Brigade glorifies soldiers while criticizing military command blunder"}
+{"fact_id": "as0027", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "does Charge of Light Brigade glorify soldiers or glorify war"}
+{"fact_id": "as0027", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Light Brigade soldier honor commander blunder futility"}
+{"fact_id": "as0027", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Tennyson poème glorify soldats nobles leaders messed up"}
+{"fact_id": "as0028", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "international SIM card cost-effectiveness analysis roaming"}
+{"fact_id": "as0028", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to avoid expensive roaming when traveling abroad"}
+{"fact_id": "as0028", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "local SIM versus roaming prices travel"}
+{"fact_id": "as0028", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "SIM locale moins cher roaming voyage international"}
+{"fact_id": "as0029", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "time flies arrow fruit flies banana structural ambiguity parsing"}
+{"fact_id": "as0029", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "time flies fruit flies banana pun joke idiom"}
+{"fact_id": "as0029", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "time flies fruit flies parsing ambiguity idiom"}
+{"fact_id": "as0029", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "fruit flies banana time flies joke ambiguity"}
+{"fact_id": "as0030", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "babylon 5 straczynski theatrical film budget"}
+{"fact_id": "as0030", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "jms babylon 5 big budget movie"}
+{"fact_id": "as0030", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "babylon 5 jms big-budget film"}
+{"fact_id": "as0030", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "babylon 5 jms gros budget film"}
+{"fact_id": "as0031", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "1-3-5-2-4 piano finger pattern relaxation technique"}
+{"fact_id": "as0031", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "1-3-5-2-4 piano exercise weak hand"}
+{"fact_id": "as0031", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "1-3-5-2-4 piano pattern isolation drills"}
+{"fact_id": "as0031", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "piano 1-3-5-2-4 main faible relaxation"}
+{"fact_id": "as0032", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "padded cycling shorts benefits protection moisture-wicking chafing"}
+{"fact_id": "as0032", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why bike shorts padding comfortable sweat"}
+{"fact_id": "as0032", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "bike shorts padded protection compression wicking"}
+{"fact_id": "as0032", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "bike shorts liners padding comfort alternative"}
+{"fact_id": "as0033", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "runway selection wind direction non-mathematical visual methods"}
+{"fact_id": "as0033", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to pick runway without math quick ways pilots"}
+{"fact_id": "as0033", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "runway heading bug compass wind sock observation methods"}
+{"fact_id": "as0033", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "choisir runway sans math heading bug wind sock"}
+{"fact_id": "as0034", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Canadian employment income tax return mandatory filing requirement RRSP contribution room tax credits"}
+{"fact_id": "as0034", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "do you have to file taxes in canada if your employer already takes them out"}
+{"fact_id": "as0034", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Canada tax filing requirement employment income mandatory penalties"}
+{"fact_id": "as0034", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "obligation filer tax return Canada revenu emploi refund penalties CRA"}
+{"fact_id": "as0035", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "knife skills pedagogy video instruction learning"}
+{"fact_id": "as0035", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "best way to learn knife skills youtube"}
+{"fact_id": "as0035", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "knife skills video tutorials rouxbe chowhound"}
+{"fact_id": "as0035", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "apprendre knife skills vidéos meilleur livres culinary"}
+{"fact_id": "as0036", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Matrix trilogy narrative inconsistencies plot holes analysis"}
+{"fact_id": "as0036", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why matrix plot holes cypher neo keanu reeves"}
+{"fact_id": "as0036", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "matrix trilogy holes cypher neo incarnation unplanned"}
+{"fact_id": "as0036", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "matrix plot holes pourquoi neo cypher trilogie"}
+{"fact_id": "as0037", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "external frame backpack advantages internal frame comfort weight distribution technical terrain"}
+{"fact_id": "as0037", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "best backpack external or internal which one should i get"}
+{"fact_id": "as0037", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "external vs internal backpack ventilation weight distribution comparison"}
+{"fact_id": "as0037", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "pack externe pis internal frame lequel choisir meilleur"}
+{"fact_id": "as0038", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "mousepad surface friction consistency performance characteristics"}
+{"fact_id": "as0038", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "smooth vs rough gaming mousepad which is better"}
+{"fact_id": "as0038", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "mousepad friction smooth textured precision comparison"}
+{"fact_id": "as0038", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "mousepad friction lisses texturées gamers préférence"}
+{"fact_id": "as0039", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "blind cleaning techniques vacuum degreaser immersion method"}
+{"fact_id": "as0039", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to clean dirty blinds vacuum bathtub shower"}
+{"fact_id": "as0039", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "blinds: vacuum, soak, shower; remove plastic"}
+{"fact_id": "as0039", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "nettoyer stores vacuum baignoire dégreaser douche"}
+{"fact_id": "as0040", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "imitating writing style through pattern analysis iterative feedback"}
+{"fact_id": "as0040", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to match someone's writing style in emails"}
+{"fact_id": "as0040", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "writing patterns templates draft feedback iterate"}
+{"fact_id": "as0040", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "matcher la voix writing style patterns emails"}
+{"fact_id": "as0041", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Diamond geographic advantages Old World agriculture domesticable animals east-west trade routes peninsula development"}
+{"fact_id": "as0041", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why Old World more advanced geography crops animals smallpox decimated Americas civilizations"}
+{"fact_id": "as0041", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "geography peninsula trade sedentary specialization technology smallpox Americas population"}
+{"fact_id": "as0041", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Diamond Ancien Monde avantages géographiques civilisations Amériques smallpox population"}
+{"fact_id": "as0042", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Italy Diplomacy strategy Trieste"}
+{"fact_id": "as0042", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "italy diplomacy austria backstab"}
+{"fact_id": "as0042", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "italy diplomacy trieste"}
+{"fact_id": "as0042", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "diplomacy italy trieste"}
+{"fact_id": "as0043", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "raised bed soil composition 50/50 topsoil garden compost ratio"}
+{"fact_id": "as0043", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how often should you top up raised bed soil"}
+{"fact_id": "as0043", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "raised bed organic matter drainage percentage regional"}
+{"fact_id": "as0043", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "lits surélevés mélange terreau compost topping up annuel"}
+{"fact_id": "as0044", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "27th Amendment Congress salary increases indirect enrichment methods"}
+{"fact_id": "as0044", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "Congress 27th Amendment why they don't raise their own pay sneaky ways"}
+{"fact_id": "as0044", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "27th Amendment Congress lobbying insider trading indirect enrichment"}
+{"fact_id": "as0044", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Amendment 27 Congress back-door enrichment lobbying exemptions"}
+{"fact_id": "as0045", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "yeast fermentation ABV limits fractional freezing concentration"}
+{"fact_id": "as0045", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how high does yeast ferment alcohol naturally"}
+{"fact_id": "as0045", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "yeast ABV freeze distillation extreme beer"}
+{"fact_id": "as0045", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "levure fermentation alcool fractional freezing bière"}
+{"fact_id": "as0046", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "X-stance martial arts advantages reach transitional patterns"}
+{"fact_id": "as0046", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "x stance reach and faster kicks how it works"}
+{"fact_id": "as0046", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "x-stance reach mobility throws crossed feet"}
+{"fact_id": "as0046", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "x-stance avantages reach side kicks taekwondo transitions"}
+{"fact_id": "as0047", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Buddhist statue veneration as symbolic tool representing teacher and Buddha-nature rather than object of worship or idolatry"}
+{"fact_id": "as0047", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why Buddhists don't actually worship statues but use them as practice reminders"}
+{"fact_id": "as0047", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Buddha statue symbol practice not worship idolatry"}
+{"fact_id": "as0047", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "statues bouddhistes symboles pas adoration pourquoi Buddha rejeté"}
+{"fact_id": "as0048", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "green wood bowl drying controlled moisture preventing cracking"}
+{"fact_id": "as0048", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "green bowl crack paper bag shavings slow dry"}
+{"fact_id": "as0048", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "rough turn 1/10th green wood bowl dry storage"}
+{"fact_id": "as0048", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "bol bois vert paper bag thickness moisture weeks"}
+{"fact_id": "as0049", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "foul ball rule pitcher batter equilibrium balance"}
+{"fact_id": "as0049", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why can you keep fouling in baseball"}
+{"fact_id": "as0049", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "foul ball two strikes rule"}
+{"fact_id": "as0049", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "King Kelly foul bunting baseball règle"}
+{"fact_id": "as0050", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "hip-hop cultural movement four elements rap DJing B-boying graffiti"}
+{"fact_id": "as0050", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "what's the real difference between rap and hip hop"}
+{"fact_id": "as0050", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "hip-hop four elements DJing B-boying graffiti breakdown"}
+{"fact_id": "as0050", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "hip-hop culture rap c'est quoi la différence"}
+{"fact_id": "as0051", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "DOCX conversion methods Calibre Kindle email Whispersync"}
+{"fact_id": "as0051", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "convert docx file to kindle email trick subject line"}
+{"fact_id": "as0051", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "DOCX Calibre Kindle email convert AZW3"}
+{"fact_id": "as0051", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "convertir docx Calibre Kindle email subject"}
+{"fact_id": "as0052", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "thermoplastic melting home recycling health hazards ventilation"}
+{"fact_id": "as0052", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "is it safe to melt plastic at home"}
+{"fact_id": "as0052", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "plastic 350F thermoplastic toxic fumes"}
+{"fact_id": "as0052", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "recycler plastique chez soi fondre dangereux"}
+{"fact_id": "as0053", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "esperanto conversation practice platforms communities"}
+{"fact_id": "as0053", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "where to practice esperanto speaking online"}
+{"fact_id": "as0053", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "esperanto discord telegram tutoring voice"}
+{"fact_id": "as0053", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "pratiquer esperanto parler en ligne"}
+{"fact_id": "as0054", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "saffron fire Agni Hinduism renunciation purity spiritual enlightenment"}
+{"fact_id": "as0054", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why do monks wear saffron color meaning spiritual renunciation"}
+{"fact_id": "as0054", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "saffron Agni fire Vedic purity sacrifice holiest"}
+{"fact_id": "as0054", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "saffron feu hindouisme renoncement moines robes temples couleur"}
+{"fact_id": "as0055", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "paperback book protection cuboid shape transport"}
+{"fact_id": "as0055", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "stop books bending in backpack"}
+{"fact_id": "as0055", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "book geometry pressure stacking"}
+{"fact_id": "as0055", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "protéger livres flexion compartment"}
+{"fact_id": "as0056", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "private car services versus taxis safety high-risk travel destinations"}
+{"fact_id": "as0056", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "should i use taxi or private car in Lima Peru"}
+{"fact_id": "as0056", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "taxi versus private car cost safety comparison"}
+{"fact_id": "as0056", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "taxis risqués Lima services privés prix fixe"}
+{"fact_id": "as0057", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "English feminine occupational word formation rules and patterns"}
+{"fact_id": "as0057", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to make job words feminine in English"}
+{"fact_id": "as0057", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "feminine occupational words english -ress -trix rules"}
+{"fact_id": "as0057", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "formes féminines mots occupationnels anglais gender-neutral"}
+{"fact_id": "as0058", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Obi-wan Anakin metaphorical death deception Jedi motivation"}
+{"fact_id": "as0058", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why did Obi-wan lie to Luke about Anakin Vader"}
+{"fact_id": "as0058", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Obi-wan lie Anakin Vader deception protect Luke"}
+{"fact_id": "as0058", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Obi-wan a menti Anakin Vader protection Luke"}
+{"fact_id": "as0059", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "book spine softening techniques music scores binding preservation"}
+{"fact_id": "as0059", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to make book stay open without breaking spine"}
+{"fact_id": "as0059", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "spiral binding sheet music copy center cost"}
+{"fact_id": "as0059", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "reliure musique partitions pages qui restent ouvertes"}
+{"fact_id": "as0060", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "road MTB pedal weight efficiency durability shoe stiffness"}
+{"fact_id": "as0060", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why road pedals light MTB pedals durable mud cleats"}
+{"fact_id": "as0060", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "road vs MTB pedal weight durability clip system"}
+{"fact_id": "as0060", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "pédales route légères MTB solides terrain mud trails"}
+{"fact_id": "as0061", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "seaplane landing regulations jurisdiction FAA water local authority"}
+{"fact_id": "as0061", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "where can I actually land my seaplane rules by state"}
+{"fact_id": "as0061", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "seaplane landing jurisdiction state water restrictions"}
+{"fact_id": "as0061", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "ou c'est legal atterrir seaplane eau reglements"}
+{"fact_id": "as0062", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "lump sum versus dollar cost averaging long-term historical performance"}
+{"fact_id": "as0062", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "does dca work or lose money inflation gains"}
+{"fact_id": "as0062", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "DCA lump-sum performance comparison statistics"}
+{"fact_id": "as0062", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "stratégie investissement DCA risque croissance"}
+{"fact_id": "as0063", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "grill food sticking prevention heat searing oil seasoning maintenance"}
+{"fact_id": "as0063", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to prevent food from sticking to grill hot oil tips"}
+{"fact_id": "as0063", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "hot grill oil sear sticking prevention"}
+{"fact_id": "as0063", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "comment empêcher viande coller grill chaud huile"}
+{"fact_id": "as0064", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Pulp Fiction briefcase unrevealed Avery diamonds orange lightbulb supernatural"}
+{"fact_id": "as0064", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "Pulp Fiction briefcase orange light Avery mistake mysterious"}
+{"fact_id": "as0064", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "briefcase mystery orange lightbulb Avery subtlety regret"}
+{"fact_id": "as0064", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Pulp Fiction briefcase mystère orange Avery boring"}
+{"fact_id": "as0065", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "backpack fit torso hip selection materials construction"}
+{"fact_id": "as0065", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "best backpack fit try 11L 30L day hike features"}
+{"fact_id": "as0065", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "backpack fit size materials brands essentials"}
+{"fact_id": "as0065", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "backpack magasin fit essayer hip pockets qualité"}
+{"fact_id": "as0066", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Steam multiple drive installation methods library folders"}
+{"fact_id": "as0066", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to install steam games on different drives"}
+{"fact_id": "as0066", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "steam symlink mklink multi-library folders"}
+{"fact_id": "as0066", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "steam jeux plusieurs disques installation"}
+{"fact_id": "as0067", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "large container sink faucet DIY filling solutions"}
+{"fact_id": "as0067", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "container too big for sink how to fill"}
+{"fact_id": "as0067", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "oversized container faucet filling workarounds"}
+{"fact_id": "as0067", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "chaudron too big faucet water filling tips"}
+{"fact_id": "as0068", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "workplace vehicle damage documentation escalation manager HR procedures"}
+{"fact_id": "as0068", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "pranks messing with car at work tell boss what to do"}
+{"fact_id": "as0068", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "document car damage manager police escalate workplace"}
+{"fact_id": "as0068", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "boss car damage workplace bullying francais escalate"}
+{"fact_id": "as0069", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "ancient intercontinental trade evidence cloves obsidian archaeology"}
+{"fact_id": "as0069", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how far back does intercontinental trade go ancient civilizations"}
+{"fact_id": "as0069", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "ancient trade obsidian cloves evidence pottery Bronze Age"}
+{"fact_id": "as0069", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "intercontinentale trade obsidienne clove ancienne civilisations"}
+{"fact_id": "as0070", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Seafarers island strategy bonus points ships wood sheep catapult endgame"}
+{"fact_id": "as0070", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "save island settlement endgame combo dev cards longest road victory points jump"}
+{"fact_id": "as0070", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Seafarers islands catapult ships wood sheep late-game permanent bonus"}
+{"fact_id": "as0070", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "îles settlement endgame Seafarers combo dev cards victory points permanent"}
+{"fact_id": "as0071", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "basil reproductive maturity pinching vegetative phase"}
+{"fact_id": "as0071", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "basil keeps going if you pinch off flowers"}
+{"fact_id": "as0071", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "basil pinch flowers calcium magnesium drainage"}
+{"fact_id": "as0071", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "basil pincher fleurs calcium grow drainage"}
+{"fact_id": "as0072", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "labor necessity unpleasant work social construction technological change respect community"}
+{"fact_id": "as0072", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why people do shitty jobs if respected part of community"}
+{"fact_id": "as0072", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "socially constructed necessity unpleasantness pressure system allocation"}
+{"fact_id": "as0072", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "travail nécessaire désagréable social respect appartenance communauté"}
+{"fact_id": "as0073", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "beer oxidation deterioration storage temperature shelf life"}
+{"fact_id": "as0073", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how long does beer last taste bad oxidation"}
+{"fact_id": "as0073", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "beer staling oxidation storage hoppy dark"}
+{"fact_id": "as0073", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "bière oxidation conservation fridge durée alcool"}
+{"fact_id": "as0074", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "gi laundry oxi-clean baking soda vinegar stain removal effective"}
+{"fact_id": "as0074", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to wash judo gi stains cheap oxi-clean"}
+{"fact_id": "as0074", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "gi oxi-clean baking soda cheap no bleach"}
+{"fact_id": "as0074", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "laver gi oxi-clean pas cher stains"}
+{"fact_id": "as0075", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Buddhist karma depends on mental state and intention of giver not action magnitude"}
+{"fact_id": "as0075", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "does small gift with strong intention create more karma than big gift weak intention"}
+{"fact_id": "as0075", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "karma mental state volition intention recipient amplification effect"}
+{"fact_id": "as0075", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "karma depend pas de l'action mental state intention franglais"}
+{"fact_id": "as0076", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "belt sander orbital comparison coarse grit finishing applications"}
+{"fact_id": "as0076", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "belt sander or orbital sander which one to use when"}
+{"fact_id": "as0076", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "belt orbital sander material removal finishing uses"}
+{"fact_id": "as0076", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "belt sander orbital enlever matériel finition contrôle"}
+{"fact_id": "as0077", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "cricket fielding captain opening bowling end selection bowler preference"}
+{"fact_id": "as0077", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "which end does bowling start from cricket bowler picks"}
+{"fact_id": "as0077", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "bowling end selection captain bowler wind pitch preference"}
+{"fact_id": "as0077", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "cricket bout de départ capitaine lanceurs préférence vent pitch"}
+{"fact_id": "as0078", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "variable speed hidden tracks Lazaretto vinyl encoding"}
+{"fact_id": "as0078", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "Jack White Lazaretto secret tracks center label"}
+{"fact_id": "as0078", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Lazaretto hidden vinyl speeds grooves label"}
+{"fact_id": "as0078", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Jack White Lazaretto tracks cachés vitesses vinyl"}
+{"fact_id": "as0079", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "OCR workflow tools Tesseract ABBYY Calibre"}
+{"fact_id": "as0079", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "OCR proofread Scan Tailor Calibre EPUB"}
+{"fact_id": "as0079", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "OCR pipeline Tesseract Scan Tailor"}
+{"fact_id": "as0079", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "OCR Tesseract Calibre correction"}
+{"fact_id": "as0080", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "integrated deer deterrence botanical resistant plants fencing strategies"}
+{"fact_id": "as0080", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "what actually works to keep deer away from garden reliably"}
+{"fact_id": "as0080", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "deer fence bone sauce electric methods effective"}
+{"fact_id": "as0080", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "comment garder cerfs loin du jardin clôture méthodes"}
+{"fact_id": "as0081", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "auxiliary languages international communication lingua franca"}
+{"fact_id": "as0081", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "what languages to learn for traveling besides English"}
+{"fact_id": "as0081", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "lingua francas Russian French Mandarin"}
+{"fact_id": "as0081", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "langues auxiliaires communication internationale"}
+{"fact_id": "as0082", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "spiritual knowledge purifies karma Bhagavad Gita exception bhagavata forgiveness"}
+{"fact_id": "as0082", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "can spiritual knowledge burn away all karma except bhagavata"}
+{"fact_id": "as0082", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "karma gita bhagavata sin types deliberate atonement"}
+{"fact_id": "as0082", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "hindouisme karma connaissance spirituelle bhagavata pardon irdonnable"}
+{"fact_id": "as0083", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "New Zealand Lord of the Rings filming locations hiking tours South Island Weta Studios"}
+{"fact_id": "as0083", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "best lotr spots nz hobbiton tongariro routeburn track free"}
+{"fact_id": "as0083", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "LOTR NZ South Island hiking Mordor"}
+{"fact_id": "as0083", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "rando LOTR Nouvelle-Zélande hobbiton tongariro scenic"}
+{"fact_id": "as0084", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "nope linguistic features informal variant one-word response"}
+{"fact_id": "as0084", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "nope vs no casual difference when to use"}
+{"fact_id": "as0084", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "nope informal dismissive Y/N only phonological"}
+{"fact_id": "as0084", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "nope c'est casual ou formel français"}
+{"fact_id": "as0085", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Soong androids Data Lore B-4 Juliana canonical total count"}
+{"fact_id": "as0085", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how many androids soong build data lore"}
+{"fact_id": "as0085", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Soong android 4 to 8 prototypes"}
+{"fact_id": "as0085", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Soong androïdes Data Lore combien total"}
+{"fact_id": "as0086", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "ear training software and music theory applications platforms"}
+{"fact_id": "as0086", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "fun games and apps to train your ear music"}
+{"fact_id": "as0086", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "ear training tools list"}
+{"fact_id": "as0086", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "entraînement auditif jeux apps musique"}
+{"fact_id": "as0087", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "bicycle maintenance schedule daily weekly monthly annual checks"}
+{"fact_id": "as0087", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "bike maintenance routine how often check tire pressure"}
+{"fact_id": "as0087", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "bike maintenance checklist schedule frequency"}
+{"fact_id": "as0087", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "entretien vélo maintenance schedule frequent lubrication"}
+{"fact_id": "as0088", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Class F airspace ICAO regulated hybrid jurisdictions"}
+{"fact_id": "as0088", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "Class F airspace why doesn't US have advisory"}
+{"fact_id": "as0088", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Class F UK Germany IFR uncontrolled"}
+{"fact_id": "as0088", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Class F airspace franglais advisory ATC"}
+{"fact_id": "as0089", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "bulk purchasing psychology abundant inventory overconsumption opportunity costs convenience trade-off"}
+{"fact_id": "as0089", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why do I use more stuff when I buy it in bulk psychology of having extras"}
+{"fact_id": "as0089", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "bulk buying pros cons inventory storage economic order quantity safety stock deflation spoilage"}
+{"fact_id": "as0089", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "acheter en bulk effet psychologique sur-consommation coûts entreposage argent stock"}
+{"fact_id": "as0090", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "specialty salt hand-harvested seawater minerals finishing"}
+{"fact_id": "as0090", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "fancy salt hand-pick sun minerals finishing dishes texture"}
+{"fact_id": "as0090", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "hand-harvested sun-evaporated minerals finishing salt crystals"}
+{"fact_id": "as0090", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "sel spéciale récolte main minéraux cher finishing"}
+{"fact_id": "as0091", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Back to the Future original script Marty newspaper parents intentionally removed Calvin Klein resemblance memory unreliable timeline"}
+{"fact_id": "as0091", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why didnt marty's parents recognize him back to the future newspaper scene original script removed"}
+{"fact_id": "as0091", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "BTTF newspaper photo script memory 30 years timeline irrelevant"}
+{"fact_id": "as0091", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "BTTF script original marty journal parents calvin ressemblance memoire 30 ans"}
+{"fact_id": "as0092", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "poison ivy treatment urushiol prevention cortisone"}
+{"fact_id": "as0092", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to treat poison ivy dish soap benadryl zanfel"}
+{"fact_id": "as0092", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "poison ivy avoidance soap prednisone"}
+{"fact_id": "as0092", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "poison ivy traitement soap doctor prednisone"}
+{"fact_id": "as0093", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "camping retaliation-resistant tactical occupation holding objective distinction"}
+{"fact_id": "as0093", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "camping safe spot respawn holding position difference casual"}
+{"fact_id": "as0093", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "camping passive safe zone holding active disadvantage defensive"}
+{"fact_id": "as0093", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "camping quebec franglais rester spot objectif holding desavantage"}
+{"fact_id": "as0094", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "laptop screen hinge broken household remedies"}
+{"fact_id": "as0094", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to fix broken laptop hinge easy"}
+{"fact_id": "as0094", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "broken laptop hinge duct tape fixes"}
+{"fact_id": "as0094", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "laptop screen cassée hinge DIY fix"}
+{"fact_id": "as0095", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "workplace team video management loyalty expectations consequences"}
+{"fact_id": "as0095", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "should I participate in work team video"}
+{"fact_id": "as0095", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "team video refusal dysfunction behind scenes alternative"}
+{"fact_id": "as0095", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "vidéo travail participation team player refuser"}
+{"fact_id": "as0096", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Vimy Ridge military innovations communications logistics breakthrough"}
+{"fact_id": "as0096", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "vimy ridge why tactics worked and failed supply"}
+{"fact_id": "as0096", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Vimy Ridge innovations 10k 30k bite and hold artillery"}
+{"fact_id": "as0096", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Vimy Ridge stratégie communications tanks radios late war"}
+{"fact_id": "as0097", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Go learning American Go Association board progression strategy"}
+{"fact_id": "as0097", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to get good at Go board game"}
+{"fact_id": "as0097", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Go learning 5x5 boards progression strategy"}
+{"fact_id": "as0097", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "apprendre Go progression boards petits"}
+{"fact_id": "as0098", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "compost turning optional accelerates decomposition 6-12 weeks"}
+{"fact_id": "as0098", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "don't gotta turn compost way faster wrung-out sponge"}
+{"fact_id": "as0098", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "compost hot piles optional sponge-moist brown-green ratio"}
+{"fact_id": "as0098", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "compost pas besoin tourner quebec hot piles weeks"}
+{"fact_id": "as0099", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "felony disenfranchisement justifications 14th Amendment Section 2 republican origin statistics"}
+{"fact_id": "as0099", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why felons can't vote and how it's rigged"}
+{"fact_id": "as0099", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "disenfranchisement 3 reasons Montesquieu civic virtue"}
+{"fact_id": "as0099", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "disenfranchisement felons raisons notes"}
+{"fact_id": "as0100", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "beer storage temperature preservation shelf life"}
+{"fact_id": "as0100", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why keep beer cold and dark"}
+{"fact_id": "as0100", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "beer storage temperature sensitive live yeast"}
+{"fact_id": "as0100", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "bière stockage froid température hops préservation"}
+{"fact_id": "as0101", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "epistaxis anterior compression nasal management"}
+{"fact_id": "as0101", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to stop nosebleed fast pinch 10 minutes lean forward"}
+{"fact_id": "as0101", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "nosebleed pinch 10 min forward tilt protocol"}
+{"fact_id": "as0101", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "saignement nez pincer 10 minutes lean forward pas back"}
+{"fact_id": "as0102", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Southeast Asian Buddhist spirits syncretism nats preta karmic punishment"}
+{"fact_id": "as0102", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "Buddhism spirits ghosts preta hungry ghost Thailand nats karma"}
+{"fact_id": "as0102", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Buddhist spirits nats phǐ preta cosmology Mara karmic deprivation"}
+{"fact_id": "as0102", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "bouddhisme syncretisme esprits preta fantôme karma asie du sud-est"}
+{"fact_id": "as0103", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "epoxy bowl crack repair standard practice food-safe finishes"}
+{"fact_id": "as0103", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how do i fix cracked wooden bowl with epoxy"}
+{"fact_id": "as0103", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "bowl crack epoxy butterfly inlay avoid CA glue"}
+{"fact_id": "as0103", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "réparer bowl fissuré epoxy huile wax food-safe"}
+{"fact_id": "as0104", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "running technique center gravity alignment minimalist shoes coaching"}
+{"fact_id": "as0104", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to fix running form without going barefoot need coach"}
+{"fact_id": "as0104", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "running form forefeet landing coaching professional"}
+{"fact_id": "as0104", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "technique course running form coach professionnel"}
+{"fact_id": "as0105", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "45 RPM vinyl singles A-side B-side alternate exclusive tracks"}
+{"fact_id": "as0105", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why do singles have B-sides and what was on them"}
+{"fact_id": "as0105", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "A-side B-side 45 RPM vinyl singles rare"}
+{"fact_id": "as0105", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "face A face B vinyl singles chanson exclusive"}
+{"fact_id": "as0106", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Markdown ebook authoring EPUB conversion"}
+{"fact_id": "as0106", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "can i use markdown for ebooks"}
+{"fact_id": "as0106", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "markdown EPUB ebook conversion tools"}
+{"fact_id": "as0106", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "markdown ebooks pandoc"}
+{"fact_id": "as0107", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "compost bin fruit fly control methods newspaper moisture traps"}
+{"fact_id": "as0107", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to get rid of fruit flies in compost quickly"}
+{"fact_id": "as0107", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "fruit fly compost traps newspaper drying"}
+{"fact_id": "as0107", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "compost mouches à fruits remède journal sec"}
+{"fact_id": "as0108", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "language immersion film authentic speech contextual vocabulary acquisition"}
+{"fact_id": "as0108", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "do movies really help you learn a language faster"}
+{"fact_id": "as0108", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "film immersion level-appropriate contextual vocabulary retention"}
+{"fact_id": "as0108", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "regarder films apprendre langue contexte naturel prononciation"}
+{"fact_id": "as0109", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "budget travel accommodation platforms CouchSurfing validation safety WWOOF house-sitting"}
+{"fact_id": "as0109", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "free places to sleep backpacking couchsurfing hostels WWOOF work"}
+{"fact_id": "as0109", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "accommodation options list CouchSurfing WWOOF house-sitting exchange"}
+{"fact_id": "as0109", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "logement gratuit voyageur backpacker CouchSurfing WWOOF house-sitting"}
+{"fact_id": "as0110", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "female friend natural pronouns girl friend girlfriend orthography"}
+{"fact_id": "as0110", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "girl friend two words platonic girlfriend dating"}
+{"fact_id": "as0110", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "girl friend versus girlfriend compound terms school-friend"}
+{"fact_id": "as0110", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "amie girl friend deux mots franglais amoureuse"}
+{"fact_id": "as0111", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Independence operative covert sabotage catastrophic defeat retired commander Serenity"}
+{"fact_id": "as0111", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "shepherd book infiltrated alliance spy guy found religion monastery"}
+{"fact_id": "as0111", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Evans spy alliance defeat abbey serenity commander"}
+{"fact_id": "as0111", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Evans Derrial Book infiltré l'Alliance abbey Serenity spy"}
+{"fact_id": "as0112", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "music software alternative temperaments MIDI tuning systems"}
+{"fact_id": "as0112", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "best music software for alternate tunings"}
+{"fact_id": "as0112", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "temperament software Logic Pro Pianoteq alternatives"}
+{"fact_id": "as0112", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "temperament tuning software MIDI custom"}
+{"fact_id": "as0113", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "bicycle chain lubrication maintenance frequency and proper application technique"}
+{"fact_id": "as0113", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how often should i lube my bike chain without overdoing it"}
+{"fact_id": "as0113", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "chain lube frequency and application schedule"}
+{"fact_id": "as0113", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "quand et comment lubrifier la chaîne de vélo"}
+{"fact_id": "as0114", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "standard traffic pattern uncontrolled airports FAR 91.126 not required"}
+{"fact_id": "as0114", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "straight in approach untowered airport why standard pattern safer"}
+{"fact_id": "as0114", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "untowered airport pattern requirement radios collision avoidance"}
+{"fact_id": "as0114", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "pattern standard aéroport sans tour recommandé obligatoire"}
+{"fact_id": "as0115", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "credit card elimination emergency fund strategy"}
+{"fact_id": "as0115", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "do I really need credit cards"}
+{"fact_id": "as0115", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "minimize cards emergency fund"}
+{"fact_id": "as0115", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "cartes crédit fonds d'urgence combien garder"}
+{"fact_id": "as0116", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "cutting board wood plastic hygiene salt lemon oiling"}
+{"fact_id": "as0116", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "should i use wood or plastic cutting boards"}
+{"fact_id": "as0116", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "cutting board selection wood plastic avoid glass"}
+{"fact_id": "as0116", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "planche découper bois plastique viande légumes nettoyage"}
+{"fact_id": "as0117", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Godard Made in U.S.A. censoring inspiration Bride name Beatrix Kiddo reveal vulnerability"}
+{"fact_id": "as0117", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why is the bride's name bleepedout in kill bill what's her real name"}
+{"fact_id": "as0117", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "name censored misdirection kiddo Beatrix Kiddo"}
+{"fact_id": "as0117", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "nom Bride censuré Beatrix Kiddo misdirection Tarantino Godard"}
+{"fact_id": "as0118", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "snow blindness UV protection Category standards polarized sunglasses side coverage requirements"}
+{"fact_id": "as0118", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why regular sunglasses fail in snow need dark goggles side coverage UV"}
+{"fact_id": "as0118", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "snow goggles UV Category polarization side stray light protection"}
+{"fact_id": "as0118", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "goggles neige UV protection polarisation lunettes coverage glaçier éblouissement"}
+{"fact_id": "as0119", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "tf2 melee combat improvement strategy training"}
+{"fact_id": "as0119", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to improve at tf2 melee"}
+{"fact_id": "as0119", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "tf2 melee medieval practice training"}
+{"fact_id": "as0119", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "améliorer melee tf2 training franglais"}
+{"fact_id": "as0120", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "windshield dew freezing prevention methods"}
+{"fact_id": "as0120", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to stop frozen dew building up on car windshield"}
+{"fact_id": "as0120", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "windshield dew cover prevention"}
+{"fact_id": "as0120", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "empêcher givre gèle windshield cover"}
+{"fact_id": "as0121", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "sertraline withdrawal physician supervision work disability"}
+{"fact_id": "as0121", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "sertraline withdrawal keep it quiet coworkers"}
+{"fact_id": "as0121", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "sertraline withdrawal secret confirmation bias workplace"}
+{"fact_id": "as0121", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "sertraline arrêter travail secret psychiatre"}
+{"fact_id": "as0122", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Greater Serbia doctrine ethnic composition territorial claims Bosnia Croatia versus Slovenia"}
+{"fact_id": "as0122", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why did serbs fight way harder in bosnia and croatia than slovenia"}
+{"fact_id": "as0122", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Greater Serbia Serb populations ethnic mix Krajina conflict intensity Bosnia Croatia"}
+{"fact_id": "as0122", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Serbes Greater Serbia pourquoi Bosnia Croatia mais pas Slovenia populations"}
+{"fact_id": "as0123", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Catan resource-type strategy port placement longest road cities"}
+{"fact_id": "as0123", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "catan winning strategy what to build based on resources"}
+{"fact_id": "as0123", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "catan brick wood ore grain sheep strategy first placement"}
+{"fact_id": "as0123", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "catan stratégie ressources placement premier commerce diplomatie"}
+{"fact_id": "as0124", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "tomato support trellis systems materials comparison"}
+{"fact_id": "as0124", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "tomato trellis better than cage weave twine"}
+{"fact_id": "as0124", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "rebar grid chicken wire nylon netting trellis"}
+{"fact_id": "as0124", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "treillis tomate bambou rebar weave"}
+{"fact_id": "as0125", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "US military arms ISIS material capabilities"}
+{"fact_id": "as0125", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "us weapons help isis small arms"}
+{"fact_id": "as0125", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "ISIS abandoned equipment tanks helicopters US"}
+{"fact_id": "as0125", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "ISIS armes US occupation recrutement iraqienne"}
+{"fact_id": "as0126", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "beer flavoring ingredient timing boiling fermentation malting process"}
+{"fact_id": "as0126", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "when to add flavors to beer boil herbs syrup"}
+{"fact_id": "as0126", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "beer flavor timing boil seeds roots herbs fermentation"}
+{"fact_id": "as0126", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "quand ajouter flavors bière boil fermentation malting"}
+{"fact_id": "as0127", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "ninjutsu martial art definition historical shinobi espionage versus modern Bujinkan combat training"}
+{"fact_id": "as0127", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "is ninjutsu actually a martial art or just spy ninja stuff"}
+{"fact_id": "as0127", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "ninjutsu martial art shinobi infiltration espionage vs combat"}
+{"fact_id": "as0127", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "ninjutsu c'est martial art shibobi espionnage écoles modernes Bujinkan"}
+{"fact_id": "as0128", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Buddhism paradoxical prohibition attachment itself meta-doctrine"}
+{"fact_id": "as0128", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "Buddhism boat river leave behind not Buddhist"}
+{"fact_id": "as0128", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Buddhism detachment from Buddhism meta-attachment teach"}
+{"fact_id": "as0128", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "bouddhisme pas s'attacher bateau rivière laisser"}
+{"fact_id": "as0129", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "glue adhesion stain absorption wood finishing sequence"}
+{"fact_id": "as0129", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "should i stain wood before or after gluing"}
+{"fact_id": "as0129", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "glue stain order woodwork"}
+{"fact_id": "as0129", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "colle avant teinture bois procédure"}
+{"fact_id": "as0130", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "hand switching tennis USTA legal regulations"}
+{"fact_id": "as0130", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "can you switch hands during tennis match"}
+{"fact_id": "as0130", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "hand switch tennis legal"}
+{"fact_id": "as0130", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "switcher de main tennis pendant match"}
+{"fact_id": "as0131", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "house music Chicago 1980s soulful melodic versus techno Detroit percussive faster"}
+{"fact_id": "as0131", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "house soulful slow 120 bpm vs techno futuristic fast 140"}
+{"fact_id": "as0131", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "house 120 gospel samples techno 140 synths drums"}
+{"fact_id": "as0131", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "house chicago mélodique techno detroit percussif années 80"}
+{"fact_id": "as0132", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Kindle image viewing methods folder structure by generation model-specific requirements"}
+{"fact_id": "as0132", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to store pictures on kindle different models zip email @kindle.com"}
+{"fact_id": "as0132", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "kindle pictures images folder JPG Alt+Z zip documents paperwhite"}
+{"fact_id": "as0132", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Kindle stocker images dossier zip email @kindle.com Alt+Z méthodes"}
+{"fact_id": "as0133", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "label adhesive removal safe solvents oils"}
+{"fact_id": "as0133", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "label glue removal WD-40 household easy"}
+{"fact_id": "as0133", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "label glue removal oil flame methods"}
+{"fact_id": "as0133", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "remove label glue oil solvent techniques"}
+{"fact_id": "as0134", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "european spanish online learning platforms resources"}
+{"fact_id": "as0134", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "best way to learn spanish to actually speak"}
+{"fact_id": "as0134", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "spanish learning resources platforms"}
+{"fact_id": "as0134", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "apprendre l'espagnol ressources en ligne"}
+{"fact_id": "as0135", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "Inter Atoll Travel Permit IATP Maldives abolished 2018 regulations practical feasibility"}
+{"fact_id": "as0135", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "is maldives worth traveling solo independent how much does it cost"}
+{"fact_id": "as0135", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "IATP permits Maldives inter-island $500 transport costs"}
+{"fact_id": "as0135", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Maldives solo voyage pas rentable packages moins cher transport cher"}
+{"fact_id": "as0136", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "old english subjunctive form here be dragons archaic"}
+{"fact_id": "as0136", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why is here be dragons not actually valid grammar modern english"}
+{"fact_id": "as0136", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "here be dragons archaic subjunctive inversion old english obsolete"}
+{"fact_id": "as0136", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "here be dragons vieux anglais forme subjunctive contingency"}
+{"fact_id": "as0137", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "universal translator pattern recognition metaphor Darmok limitations"}
+{"fact_id": "as0137", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why doesn't universal translator understand metaphors Star Trek"}
+{"fact_id": "as0137", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "UT metaphor fail Darmok pattern match"}
+{"fact_id": "as0137", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Universal Translator métaphores Darmok comment y fonctionne"}
+{"fact_id": "as0138", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "baroque keyboard restricted repertoire chopin liszt octave range limitation"}
+{"fact_id": "as0138", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "61 key keyboard chopin liszt too small how many keys"}
+{"fact_id": "as0138", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "keyboard 61 vs 88 keys repertoire classical transposition"}
+{"fact_id": "as0138", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "clavier 61 touches vs 88 touches musique classique baroque"}
+{"fact_id": "as0139", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "isolated leg training efficient pedaling circular motion"}
+{"fact_id": "as0139", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "one leg pedaling mud scraping visualization exercise"}
+{"fact_id": "as0139", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "isolated leg training circular pedaling"}
+{"fact_id": "as0139", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "entraînement jambe seule visualization pedaling circulaire"}
+{"fact_id": "as0140", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "FlightRadar24 FlightAware general aviation VFR tracking limitations ADS-B requirements"}
+{"fact_id": "as0140", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why can't I see GA planes on FlightRadar24 VFR 1200"}
+{"fact_id": "as0140", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "GA tracking VFR 1200 invisible ADS-B coverage"}
+{"fact_id": "as0140", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "FlightRadar24 avions privés VFR invisibles code 1200"}
+{"fact_id": "as0141", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "extended warranties financial decision insurance profit margin self-insurance recommendation"}
+{"fact_id": "as0141", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "should i buy extended warranties worth it actually"}
+{"fact_id": "as0141", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "warranty profit self-insure advice"}
+{"fact_id": "as0141", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "garanties prolongées pas acheter self-insure money"}
+{"fact_id": "as0142", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "mango cutting techniques pit orientation stem sharp knife"}
+{"fact_id": "as0142", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to cut mango without mess multiple techniques"}
+{"fact_id": "as0142", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "mango cheeks Alton Brown cutting method"}
+{"fact_id": "as0142", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "couper mangue technique stem orientation"}
+{"fact_id": "as0143", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "why did Bond franchise abandon gadgets and shift to grounded literary character in Daniel Craig reboot"}
+{"fact_id": "as0143", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "why did Bond stop using so many gadgets Craig reboot"}
+{"fact_id": "as0143", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "Bond gadgets abandoned Craig grounded reboot Bourne"}
+{"fact_id": "as0143", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Bond reboot rejette gadgets Craig grounded Bourne menace"}
+{"fact_id": "as0144", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "frostbite prevention winter camping permanent tissue loss gradual rewarming premature thawing"}
+{"fact_id": "as0144", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "frostbite camping lose fingers toes prevention layers hand warmers numb warning"}
+{"fact_id": "as0144", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "frostbite prevention layers warmers numb extremities warm water rewarming don't thaw"}
+{"fact_id": "as0144", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "frostbite hiver camping prevention doigts orteils numbness treatment"}
+{"fact_id": "as0145", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "StarCraft macro management hotkey bindings production buildings discipline"}
+{"fact_id": "as0145", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "starcraft multitasking hotkeys for beginners how to improve"}
+{"fact_id": "as0145", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "SC2 hotkey 1-8 barracks macro workers expansion"}
+{"fact_id": "as0145", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "StarCraft hotkeys multitasking workers franglais"}
+{"fact_id": "as0146", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "proper method air drying shoes"}
+{"fact_id": "as0146", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "how to dry sneakers without the dryer"}
+{"fact_id": "as0146", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "air dry shoes fan silica"}
+{"fact_id": "as0146", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "comment sécher des shoes sans dryer"}
+{"fact_id": "as0147", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "does job application submission time affect hiring manager review"}
+{"fact_id": "as0147", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "is it bad to apply for jobs late at night"}
+{"fact_id": "as0147", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "job application timing irrelevant"}
+{"fact_id": "as0147", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "appliquer job la nuit ça change rien"}
+{"fact_id": "as0148", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "North Carolina Virginia Confederate army troop contributions official records enrollment"}
+{"fact_id": "as0148", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "north carolina vs virginia confederate soldiers who supplied most myth"}
+{"fact_id": "as0148", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "NC Confederate myth Virginia records official numbers"}
+{"fact_id": "as0148", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "Mythe Carolle du Nord soldats confédérés Virginie chiffres"}
+{"fact_id": "as0149", "author": "haiku", "model_id": "haiku", "condition": "formal", "text": "power plant auction strategy scaling capacity growth progression"}
+{"fact_id": "as0149", "author": "haiku", "model_id": "haiku", "condition": "casual", "text": "when to upgrade plants vs buy cheap early game"}
+{"fact_id": "as0149", "author": "haiku", "model_id": "haiku", "condition": "terse", "text": "1-2-3-4-5-6-6 scaling 17 cities cheap start"}
+{"fact_id": "as0149", "author": "haiku", "model_id": "haiku", "condition": "franglais", "text": "power grid stratégie cheap plants early game resource fuel"}
+{"fact_id": "as0000", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "methods of travel to Antarctica and costs"}
+{"fact_id": "as0000", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how do people even get to antarctica cheap"}
+{"fact_id": "as0000", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Antarctica travel options cost Ushuaia"}
+{"fact_id": "as0000", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment aller en Antarctique pas cher Ushuaia"}
+{"fact_id": "as0001", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "difference between illness and sickness medical sociology"}
+{"fact_id": "as0001", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "ill vs sick difference explained simply"}
+{"fact_id": "as0001", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "ill sick illness sickness UK US idioms"}
+{"fact_id": "as0001", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "difference illness sickness anglais franglais explication"}
+{"fact_id": "as0002", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "recommended reading order for Asimov Foundation series"}
+{"fact_id": "as0002", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "what order to read foundation books"}
+{"fact_id": "as0002", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Foundation series order"}
+{"fact_id": "as0002", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "ordre de lecture Foundation Asimov"}
+{"fact_id": "as0003", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "violin fingerboard tape dependency exit strategy pedagogy"}
+{"fact_id": "as0003", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "violin finger tape beginner tips ear training"}
+{"fact_id": "as0003", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "fingerboard tape violin beginner dependency"}
+{"fact_id": "as0003", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "tape violon débutant dependency setup"}
+{"fact_id": "as0004", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "presta valve in schrader rim risk of blowout"}
+{"fact_id": "as0004", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "presta valve fit into schrader rim ok?"}
+{"fact_id": "as0004", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "presta schrader rim adapter grommet"}
+{"fact_id": "as0004", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "presta dans trou schrader ça marche?"}
+{"fact_id": "as0005", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "rules for logging pilot-in-command flight time as a passenger"}
+{"fact_id": "as0005", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "can you log flight time as a passenger"}
+{"fact_id": "as0005", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "passenger time logging rules PIC"}
+{"fact_id": "as0005", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "logger temps de vol comme passager règles"}
+{"fact_id": "as0006", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "when is incorporation required for contractors versus sole proprietorship"}
+{"fact_id": "as0006", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "do i actually need to incorporate as a contractor"}
+{"fact_id": "as0006", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "incorporate vs sole proprietor costs"}
+{"fact_id": "as0006", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "incorporer ou sole proprietor contractor Canada"}
+{"fact_id": "as0007", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "room temperature butter storage safety guidelines"}
+{"fact_id": "as0007", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "butter on the counter how long does it last"}
+{"fact_id": "as0007", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "butter storage temp limits salted vs unsalted"}
+{"fact_id": "as0007", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "beurre sur le comptoir combien de temps ça dure"}
+{"fact_id": "as0008", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Tree of Life R.L. death cause ambiguity Old Testament influence"}
+{"fact_id": "as0008", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "tree of life why did R.L. die suicide theory"}
+{"fact_id": "as0008", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Tree of Life R.L. death cause clues"}
+{"fact_id": "as0008", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Tree of Life R.L. mort suicide waterfall"}
+{"fact_id": "as0009", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "ice axe sizing guide by height self-arrest length"}
+{"fact_id": "as0009", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how long should my ice axe be"}
+{"fact_id": "as0009", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "ice axe length chart"}
+{"fact_id": "as0009", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "hache à glace grandeur combien de cm"}
+{"fact_id": "as0010", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "TF2 sniper charge percentage required per class headshot"}
+{"fact_id": "as0010", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "tf2 sniper how much to charge for heavy vs scout"}
+{"fact_id": "as0010", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "sniper charge % by class TF2"}
+{"fact_id": "as0010", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "combien charger sniper TF2 heavy scout"}
+{"fact_id": "as0011", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "rapid beverage cooling ice salt water method"}
+{"fact_id": "as0011", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to chill drinks fast ice salt trick"}
+{"fact_id": "as0011", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "chill drinks fast salt ice water"}
+{"fact_id": "as0011", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "cooler cannette vite glace sel truc"}
+{"fact_id": "as0012", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "resume date format implies duration misrepresentation volunteering"}
+{"fact_id": "as0012", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "resume one day volunteer lying about dates"}
+{"fact_id": "as0012", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "resume date volunteer 1-day misrepresent"}
+{"fact_id": "as0012", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "CV date volunteering one day mentir"}
+{"fact_id": "as0013", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Holy Roman Empire dissolution date and causes Napoleon"}
+{"fact_id": "as0013", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "when did the holy roman empire actually fall apart"}
+{"fact_id": "as0013", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "HRE end date Napoleon 1806"}
+{"fact_id": "as0013", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Holy Roman Empire fin date Napoleon"}
+{"fact_id": "as0014", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Dominion kingdom card selection app versus randomizer cards"}
+{"fact_id": "as0014", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "dominion card app vs randomizer cards setup"}
+{"fact_id": "as0014", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "dominion setup storage randomizer"}
+{"fact_id": "as0014", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "dominion app randomizer cards setup organisation"}
+{"fact_id": "as0015", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "mango seed germination method and Phoenix zone hardiness"}
+{"fact_id": "as0015", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "growing mango from seed in phoenix heat/frost tips"}
+{"fact_id": "as0015", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "mango germination Phoenix zone 9"}
+{"fact_id": "as0015", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment faire pousser un mango seed a Phoenix"}
+{"fact_id": "as0016", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "largest direct presidential election Brazil Indonesia India comparison"}
+{"fact_id": "as0016", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "biggest election ever Brazil vs India vs Indonesia thread"}
+{"fact_id": "as0016", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "largest direct election Brazil India Indonesia Russia"}
+{"fact_id": "as0016", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "plus grande élection directe Brazil India Indonesia"}
+{"fact_id": "as0017", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "ale versus lager yeast fermentation temperature top-fermenting bottom-fermenting"}
+{"fact_id": "as0017", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why does lager yeast sink and ale yeast float"}
+{"fact_id": "as0017", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "ale lager yeast temp top bottom ferment"}
+{"fact_id": "as0017", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "ale yeast chaud top vs lager yeast frette bottom ferment"}
+{"fact_id": "as0018", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "methods for drying and deodorizing boxing gloves"}
+{"fact_id": "as0018", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how do i keep my boxing gloves from stinking"}
+{"fact_id": "as0018", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "glove odor moisture care"}
+{"fact_id": "as0018", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment garder mes gants de boxe qui puent pas"}
+{"fact_id": "as0019", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "samsara no beginning Buddhist doctrine karma origin"}
+{"fact_id": "as0019", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why samsara has no start buddhism"}
+{"fact_id": "as0019", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "samsara no beginning nibbana"}
+{"fact_id": "as0019", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "samsara pas de début pourquoi bouddhisme"}
+{"fact_id": "as0020", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "causes of bandsaw blade breakage and repair options"}
+{"fact_id": "as0020", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why do bandsaw blades break and can you fix them"}
+{"fact_id": "as0020", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "bandsaw blade break causes repair reuse"}
+{"fact_id": "as0020", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "bandsaw blade qui break pourquoi tension fatigue"}
+{"fact_id": "as0021", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "official definition of offside law second-last defender"}
+{"fact_id": "as0021", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "offside rule explained simple last defender"}
+{"fact_id": "as0021", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "offside rule exceptions throw-in corner"}
+{"fact_id": "as0021", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "offside rule c'est quoi backward pass"}
+{"fact_id": "as0022", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "how to determine the genre of a song using patterns and tools"}
+{"fact_id": "as0022", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "tools to find what genre a song is"}
+{"fact_id": "as0022", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "genre ID tools everynoise discogs spotify"}
+{"fact_id": "as0022", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "c'est quoi le genre de la chanson, tools pour trouver"}
+{"fact_id": "as0023", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "how to convert a website to ebook using Calibre and wget"}
+{"fact_id": "as0023", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "turn website into kindle ebook wget calibre"}
+{"fact_id": "as0023", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "site to ebook: wget calibre epubpress"}
+{"fact_id": "as0023", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "convertir site web en ebook Calibre wget Kindle"}
+{"fact_id": "as0024", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "organizations for sourcing and donating reclaimed building materials"}
+{"fact_id": "as0024", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "where to donate leftover remodel stuff drywall carpet wood"}
+{"fact_id": "as0024", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "reuse drywall wood carpet pallets sources"}
+{"fact_id": "as0024", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "reclaimed materials Freecycle drywall gypsum carpet weed barrier"}
+{"fact_id": "as0025", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "techniques for improving English oral proficiency through conversation partners"}
+{"fact_id": "as0025", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to practice speaking english with people apps"}
+{"fact_id": "as0025", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "speaking practice tandem apps self-talk"}
+{"fact_id": "as0025", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "jaser en anglais tandem partner apps"}
+{"fact_id": "as0026", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "scriptural basis Bhumi as Mata versus modern origin of Bharat Mata goddess"}
+{"fact_id": "as0026", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "bharat mata goddess actually modern not scripture"}
+{"fact_id": "as0026", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Bharat Mata origin timeline scripture vs nationalist"}
+{"fact_id": "as0026", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Bharat Mata déesse moderne vs Bhumi Mata scriptures"}
+{"fact_id": "as0027", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Charge of the Light Brigade glorification soldiers versus war analysis"}
+{"fact_id": "as0027", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "that light brigade poem thread about soldiers vs war glory"}
+{"fact_id": "as0027", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Light Brigade glorify soldiers not war"}
+{"fact_id": "as0027", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Charge Light Brigade glorifie soldats pas la guerre"}
+{"fact_id": "as0028", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "recommended strategies for local SIM cards versus international roaming while traveling"}
+{"fact_id": "as0028", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "cheapest way to get data abroad local sim vs roaming"}
+{"fact_id": "as0028", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "local SIM vs roaming cost travel"}
+{"fact_id": "as0028", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "SIM local pas cher voyage vs roaming"}
+{"fact_id": "as0029", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "time flies like an arrow ambiguity native speaker parsing"}
+{"fact_id": "as0029", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "fruit flies like a banana joke explanation"}
+{"fact_id": "as0029", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "time flies arrow garden-path pun"}
+{"fact_id": "as0029", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "time flies fruit flies pun explication franglais"}
+{"fact_id": "as0030", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Straczynski reasons for halting Babylon 5 Lost Tales sequels"}
+{"fact_id": "as0030", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why did jms stop doing more babylon 5 lost tales"}
+{"fact_id": "as0030", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "JMS Lost Tales no sequel budget"}
+{"fact_id": "as0030", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "JMS pu de plans Lost Tales pourquoi"}
+{"fact_id": "as0031", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "piano finger exercises table tapping 1-3-5-2-4 rhythm technique"}
+{"fact_id": "as0031", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "piano table tapping finger exercise tips"}
+{"fact_id": "as0031", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "piano table tap 1-3-5-2-4 exercises"}
+{"fact_id": "as0031", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "exercices piano table tapping 1-3-5-2-4 relax"}
+{"fact_id": "as0032", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "benefits of padded lycra cycling shorts without underwear"}
+{"fact_id": "as0032", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why padded bike shorts feel so good no underwear"}
+{"fact_id": "as0032", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "padded lycra shorts benefits chafing wicking"}
+{"fact_id": "as0032", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "shorts spandex padding pas de underwear cyclisme"}
+{"fact_id": "as0033", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "choosing runway without calculation at uncontrolled airport"}
+{"fact_id": "as0033", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to pick runway no math uncontrolled airport"}
+{"fact_id": "as0033", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "no-math runway pick uncontrolled field"}
+{"fact_id": "as0033", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "choisir runway sans math aéroport pas controlé"}
+{"fact_id": "as0034", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "requirement to file Canadian tax return despite employer deductions"}
+{"fact_id": "as0034", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "do i need to file taxes canada if employer already deducts"}
+{"fact_id": "as0034", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "CA file requirement source deductions RRSP GST credit"}
+{"fact_id": "as0034", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "filer impot canada boss deduct source RRSP credit"}
+{"fact_id": "as0035", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "recommended video resources for learning knife skills"}
+{"fact_id": "as0035", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "best youtube videos to learn knife skills"}
+{"fact_id": "as0035", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "knife skills video sources"}
+{"fact_id": "as0035", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "videos pour apprendre knife skills"}
+{"fact_id": "as0036", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Matrix trilogy plot inconsistencies analysis"}
+{"fact_id": "as0036", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "matrix plot holes thread"}
+{"fact_id": "as0036", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Matrix plot holes list"}
+{"fact_id": "as0036", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Matrix plot holes franglais thread"}
+{"fact_id": "as0037", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "external vs internal frame backpack comparison advantages"}
+{"fact_id": "as0037", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "external vs internal frame backpack which is better"}
+{"fact_id": "as0037", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "external internal frame pack pros cons"}
+{"fact_id": "as0037", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "sac a dos external internal frame difference"}
+{"fact_id": "as0038", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "friction differences across mousepad surfaces affecting precision"}
+{"fact_id": "as0038", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "mousepad friction speed vs precision tip"}
+{"fact_id": "as0038", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "mousepad friction speed precision"}
+{"fact_id": "as0038", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "mousepad friction gamer pro desk"}
+{"fact_id": "as0039", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "methods for cleaning window blinds dust"}
+{"fact_id": "as0039", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how do i clean my dusty blinds"}
+{"fact_id": "as0039", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "clean blinds vacuum soak"}
+{"fact_id": "as0039", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment cleaner les blinds sales"}
+{"fact_id": "as0040", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "imitating writing style: templates, drafting, feedback revision process"}
+{"fact_id": "as0040", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to copy someone's email writing style"}
+{"fact_id": "as0040", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "mimic writing style: templates, draft, revise"}
+{"fact_id": "as0040", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment copier le style d'écriture de ma boss"}
+{"fact_id": "as0041", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Guns Germs and Steel Old World New World agricultural advantage"}
+{"fact_id": "as0041", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why old world tech beat new world crops animals"}
+{"fact_id": "as0041", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Old World vs New World crops animals smallpox"}
+{"fact_id": "as0041", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "old world new world crops animaux smallpox conquest"}
+{"fact_id": "as0042", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Diplomacy Italy underdog strategy Trieste Austria alliance"}
+{"fact_id": "as0042", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "italy diplomacy strategy tips underdog trieste"}
+{"fact_id": "as0042", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Italy Diplomacy strategy Lepanto Trieste"}
+{"fact_id": "as0042", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Italie Diplomacy strategie Trieste Turquie flottes"}
+{"fact_id": "as0043", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "recommended soil composition ratio for raised garden beds"}
+{"fact_id": "as0043", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "what soil mix to use for raised beds"}
+{"fact_id": "as0043", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "raised bed soil mix ratio"}
+{"fact_id": "as0043", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "raised bed soil mix c'est quoi le ratio"}
+{"fact_id": "as0044", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "why can't Congress raise its own salary immediately"}
+{"fact_id": "as0044", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why congress cant just give themselves a raise right away"}
+{"fact_id": "as0044", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "27th amendment congress pay raise delay"}
+{"fact_id": "as0044", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "pourquoi congress peut pas se voter une raise direct"}
+{"fact_id": "as0045", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "yeast alcohol tolerance limit fermentation ABV"}
+{"fact_id": "as0045", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why does beer alcohol stop going up, yeast dying"}
+{"fact_id": "as0045", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "yeast max ABV freeze concentration"}
+{"fact_id": "as0045", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "yeast meurt alcool fort ABV freeze bière"}
+{"fact_id": "as0046", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "x-stance biomechanics reach and stability tradeoff martial arts"}
+{"fact_id": "as0046", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "x stance side kick reach explanation"}
+{"fact_id": "as0046", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "x-stance reach kick jam turn"}
+{"fact_id": "as0046", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "x-stance reach side kick jam explication"}
+{"fact_id": "as0047", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Buddhist view on statue veneration as symbolic mindfulness"}
+{"fact_id": "as0047", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why buddhists don't actually worship the statue thing"}
+{"fact_id": "as0047", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Buddha statue symbol vs worship"}
+{"fact_id": "as0047", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "statue Buddha symbole pas worship dharma practice"}
+{"fact_id": "as0048", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "controlled drying technique to prevent cracking in green wood turning"}
+{"fact_id": "as0048", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to dry green bowls without cracking"}
+{"fact_id": "as0048", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "green bowl drying crack prevention rough turn"}
+{"fact_id": "as0048", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment secher un bowl en bois vert sans craquer"}
+{"fact_id": "as0049", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "baseball foul ball strike rule exceptions strikeout"}
+{"fact_id": "as0049", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why do fouls not count as strikeouts baseball"}
+{"fact_id": "as0049", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "foul ball strike rule exceptions"}
+{"fact_id": "as0049", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "foul ball règle strike baseball pourquoi"}
+{"fact_id": "as0050", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "difference between rap and hip-hop culture four elements"}
+{"fact_id": "as0050", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "rap vs hip hop what's the diff"}
+{"fact_id": "as0050", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "rap vs hip hop 4 elements"}
+{"fact_id": "as0050", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "difference rap pis hip hop culture"}
+{"fact_id": "as0051", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "convert docx to Kindle format via email Whispersync"}
+{"fact_id": "as0051", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to email docx to kindle convert"}
+{"fact_id": "as0051", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "docx kindle email convert subject"}
+{"fact_id": "as0051", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "docx kindle email convert comment faire"}
+{"fact_id": "as0052", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "home melting and remolding thermoplastics safety"}
+{"fact_id": "as0052", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "melting plastic at home toaster oven chairs"}
+{"fact_id": "as0052", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "plastic melt toaster oven thermoplastic ventilate"}
+{"fact_id": "as0052", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "melter plastique maison toaster oven fumes toxique"}
+{"fact_id": "as0053", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "resources for spoken Esperanto practice"}
+{"fact_id": "as0053", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "ways to practice speaking esperanto"}
+{"fact_id": "as0053", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Esperanto speaking practice list"}
+{"fact_id": "as0053", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "options pour practiser esperanto à voix haute"}
+{"fact_id": "as0054", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "significance of saffron color in Hinduism fire renunciation"}
+{"fact_id": "as0054", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why is saffron color important in hinduism monks"}
+{"fact_id": "as0054", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "saffron Hinduism fire tyag flags"}
+{"fact_id": "as0054", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "safran hindouisme signification feu Agni"}
+{"fact_id": "as0055", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "methods to prevent paperback book damage while carrying in a bag"}
+{"fact_id": "as0055", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to keep paperbacks from getting bent in my bag"}
+{"fact_id": "as0055", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "paperback protection bag tips"}
+{"fact_id": "as0055", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment protéger mon livre paperback dans le sac"}
+{"fact_id": "as0056", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "taxi versus private car service safety and cost comparison"}
+{"fact_id": "as0056", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "taxi vs private car which is safer cheaper"}
+{"fact_id": "as0056", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "taxi private car safety Lima"}
+{"fact_id": "as0056", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "taxi ou private car safe pas cher Lima"}
+{"fact_id": "as0057", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "rule for forming feminine occupational nouns in English"}
+{"fact_id": "as0057", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how do you make job titles feminine in english"}
+{"fact_id": "as0057", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "English feminine occupational suffix rule"}
+{"fact_id": "as0057", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "règle féminiser job titles anglais suffixe"}
+{"fact_id": "as0058", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Obi-Wan knowingly deceived Luke about Anakin's death"}
+{"fact_id": "as0058", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "obi wan lied about anakin dying to luke"}
+{"fact_id": "as0058", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Obi-Wan lie Anakin death Vader"}
+{"fact_id": "as0058", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Obi-Wan menti Luke Anakin Vader mort"}
+{"fact_id": "as0059", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "techniques for repairing sheet music book spine that will not stay open"}
+{"fact_id": "as0059", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to keep sheet music book open flat"}
+{"fact_id": "as0059", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "sheet music spine fix spiral bind"}
+{"fact_id": "as0059", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "fix partition spine reste pas ouverte spiral binding kinko's"}
+{"fact_id": "as0060", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "differences between road and mountain bike pedal design"}
+{"fact_id": "as0060", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why are mtb pedals different from road pedals"}
+{"fact_id": "as0060", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "road vs MTB pedal differences"}
+{"fact_id": "as0060", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "difference pedals road MTB release cleat"}
+{"fact_id": "as0061", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "seaplane landing regulation state versus FAA jurisdiction"}
+{"fact_id": "as0061", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "where can you land a seaplane rules by state"}
+{"fact_id": "as0061", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "seaplane landing rights state local FAA"}
+{"fact_id": "as0061", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "seaplane landing règles état vs FAA"}
+{"fact_id": "as0062", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "dollar cost averaging versus lump sum expected returns"}
+{"fact_id": "as0062", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "DCA vs lump sum which is better"}
+{"fact_id": "as0062", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "DCA vs lump sum variance upside"}
+{"fact_id": "as0062", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "DCA vs lump sum c'est quoi le meilleur"}
+{"fact_id": "as0063", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "how to prevent food sticking to a hot grill"}
+{"fact_id": "as0063", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why does my food stick to the grill"}
+{"fact_id": "as0063", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "grill sticking fix"}
+{"fact_id": "as0063", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "pourquoi ça colle sur le grill"}
+{"fact_id": "as0064", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Pulp Fiction briefcase contents deliberately unrevealed Avary"}
+{"fact_id": "as0064", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "what's in the pulp fiction briefcase glow thing"}
+{"fact_id": "as0064", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Pulp Fiction briefcase contents theories"}
+{"fact_id": "as0064", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "mallette pulp fiction c'est quoi dedans glow orange"}
+{"fact_id": "as0065", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "backpack fit importance store try-on loaded weight"}
+{"fact_id": "as0065", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "backpack fit tips try on in store"}
+{"fact_id": "as0065", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "backpack fit sizing store"}
+{"fact_id": "as0065", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "sac à dos fit essayer magasin"}
+{"fact_id": "as0066", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Steam library relocation methods symbolic link mklink"}
+{"fact_id": "as0066", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to move steam games to another drive"}
+{"fact_id": "as0066", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "steam move games drive mklink library folders"}
+{"fact_id": "as0066", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment move jeux steam autre drive"}
+{"fact_id": "as0067", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "methods for filling large container in shallow sink"}
+{"fact_id": "as0067", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to fill a big urn in a tiny sink hacks"}
+{"fact_id": "as0067", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "fill big container small sink hacks"}
+{"fact_id": "as0067", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment remplir un gros urn dans p'tit sink"}
+{"fact_id": "as0068", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "workplace vehicle tampering documentation HR escalation policy"}
+{"fact_id": "as0068", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "what to do coworker messing with my car at work"}
+{"fact_id": "as0068", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "car tampering work HR police steps"}
+{"fact_id": "as0068", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "char endommagé au travail HR police quoi faire"}
+{"fact_id": "as0069", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "origins of intercontinental trade Neolithic obsidian Bronze Age evidence"}
+{"fact_id": "as0069", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how old is trade between continents obsidian cloves"}
+{"fact_id": "as0069", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "intercontinental trade timeline obsidian cloves"}
+{"fact_id": "as0069", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "trade intercontinental ancien obsidian clous girofle"}
+{"fact_id": "as0070", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Catan Seafarers island settlement strategy value"}
+{"fact_id": "as0070", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "catan seafarers islands worth it strategy"}
+{"fact_id": "as0070", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Seafarers island strategy notes"}
+{"fact_id": "as0070", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Seafarers stratégie îles bateaux"}
+{"fact_id": "as0071", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "basil pinching flowers prolong plant life watering schedule"}
+{"fact_id": "as0071", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "basil flower pinching tip water morning"}
+{"fact_id": "as0071", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "basil pinch flowers water AM sun soil"}
+{"fact_id": "as0071", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "basilic pince les fleurs water matin sun"}
+{"fact_id": "as0072", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "social construction of necessary and unpleasant work, sewage worker respect"}
+{"fact_id": "as0072", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why gross jobs used to be respected paid well volunteer"}
+{"fact_id": "as0072", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "necessary work social construct sewage moderators"}
+{"fact_id": "as0072", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "shit-shovelers respectés payés construction sociale communisme"}
+{"fact_id": "as0073", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "is expired beer safe to drink oxidation flavor"}
+{"fact_id": "as0073", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "does old beer go bad or just taste weird"}
+{"fact_id": "as0073", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "beer shelf life storage safety"}
+{"fact_id": "as0073", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "bière périmée safe boire c'est quoi le goût"}
+{"fact_id": "as0074", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "gi washing method hot water oxiclean vs bleach"}
+{"fact_id": "as0074", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to wash sweaty gi tips"}
+{"fact_id": "as0074", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "gi cleaning oxiclean bleach undershirt"}
+{"fact_id": "as0074", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment laver ton gi oxiclean bleach"}
+{"fact_id": "as0075", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "karma determined by intention rather than magnitude of action"}
+{"fact_id": "as0075", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "karma depends on intent not size of act"}
+{"fact_id": "as0075", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "karma: intent vs act size"}
+{"fact_id": "as0075", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "karma c'est l'intention pas la grosseur de l'action"}
+{"fact_id": "as0076", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "belt sander versus random orbital sander use cases"}
+{"fact_id": "as0076", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "belt sander vs orbital when to use which"}
+{"fact_id": "as0076", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "belt vs orbital sander use"}
+{"fact_id": "as0076", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "belt sander orbital sander c'est quoi la diff"}
+{"fact_id": "as0077", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "cricket rules fielding captain choice of end and opening bowler"}
+{"fact_id": "as0077", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "who picks which end bowler starts from in cricket"}
+{"fact_id": "as0077", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "cricket start end bowler captain rule"}
+{"fact_id": "as0077", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "cricket capitaine choisit bout bowler start"}
+{"fact_id": "as0078", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "history of hidden tracks in recorded music, Abbey Road Her Majesty first example"}
+{"fact_id": "as0078", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "hidden tracks lazaretto her majesty pulse note"}
+{"fact_id": "as0078", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "hidden tracks list examples vinyl cassette"}
+{"fact_id": "as0078", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "hidden tracks Beatles Jack White note"}
+{"fact_id": "as0079", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "OCR engines and EPUB conversion workflow for digitized books"}
+{"fact_id": "as0079", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to turn scanned book into epub tools"}
+{"fact_id": "as0079", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "OCR scantailor calibre epub workflow"}
+{"fact_id": "as0079", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "scanner livre epub OCR ScanTailor Calibre"}
+{"fact_id": "as0080", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "bone sauce recipe deer deterrent fence conclusion"}
+{"fact_id": "as0080", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "deer garden bone sauce fence tips"}
+{"fact_id": "as0080", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "bone sauce deer fence"}
+{"fact_id": "as0080", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "bone sauce chevreuil clôture jardin"}
+{"fact_id": "as0081", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "non-English lingua franca languages list"}
+{"fact_id": "as0081", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "what languages besides english connect people worldwide"}
+{"fact_id": "as0081", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "lingua franca list non-English"}
+{"fact_id": "as0081", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "langues lingua franca pas anglais liste"}
+{"fact_id": "as0082", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Hinduism unforgivable sin doctrine karma forgiveness"}
+{"fact_id": "as0082", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "hindu only unforgivable sin devotee story"}
+{"fact_id": "as0082", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "bhagavata-apacharya unforgivable sin"}
+{"fact_id": "as0082", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "péché unforgivable hindouisme devotee"}
+{"fact_id": "as0083", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Lord of the Rings filming locations New Zealand tours"}
+{"fact_id": "as0083", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "lotr filming spots nz where to go"}
+{"fact_id": "as0083", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "NZ LOTR locations list"}
+{"fact_id": "as0083", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "endroits LOTR à visiter NZ"}
+{"fact_id": "as0084", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "informal usage and grammatical restrictions of \"nope\" versus \"no\""}
+{"fact_id": "as0084", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "nope vs no difference casual chill"}
+{"fact_id": "as0084", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "nope vs no rules"}
+{"fact_id": "as0084", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "nope vs no informel texto chums"}
+{"fact_id": "as0085", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "how many androids did Noonien Soong build"}
+{"fact_id": "as0085", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how many soong androids are there"}
+{"fact_id": "as0085", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "soong android count"}
+{"fact_id": "as0085", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "combien d'androids Soong a fait Star Trek"}
+{"fact_id": "as0086", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "list of recommended ear-training software and games"}
+{"fact_id": "as0086", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "apps and games for training your ear"}
+{"fact_id": "as0086", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "ear training apps games list"}
+{"fact_id": "as0086", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "apps pour ear-training et games avec melodies"}
+{"fact_id": "as0087", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "recommended bicycle maintenance schedule by interval"}
+{"fact_id": "as0087", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how often should i maintain my bike"}
+{"fact_id": "as0087", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "bike maintenance schedule daily weekly monthly annual"}
+{"fact_id": "as0087", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "c'est quoi le schedule pour maintenir mon bike"}
+{"fact_id": "as0088", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "ICAO Class F airspace definition advisory ATC"}
+{"fact_id": "as0088", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "class F airspace weird uncontrolled advisory thing"}
+{"fact_id": "as0088", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Class F advisory ATC UK Germany Canada"}
+{"fact_id": "as0088", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Class F airspace advisory ATC pas obligé"}
+{"fact_id": "as0089", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "trade-offs of purchasing in bulk quantities"}
+{"fact_id": "as0089", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "bulk buying pros and cons pantry"}
+{"fact_id": "as0089", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "bulk buy pros cons EOQ"}
+{"fact_id": "as0089", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "acheter en bulk trade-off storage cash"}
+{"fact_id": "as0090", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "fleur de sel harvesting method and mineral composition versus table salt"}
+{"fact_id": "as0090", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why is fleur de sel different from regular salt"}
+{"fact_id": "as0090", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "fleur de sel vs table salt facts"}
+{"fact_id": "as0090", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "fleur de sel c'est quoi la différence avec table salt"}
+{"fact_id": "as0091", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Back to the Future deleted scene George recognizes Marty photo intentional removal"}
+{"fact_id": "as0091", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "bttf scene cut where george almost recognizes marty"}
+{"fact_id": "as0091", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "BTTF cut scene George Marty photo"}
+{"fact_id": "as0091", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "BTTF scene coupee George reconnait Marty photo"}
+{"fact_id": "as0092", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "poison ivy treatment remedies cortisone Benadryl prednisone"}
+{"fact_id": "as0092", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "what helps poison ivy itch stop"}
+{"fact_id": "as0092", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "poison ivy remedies list"}
+{"fact_id": "as0092", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "remède poison ivy quoi faire"}
+{"fact_id": "as0093", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "definition of camping versus holding a position in FPS games"}
+{"fact_id": "as0093", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "what's camping vs holding in shooters"}
+{"fact_id": "as0093", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "camping vs holding fps"}
+{"fact_id": "as0093", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "c'est quoi camping vs holding dans un FPS"}
+{"fact_id": "as0094", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "household methods to support a broken laptop hinge"}
+{"fact_id": "as0094", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "diy fix for broken laptop hinge screen"}
+{"fact_id": "as0094", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "broken hinge laptop fix"}
+{"fact_id": "as0094", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "fixer laptop hinge cassée diy"}
+{"fact_id": "as0095", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "advice on mandatory workplace holiday video participation"}
+{"fact_id": "as0095", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to get out of doing that dumb work video"}
+{"fact_id": "as0095", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "work video mandatory opt-out options"}
+{"fact_id": "as0095", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment eviter la video plate au travail"}
+{"fact_id": "as0096", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "WWI tactical evolution Vimy Ridge breakthrough failure communications"}
+{"fact_id": "as0096", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "ww1 tactics vimy ridge why no breakthrough"}
+{"fact_id": "as0096", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "WWI tactics Vimy breakthrough logistics"}
+{"fact_id": "as0096", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "WW1 tactiques Vimy Ridge breakthrough pourquoi"}
+{"fact_id": "as0097", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Go beginner resources small board progression handicap"}
+{"fact_id": "as0097", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to start learning go small boards"}
+{"fact_id": "as0097", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Go beginner: boards, handicap, resources"}
+{"fact_id": "as0097", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment apprendre le go small board handicap"}
+{"fact_id": "as0098", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "optimal compost turning frequency and temperature"}
+{"fact_id": "as0098", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how often should i turn my compost pile"}
+{"fact_id": "as0098", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "compost turning ratio temp"}
+{"fact_id": "as0098", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "compost turner frequency combien de fois"}
+{"fact_id": "as0099", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "rationale for felony disenfranchisement legal basis"}
+{"fact_id": "as0099", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why cant felons vote reasons"}
+{"fact_id": "as0099", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "felony disenfranchisement reasons US law"}
+{"fact_id": "as0099", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "pourquoi felons peuvent pas voter US"}
+{"fact_id": "as0100", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "why does beer need to be stored cold and dark, hop acid degradation"}
+{"fact_id": "as0100", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why keep beer cold and dark skunky corona"}
+{"fact_id": "as0100", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "beer storage heat light skunky yeast"}
+{"fact_id": "as0100", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "pourquoi garder la beer cold and dark skunky"}
+{"fact_id": "as0101", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "correct method for stopping a nosebleed head position"}
+{"fact_id": "as0101", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to stop a nosebleed fast tips"}
+{"fact_id": "as0101", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "nosebleed stop steps"}
+{"fact_id": "as0101", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment stopper un nosebleed vite"}
+{"fact_id": "as0102", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Buddhist syncretism indigenous spirits nats phi preta Mara"}
+{"fact_id": "as0102", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "buddhism ghosts demons preta mara thing"}
+{"fact_id": "as0102", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "phi nats preta mara rakshas"}
+{"fact_id": "as0102", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "esprits buddhism preta mara syncretism"}
+{"fact_id": "as0103", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "epoxy repair for large wooden bowl crack"}
+{"fact_id": "as0103", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to fix a big crack in a wood bowl"}
+{"fact_id": "as0103", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "bowl crack repair epoxy vs CA glue"}
+{"fact_id": "as0103", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment reparer craque dans bol bois epoxy"}
+{"fact_id": "as0104", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "running technique advice for beginner six months in"}
+{"fact_id": "as0104", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "running form tips for new runner reddit-style answer"}
+{"fact_id": "as0104", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "running form advice beginner forefoot lean"}
+{"fact_id": "as0104", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "technique de course conseils débutant forefoot"}
+{"fact_id": "as0105", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "vinyl single A-side B-side convention history"}
+{"fact_id": "as0105", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why do old singles have two sides thing"}
+{"fact_id": "as0105", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "A-side B-side vinyl examples"}
+{"fact_id": "as0105", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "single vinyle A-side B-side explication"}
+{"fact_id": "as0106", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Markdown suitability for ebook authoring and EPUB conversion tools"}
+{"fact_id": "as0106", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "markdown for making ebooks pandoc epub"}
+{"fact_id": "as0106", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "markdown ebook epub pandoc limits"}
+{"fact_id": "as0106", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "markdown ebook epub pandoc c'est bon?"}
+{"fact_id": "as0107", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "causes and remedies for fruit fly infestation in compost bins"}
+{"fact_id": "as0107", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to get rid of fruit flies in compost bin"}
+{"fact_id": "as0107", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "compost fruit fly fix"}
+{"fact_id": "as0107", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment enlever les fruit flies du compost"}
+{"fact_id": "as0108", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "does watching films aid language acquisition"}
+{"fact_id": "as0108", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "movies help learn a language?"}
+{"fact_id": "as0108", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "movies immersion pros cons"}
+{"fact_id": "as0108", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "watcher des films pour apprendre langue"}
+{"fact_id": "as0109", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "budget travel accommodation options couchsurfing hostel work house-sitting"}
+{"fact_id": "as0109", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "cheap places to crash while traveling ideas"}
+{"fact_id": "as0109", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "accommodation options list travel"}
+{"fact_id": "as0109", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "logement pas cher voyage couchsurfing hostel"}
+{"fact_id": "as0110", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "how to refer to a female friend without gendered noun English"}
+{"fact_id": "as0110", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to say girl friend not girlfriend"}
+{"fact_id": "as0110", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "girl friend vs girlfriend distinction"}
+{"fact_id": "as0110", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment dire amie fille en anglais pas girlfriend"}
+{"fact_id": "as0111", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Shepherd Book true identity Henry Evans Alliance spy backstory"}
+{"fact_id": "as0111", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "book's real name and how he became a preacher firefly"}
+{"fact_id": "as0111", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Book backstory Henry Evans Alliance spy"}
+{"fact_id": "as0111", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Book vrai nom Henry Evans spy Alliance histoire"}
+{"fact_id": "as0112", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "software options for alternate musical temperaments and tuning systems"}
+{"fact_id": "as0112", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "apps for weird tunings other than 12-tone"}
+{"fact_id": "as0112", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "alt tuning software list"}
+{"fact_id": "as0112", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "logiciel pour alt tunings temperament"}
+{"fact_id": "as0113", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "bicycle chain lubrication frequency guidelines"}
+{"fact_id": "as0113", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how often should i lube my bike chain"}
+{"fact_id": "as0113", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "chain lube interval"}
+{"fact_id": "as0113", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "c'est quand faut relube la chaine du bike"}
+{"fact_id": "as0114", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "FAA regulation on straight-in approach legality at non-towered airports"}
+{"fact_id": "as0114", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "is straight in landing legal uncontrolled airport"}
+{"fact_id": "as0114", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "straight-in legal 91.126 uncontrolled"}
+{"fact_id": "as0114", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "straight-in legal aeroport sans tower reglement"}
+{"fact_id": "as0115", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "optimal number of credit cards recommendation"}
+{"fact_id": "as0115", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how many credit cards should i actually have"}
+{"fact_id": "as0115", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "cards: how many needed"}
+{"fact_id": "as0115", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "combien de cartes de credit faut avoir"}
+{"fact_id": "as0116", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "wood versus plastic cutting board hygiene and material comparison"}
+{"fact_id": "as0116", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "wood vs plastic cutting board which one for meat"}
+{"fact_id": "as0116", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "cutting board material wood plastic glass"}
+{"fact_id": "as0116", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "c'est quoi le meilleur cutting board wood ou plastic"}
+{"fact_id": "as0117", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Kill Bill Beatrix Kiddo name reveal explanation Tarantino"}
+{"fact_id": "as0117", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why is bride's name bleeped kill bill vol 2 reveal"}
+{"fact_id": "as0117", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "kill bill name bleep reveal 4 identities"}
+{"fact_id": "as0117", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "kill bill nom bleepe Beatrix Kiddo raison"}
+{"fact_id": "as0118", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "why are polarized sunglasses insufficient for snow and UV protection"}
+{"fact_id": "as0118", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "snow goggles vs sunglasses UV glare"}
+{"fact_id": "as0118", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "snow blindness UV goggles category"}
+{"fact_id": "as0118", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "lunettes neige UV goggles category"}
+{"fact_id": "as0119", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "TF2 melee combat practice techniques and weapon timing"}
+{"fact_id": "as0119", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "tf2 melee practice tips bots medieval mode"}
+{"fact_id": "as0119", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "TF2 melee tips weapons Medieval Mode"}
+{"fact_id": "as0119", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "TF2 melee pratique tips medieval mode"}
+{"fact_id": "as0120", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "windshield ice prevention cover methods"}
+{"fact_id": "as0120", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to stop windshield icing up"}
+{"fact_id": "as0120", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "windshield ice cover fix"}
+{"fact_id": "as0120", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "windshield freeze cover comment faire"}
+{"fact_id": "as0121", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "sertraline withdrawal disclosure workplace advice"}
+{"fact_id": "as0121", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "that post about hiding sertraline withdrawal from work"}
+{"fact_id": "as0121", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "sertraline withdrawal work disclosure"}
+{"fact_id": "as0121", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "sevrage sertraline job disclosure conseils"}
+{"fact_id": "as0122", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "why was Slovenia's independence war shorter than Croatia and Bosnia's"}
+{"fact_id": "as0122", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why did slovenia's war end so fast compared to croatia bosnia"}
+{"fact_id": "as0122", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Slovenia homogeneity vs Croatia Bosnia ethnic mix war length"}
+{"fact_id": "as0122", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "pourquoi la guerre en Slovenie a dure juste 10 jours"}
+{"fact_id": "as0123", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Settlers of Catan resource-based strategy guide"}
+{"fact_id": "as0123", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "catan tips play your strengths"}
+{"fact_id": "as0123", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "catan strategy resources"}
+{"fact_id": "as0123", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "catan strategie resources fortes"}
+{"fact_id": "as0124", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "tomato trellis versus cage support methods comparison"}
+{"fact_id": "as0124", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "best way to trellis tomatoes instead of cages"}
+{"fact_id": "as0124", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "tomato trellis materials cage"}
+{"fact_id": "as0124", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "trellis tomates au lieu de cage"}
+{"fact_id": "as0125", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "did US weapons accidentally reach ISIS Benghazi Syria"}
+{"fact_id": "as0125", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "us guns accidentally ending up with isis"}
+{"fact_id": "as0125", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "ISIS US arms leakage Benghazi Syria"}
+{"fact_id": "as0125", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "armes US qui finissent chez ISIS accident"}
+{"fact_id": "as0126", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "methods of flavoring beer during brewing process"}
+{"fact_id": "as0126", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how do they make flavored beer taste like that"}
+{"fact_id": "as0126", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "beer flavoring methods boil malt extract"}
+{"fact_id": "as0126", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment ils flavor la bière pendant le brewing"}
+{"fact_id": "as0127", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "is ninjutsu classified as a martial art"}
+{"fact_id": "as0127", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "is ninjutsu actually a martial art thread"}
+{"fact_id": "as0127", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "ninjutsu martial art definition debate"}
+{"fact_id": "as0127", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "ninjutsu c'est-tu un vrai martial art"}
+{"fact_id": "as0128", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Buddhist teaching on non-attachment to the dharma itself"}
+{"fact_id": "as0128", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "that boat metaphor thing about letting go of buddhism"}
+{"fact_id": "as0128", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "kill the buddha boat metaphor detachment"}
+{"fact_id": "as0128", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "bouddhisme détachement métaphore bateau kayak"}
+{"fact_id": "as0129", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "staining before or after gluing joints tradeoffs"}
+{"fact_id": "as0129", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "stain vs glue order woodworking tips"}
+{"fact_id": "as0129", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "stain glue order joints sanding tape"}
+{"fact_id": "as0129", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "stain avant glue joints woodworking"}
+{"fact_id": "as0130", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "USTA rules on switching hands during tennis play"}
+{"fact_id": "as0130", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "is switching hands in tennis allowed"}
+{"fact_id": "as0130", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "tennis hand-switch rule racket"}
+{"fact_id": "as0130", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "switcher de main tennis legal ou pas"}
+{"fact_id": "as0131", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "origins and rhythmic distinctions between house and techno music"}
+{"fact_id": "as0131", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "house vs techno chicago detroit difference"}
+{"fact_id": "as0131", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "house techno origins bpm claps"}
+{"fact_id": "as0131", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "house techno difference chicago detroit swing"}
+{"fact_id": "as0132", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Kindle hidden picture viewer folder structure methods"}
+{"fact_id": "as0132", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to get pics on kindle old vs new"}
+{"fact_id": "as0132", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "kindle image viewer pictures folder Alt+Z"}
+{"fact_id": "as0132", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment mettre photos sur kindle folder pictures"}
+{"fact_id": "as0133", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "solvents for removing adhesive label residue"}
+{"fact_id": "as0133", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to get sticker glue off stuff"}
+{"fact_id": "as0133", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "label glue removal solvents"}
+{"fact_id": "as0133", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment enlever la glue des étiquettes"}
+{"fact_id": "as0134", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "recommended resources for learning European Spanish MOOCs podcasts"}
+{"fact_id": "as0134", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "good sites/podcasts for learning spanish from spain"}
+{"fact_id": "as0134", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "European Spanish resources list"}
+{"fact_id": "as0134", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "ressources pour apprendre le spanish d'Espagne"}
+{"fact_id": "as0135", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Maldives Inter Atoll Travel Permit history independent travel"}
+{"fact_id": "as0135", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "maldives permit thing 2018 diy travel"}
+{"fact_id": "as0135", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "Maldives IATP abolished 2018 outer islands"}
+{"fact_id": "as0135", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "Maldives permis IATP aboli voyager solo"}
+{"fact_id": "as0136", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "origin of \"Here Be Dragons\" Old English grammar subjunctive"}
+{"fact_id": "as0136", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why do they say here be dragons old english thing"}
+{"fact_id": "as0136", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "here be dragons origin grammar"}
+{"fact_id": "as0136", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "here be dragons origine vieux anglais dialecte"}
+{"fact_id": "as0137", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "Star Trek universal translator inconsistency and technical explanation"}
+{"fact_id": "as0137", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how does the star trek translator thing even work"}
+{"fact_id": "as0137", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "UT mechanism Darmok Enterprise brainwave"}
+{"fact_id": "as0137", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment ça marche le translator star trek Darmok"}
+{"fact_id": "as0138", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "effect of keyboard key count on classical repertoire limitations"}
+{"fact_id": "as0138", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "61 key keyboard limits which classical songs"}
+{"fact_id": "as0138", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "61 vs 73 vs 88 keys classical"}
+{"fact_id": "as0138", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "clavier 61 touches limite repertoire classique"}
+{"fact_id": "as0139", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "techniques for improving circular pedaling efficiency cycling"}
+{"fact_id": "as0139", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "tips to make pedal stroke smoother"}
+{"fact_id": "as0139", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "pedal stroke drills dead spot"}
+{"fact_id": "as0139", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "tips pedaling smooth single-leg drill"}
+{"fact_id": "as0140", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "why does FlightRadar24 not show general aviation VFR traffic"}
+{"fact_id": "as0140", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why cant i see small planes on flightaware"}
+{"fact_id": "as0140", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "GA visibility FlightAware FR24 VFR ADS-B"}
+{"fact_id": "as0140", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "pourquoi FR24 voit pas les petits avions VFR"}
+{"fact_id": "as0141", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "value of extended warranties versus self-insurance"}
+{"fact_id": "as0141", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "are extended warranties worth it or nah"}
+{"fact_id": "as0141", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "extended warranty worth it repair cost"}
+{"fact_id": "as0141", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "extended warranty ça vaut la peine ou pas"}
+{"fact_id": "as0142", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "technique for slicing mango around the pit"}
+{"fact_id": "as0142", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how do you cut a mango easily"}
+{"fact_id": "as0142", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "mango cut pit method"}
+{"fact_id": "as0142", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment couper une mangue sans mess"}
+{"fact_id": "as0143", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "why did James Bond franchise remove gadgets after Brosnan"}
+{"fact_id": "as0143", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "why bond stopped using gadgets after die another day"}
+{"fact_id": "as0143", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "bond gadgets reboot cause"}
+{"fact_id": "as0143", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "pourquoi Bond a moins de gadgets depuis Craig"}
+{"fact_id": "as0144", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "frostbite prevention and treatment guidance winter camping"}
+{"fact_id": "as0144", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "frostbite tips numb fingers warmers"}
+{"fact_id": "as0144", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "frostbite prevent treat rules"}
+{"fact_id": "as0144", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "frostbite prévenir doigts warmers thaw"}
+{"fact_id": "as0145", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "StarCraft 2 hotkey groups and macro management technique"}
+{"fact_id": "as0145", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "sc2 hotkey tips multitasking"}
+{"fact_id": "as0145", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "SC2 macro hotkeys audio space"}
+{"fact_id": "as0145", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "starcraft hotkey multitask franglais"}
+{"fact_id": "as0146", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "why not to tumble dry sneakers"}
+{"fact_id": "as0146", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "how to dry sneakers without dryer noise"}
+{"fact_id": "as0146", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "sneaker drying methods"}
+{"fact_id": "as0146", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "comment secher tes sneakers sans dryer"}
+{"fact_id": "as0147", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "does application submission time affect hiring decisions"}
+{"fact_id": "as0147", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "does it matter what time you apply for jobs"}
+{"fact_id": "as0147", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "application timestamp matter?"}
+{"fact_id": "as0147", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "c'est correct appliquer tard le soir pour une job?"}
+{"fact_id": "as0148", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "North Carolina Confederate troop numbers versus Virginia official count"}
+{"fact_id": "as0148", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "was NC or Virginia the state that sent the most confederate soldiers"}
+{"fact_id": "as0148", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "NC Confederate troops death toll Howard"}
+{"fact_id": "as0148", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "North Carolina soldats confédérés vs Virginia chiffres"}
+{"fact_id": "as0149", "author": "sonnet", "model_id": "sonnet", "condition": "formal", "text": "power plant game strategy capacity progression 1-2-3-4-5-6-6"}
+{"fact_id": "as0149", "author": "sonnet", "model_id": "sonnet", "condition": "casual", "text": "power grid game tips buying plants cheap early"}
+{"fact_id": "as0149", "author": "sonnet", "model_id": "sonnet", "condition": "terse", "text": "power plant strategy 17 capacity coal"}
+{"fact_id": "as0149", "author": "sonnet", "model_id": "sonnet", "condition": "franglais", "text": "power plant game strategie cheap plant turn order"}
