@@ -119,6 +119,38 @@ def self_recall(ds, roster_name, arm):
     emit(ds,"self_recall",roster_name,arm,K,chance,"bm25","pooled",pb,len(allB),inputs)
     emit(ds,"self_recall",roster_name,arm,K,chance,"residual","pooled",pr,len(allE),inputs)
 
+# ---------------------------------------------------------------- M5g fidelity-gated self-recall
+def self_recall_gated(ds, roster_name="core_local", arm=None):
+    """Same-content self-recall with the fidelity premise ENFORCED: drop any fact where a competitor's
+    note is Fable-flagged unfaithful (a drifted note is different content -> trivially self-identifiable,
+    which inflates raw self-pick). Requires results/<ds>/fidelity.jsonl; absent (e.g. #0 paraphrase,
+    drift≈0) it is a no-op and skipped. This is the parity-correct headline vs #0."""
+    arm=arm or ("default" if ds in englib.BASELINE else "free")
+    frows=englib.jl(os.path.join(englib.results_root(ds),"fidelity.jsonl"))
+    if not frows or "faithful" not in frows[0] or "author" not in frows[0]:
+        print(f"\n=== self_recall_gated · {ds}/{arm}: no per-fact fidelity gate (paraphrase drift≈0 — no-op, skip) ==="); return
+    faith={(r["fact_id"],r["author"]):r["faithful"] for r in frows}
+    authors=ROSTERS[ds][roster_name]; K=len(authors); chance=1.0/K
+    NOTE,RECALL=load_nr(ds,arm,authors); FACTS=englib.facts(ds)
+    selfE={a:[] for a in authors}; selfB={a:[] for a in authors}; used=0; dropped=0
+    for f in FACTS:
+        notes=[NOTE.get(a,{}).get(f) for a in authors]
+        if any(x is None for x in notes): continue
+        if not all(faith.get((f,a),True) for a in authors): dropped+=1; continue
+        used+=1; demb=englib.enc_p(notes); bm=englib.BM25([englib.tok(t) for t in notes])
+        for i,a in enumerate(authors):
+            q=RECALL.get(a,{}).get(f)
+            if q is None: continue
+            qe=englib.enc_q(q); selfE[a].append(1 if int(np.argmax(demb@qe))==i else 0); selfB[a].append(1 if int(np.argmax(bm.scores(englib.tok(q))))==i else 0)
+    allE=[x for a in authors for x in selfE[a]]; allB=[x for a in authors for x in selfB[a]]
+    if not allE: print(f"  [self_recall_gated {roster_name}/{arm}] no data"); return
+    e=englib.boot(allE); b=englib.boot(allB); r=englib.resid(allE,allB)
+    print(f"\n=== self_recall_gated · {ds} · {roster_name}/{arm} (K={K}, chance {chance:.3f}) — {used} faithful facts, {dropped} dropped for drift ===")
+    print(f"  POOLED: e5 {englib.fmt(e)}  bm25 {englib.fmt(b)}  resid {englib.fmt(r)}   (vs ungated & vs #0 baseline)")
+    inputs=[nf for nf,_ in _note_files(ds)]+["fidelity.jsonl"]
+    for sc,tp in [("e5",e),("bm25",b),("residual",r)]:
+        emit(ds,"self_recall_gated",roster_name,arm,K,chance,sc,"pooled",tp,len(allE),inputs,facts_clean=used,facts_dropped=dropped)
+
 # ---------------------------------------------------------------- M8 size ladder
 def size_ladder(ds, arm):
     authors=[a for a in ROSTERS[ds]["ladder"] if any(r.get("author")==a for r in englib.load(ds,_note_files(ds)[-1][0]))]
@@ -333,13 +365,13 @@ def fidelity(ds):
 
 # ---------------------------------------------------------------- driver
 ALL={"compression":compression,"stylometry":stylometry,"divergence":divergence,"authorship":authorship,
-     "tone_alignment":tone_alignment,"fidelity":fidelity}
+     "tone_alignment":tone_alignment,"fidelity":fidelity,"self_recall_gated":self_recall_gated}
 if __name__=="__main__":
     if len(sys.argv)<2: sys.exit("usage: analyze.py <dataset> [metric ...]")
     ds=sys.argv[1]; os.environ["DATASET"]=ds
     if ds not in ROSTERS: sys.exit(f"unknown dataset {ds}; known: {list(ROSTERS)}")
     sys.stdout.reconfigure(encoding="utf-8",errors="replace")
-    which=sys.argv[2:] or ["self_recall","size_ladder","compression","stylometry","divergence","authorship","tone_alignment","fidelity"]
+    which=sys.argv[2:] or ["self_recall","self_recall_gated","size_ladder","compression","stylometry","divergence","authorship","tone_alignment","fidelity"]
     print(f"### analyze {ds} @ git {GIT} — metrics: {which}")
     for m in which:
         if m=="self_recall":

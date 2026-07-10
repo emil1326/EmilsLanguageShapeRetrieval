@@ -81,18 +81,22 @@ The study now spans two note tasks — **#0 paraphrase** (150 MS MARCO one-sente
 | self-pick, matched K=3 | #0 paraphrase | #1 summarization | Δ |
 |---|---|---|---|
 | source length (median words) | 63 | 731 | ×11.6 |
-| e5 self-pick | 0.498 | 0.751 | **+0.253** |
-| bm25 self-pick | 0.436 | 0.707 | **+0.271** |
+| e5 self-pick | 0.498 | 0.751 | +0.253 |
+| bm25 self-pick | 0.436 | 0.707 | +0.271 |
+| **e5 — fidelity-gated** | 0.498 (drift≈0) | **0.697** (n=76 faithful) | **+0.200** |
+| **bm25 — fidelity-gated** | 0.436 | **0.667** | **+0.231** |
 | residual (e5−bm25) | +0.062 | +0.044 | flat |
 
-**What grows, and what it means.** Under ~11× compression a model finds its own note **≈3 times in 4** (2.25× chance) versus ~½ under paraphrase — but **both** the meaning scorer (e5, +0.253) and the word scorer (bm25, +0.271) rise **together**, and the paraphrase-invariant *residual stays flat*. So the fingerprint that compression unlocks is **lexical** — word choice and what each model keeps — exactly what a paraphrase-invariant embedder is built to discount. Two caveats bound the claim honestly: (i) the recall query is written *from the note it must find*, so part of this self-pick is note→query **derivation echo**, not voice per se — with passage-derived queries the effect collapses to chance (§6.4); (ii) being lexical, "authorial fingerprint" here means *identifiable phrasing*, not paraphrase-invariant geometry.
+**The fidelity gate (why the gated row is the honest one).** The #1 local models drift on ~1/4 of their summaries (§6.1 note; Llama/Qwen ≈0.73 faithful). A *drifted* note is **different content**, so it is trivially self-identifiable — which inflates raw self-pick exactly where drift happens. Since #0 is effectively drift-free (paraphrase), the ungated #0↔#1 comparison is not the *same* calculation. The parity-correct comparison drops any fact where a competitor's note is Fable-flagged unfaithful (n=76/150 survive): e5 **0.498 → 0.697** — the ungated 0.751 was modestly inflated, but **the jump survives the gate** (`analyze.py self_recall_gated`).
+
+**What grows, and what it means.** Under ~11× compression a model finds its own note roughly **7 times in 10** (gated; 2.1× chance) versus ~½ under paraphrase — but **both** the meaning scorer (e5) and the word scorer (bm25) rise **together**, and the paraphrase-invariant *residual stays flat* (+0.062 → +0.044). So the fingerprint that compression unlocks is **lexical** — word choice and what each model keeps — exactly what a paraphrase-invariant embedder is built to discount. Two caveats bound the claim: (i) the recall query is written *from the note it must find*, so part of this self-pick is note→query **derivation echo**, not voice per se — with passage-derived queries the effect collapses to chance (§6.4); (ii) being lexical, "authorial fingerprint" here means *identifiable phrasing*, not paraphrase-invariant geometry.
 
 **Parity across the other metrics** (each computed on both datasets; full table in [`../results/cross_dataset.md`](../results/cross_dataset.md)):
 
 - **Tone-matching is lexical in both** (residual −0.056 / −0.058): matching a note's register lifts self-pick, but bm25 ≥ e5 — the embedder discounts the match — regardless of task.
 - **Human-vs-AI authorship is lexical in both** (residual −0.213 / −0.120): the human query prefers the human note above chance, but only on word-overlap; no semantic authorship bonus.
 - **Claude-voice homogeneity holds in both, attenuating** (within-Claude minus within-local style distance −1.43 → −0.53): the §8.2 caveat is real in both tasks, but the gap shrinks ~63% once summarization gives Claude room to impose a voice — weakening, not proving, the "harness artifact" reading of the within-Claude null.
-- **Size behaves oppositely** (e5-self vs log-params r = −0.04 / +0.60): bigger models write more *semantically* distinct summaries, but not paraphrases. Both trends lean on the disqualified 0.5B rung (§6.4) — flagged.
+- **Size: bigger models self-pick more under summarization, but on both scorers** (e5-self vs log-params r = −0.04 #0 / +0.60 #1). Dropping the disqualified 0.5B rung (§6.4), the #1 e5 trend *strengthens* to +0.72 — **but bm25 also rises to +0.37**, so it is *not* a clean lexical→semantic shift; both scorers climb with size (largely lexically). Any trend anchored on 0.5B is unsafe and is flagged, not headlined.
 - **Fidelity diverges** (Fable-5 blinded, #1 free arm): Claude 0.95–0.97 faithful, but **Llama/Qwen drift on ~1/4 of their summaries** (≈0.73). This corrects §6.1's earlier unsupported "local comparably high," and it is a caveat on local self-pick — part of a local model's self-recall is recalling its own *drifted* content.
 
 The reconciliation of every prior number — and why the earlier #1 layer failed to reproduce (in-place file mutation changed a competition's K and a z-basis) — is in [`../results/reconciliation.md`](../results/reconciliation.md) and [`../docs/decisions/0005-reconciliation-and-parity-reorg.md`](../docs/decisions/0005-reconciliation-and-parity-reorg.md).
@@ -230,7 +234,7 @@ A model finds its *own* summary among identical-content rivals **~0.72–0.75 of
 
 **A methodological correction.** Our earlier headline metric — the residual `e5 − BM25` — is the wrong lens for *"is there shape."* It reports only the sliver e5 catches *beyond* word-overlap, and by subtracting BM25 it discards the very signal (~0.72) that matters. When **both** a meaning-scorer and a word-scorer independently show the same self-pick bias, that is *robust* evidence of a real fingerprint — a bias only one saw would be the anomaly. So the honest reading of dataset #1 is **not** "no shape" (the null residual) but **"a strong authorial fingerprint that lives predominantly in the lexicon"** — word choice, phrasing, what is kept — which a paraphrase-invariant embedder is *built* to discount, which is exactly why the residual stays flat. This does not overturn the earlier arms; it re-frames them: the **residual** measures the narrow paraphrase-invariant slice (small in both tasks), while the **self-pick rate** measures the full fingerprint (small under paraphrase ≈0.50, large under summarization ≈0.72). We now lead with the self-pick rates.
 
-**In progress:** the qwen2.5 size ladder (0.5–14B) and the Claude tier (haiku/sonnet/opus) on this dataset; the tone conditions and a second-family ladder are candidate follow-ups.
+**Now complete (see §6.0 for the cross-dataset view).** The qwen2.5 size ladder, the Claude tier (haiku/sonnet — opus remains ask-first), the tone conditions, and a blinded fidelity gate have all been run on this dataset through the same engine. The headline above is the ungated trio number; the **fidelity-gated** parity-correct figure is e5 0.697 (§6.0). A second-family ladder and the raw-API Claude replication (§8.2) remain the open follow-ups.
 
 ## 7. Related work *(summary; full map with links in [`../docs/brief.md`](../docs/brief.md) §7)*
 

@@ -71,19 +71,27 @@ def main():
     c0=g(L0,"compression","source","-","words","source_median"); c1=g(L1,"compression","source","-","words","source_median")
     e0=gci(L0,"self_recall","core_local","default","e5"); b0=gci(L0,"self_recall","core_local","default","bm25"); r0=gci(L0,"self_recall","core_local","default","residual")
     e1=gci(L1,"self_recall","core_local","free","e5");    b1=gci(L1,"self_recall","core_local","free","bm25");    r1=gci(L1,"self_recall","core_local","free","residual")
+    ge1=gci(L1,"self_recall_gated","core_local","free","e5"); gb1=gci(L1,"self_recall_gated","core_local","free","bm25")
+    grow=L1.get(("self_recall_gated","core_local","free","e5","pooled")); gclean=grow.get("facts_clean") if grow else "?"
     md+=["## 1. Self-pick rises sharply with compression — but the rise is lexical (matched K=3)\n",
          "| quantity | #0 paraphrase | #1 summarization | Δ |",
          "|---|---|---|---|",
          f"| source length (median words) | {c0:.0f} | {c1:.0f} | ×{c1/c0:.1f} |",
          f"| e5 self-pick | {e0[0]:.3f} [{e0[1]:.3f},{e0[2]:.3f}] | {e1[0]:.3f} [{e1[1]:.3f},{e1[2]:.3f}] | **{e1[0]-e0[0]:+.3f}** |",
          f"| bm25 self-pick | {b0[0]:.3f} [{b0[1]:.3f},{b0[2]:.3f}] | {b1[0]:.3f} [{b1[1]:.3f},{b1[2]:.3f}] | **{b1[0]-b0[0]:+.3f}** |",
-         f"| residual (e5−bm25) | {r0[0]:+.3f} [{r0[1]:+.3f},{r0[2]:+.3f}] | {r1[0]:+.3f} [{r1[1]:+.3f},{r1[2]:+.3f}] | {r1[0]-r0[0]:+.3f} |",
-         f"| self-pick ÷ chance (e5) | {e0[0]/(1/3):.2f}× | {e1[0]/(1/3):.2f}× | |\n",
-         f"**Read:** {c1/c0:.0f}× more compression lifts e5 self-pick {e1[0]-e0[0]:+.3f} and bm25 {b1[0]-b0[0]:+.3f} — they",
-         "rise **together**, so the fingerprint that compression unlocks is **lexical** (word choice / what's kept).",
-         f"The paraphrase-invariant residual stays small in both ({r0[0]:+.3f} → {r1[0]:+.3f}). This is the reframe,",
-         "now clean and at matched K.\n"]
-    out["self_pick_vs_compression"]={"compression_x":c1/c0,"e5":[e0,e1],"bm25":[b0,b1],"residual":[r0,r1]}
+         f"| **e5 self-pick — FIDELITY-GATED** | {e0[0]:.3f} (drift≈0) | **{ge1[0]:.3f}** [{ge1[1]:.3f},{ge1[2]:.3f}] (n={gclean} faithful) | **{ge1[0]-e0[0]:+.3f}** |",
+         f"| **bm25 self-pick — FIDELITY-GATED** | {b0[0]:.3f} | **{gb1[0]:.3f}** [{gb1[1]:.3f},{gb1[2]:.3f}] | **{gb1[0]-b0[0]:+.3f}** |",
+         f"| residual (e5−bm25) | {r0[0]:+.3f} [{r0[1]:+.3f},{r0[2]:+.3f}] | {r1[0]:+.3f} [{r1[1]:+.3f},{r1[2]:+.3f}] | {r1[0]-r0[0]:+.3f} |\n",
+         "**The comparability fix (fidelity gate).** #1's local models drift on ~1/4 of summaries; a drifted note is",
+         "*different* content, so it is trivially self-identifiable — inflating raw self-pick exactly where drift",
+         f"happens. #0 is effectively drift-free (paraphrase). So the parity-correct comparison drops any fact where a",
+         f"competitor drifted (n={gclean}/150 survive): e5 **{e0[0]:.3f} → {ge1[0]:.3f}** (ungated was {e1[0]:.3f} — modestly",
+         "inflated). The jump **survives** the gate.\n",
+         f"**Read:** {c1/c0:.0f}× more compression lifts self-pick sharply and **both scorers rise together** (gated e5",
+         f"{ge1[0]:.3f}, bm25 {gb1[0]:.3f}), so the fingerprint compression unlocks is **lexical** (word choice / what's",
+         f"kept); the paraphrase-invariant residual stays small in both ({r0[0]:+.3f} → {r1[0]:+.3f}). Caveat: the recall",
+         "query is written *from* the note it must find, so part of the self-pick is note→query derivation, not voice.\n"]
+    out["self_pick_vs_compression"]={"compression_x":c1/c0,"e5":[e0,e1],"bm25":[b0,b1],"residual":[r0,r1],"gated_e5":ge1,"gated_bm25":gb1,"gated_n":gclean}
 
     # 2) stylometry flip
     sc0=g(L0,"stylometry","within_claude_default","default","z_distance","mean"); sl0=g(L0,"stylometry","within_local_default","default","z_distance","mean")
@@ -101,14 +109,21 @@ def main():
          "harness-artifact reading of the within-Claude null. (#1 Claude = haiku/sonnet, 1 pair; #0 = 3 pairs — opus pending.)\n"]
     out["stylometry_flip"]={"within_claude":[sc0,sc1],"within_local":[sl0,sl1]}
 
-    # 3) size ladder contrast
-    t0=g(L0,"size_ladder_trend","ladder","default","e5","pearson_r_logsize")
-    t1=g(L1,"size_ladder_trend","ladder","free","e5","pearson_r_logsize")
-    md+=["## 3. Size behaves oppositely by task (both lean on the invalid 0.5B rung — flagged)\n",
+    # 3) size ladder contrast — with AND without the invalid 0.5B rung
+    def trend_excl_small(L, arm, scorer):
+        rows=[(r["params_b"],r["value"]) for k,r in L.items() if k[0]=="size_ladder" and k[2]==arm and k[3]==scorer and r.get("params_b",0)>=1.0]
+        if len(rows)<3: return float("nan")
+        rows.sort(); lp=np.log([p for p,_ in rows]); y=np.array([v for _,v in rows])
+        return float(np.corrcoef(lp,y)[0,1]) if np.std(y)>0 else float("nan")
+    t0=g(L0,"size_ladder_trend","ladder","default","e5","pearson_r_logsize"); t1=g(L1,"size_ladder_trend","ladder","free","e5","pearson_r_logsize")
+    t1e=trend_excl_small(L1,"free","e5"); t1b=trend_excl_small(L1,"free","bm25")
+    md+=["## 3. Size: bigger models self-pick more under summarization — but on BOTH scorers (0.5B is invalid)\n",
          f"- #0 paraphrase: e5 self-pick vs log(size) r = **{t0:+.2f}** (flat; residual is an inverted-U, peak ~3B).",
-         f"- #1 summarization: e5 self-pick vs log(size) r = **{t1:+.2f}** (rises — bigger models write more semantically distinct summaries).",
-         "- Caveat: qwen2.5:0.5b regurgitates (<2B summarization floor, 0004 Part 8); it anchors the small end of both. Trend excluding it is the honest read.\n"]
-    out["size_trend"]={"e5_r_logsize":[t0,t1]}
+         f"- #1 summarization: e5 r = **{t1:+.2f}** including 0.5B; **{t1e:+.2f}** excluding it.",
+         f"- **But excluding 0.5B, BM25 also rises: r = {t1b:+.2f}.** So it is *not* a clean lexical→semantic shift — both",
+         "  scorers climb with size; the honest read is bigger models self-pick more, largely lexically.",
+         "- qwen2.5:0.5b regurgitates (<2B summarization floor, 0004 Part 8), so any trend *anchored* on it is unsafe — flagged, not headlined.\n"]
+    out["size_trend"]={"e5_r_logsize":[t0,t1],"e5_r_excl05b":t1e,"bm25_r_excl05b":t1b}
 
     # 3b) tone alignment parity
     te0=gci(L0,"tone_alignment","claude_tones","-","e5"); tb0=gci(L0,"tone_alignment","claude_tones","-","bm25"); tr0=gci(L0,"tone_alignment","claude_tones","-","residual")

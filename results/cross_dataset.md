@@ -10,13 +10,20 @@ voice, own-note recall, chance 1/3. #1-ctrl is #1-internal only (paraphrase has 
 | source length (median words) | 63 | 731 | ×11.6 |
 | e5 self-pick | 0.498 [0.453,0.544] | 0.751 [0.711,0.791] | **+0.253** |
 | bm25 self-pick | 0.436 [0.391,0.482] | 0.707 [0.664,0.749] | **+0.271** |
+| **e5 self-pick — FIDELITY-GATED** | 0.498 (drift≈0) | **0.697** [0.636,0.754] (n=76 faithful) | **+0.200** |
+| **bm25 self-pick — FIDELITY-GATED** | 0.436 | **0.667** [0.605,0.728] | **+0.231** |
 | residual (e5−bm25) | +0.062 [+0.002,+0.120] | +0.044 [-0.002,+0.089] | -0.018 |
-| self-pick ÷ chance (e5) | 1.49× | 2.25× | |
 
-**Read:** 12× more compression lifts e5 self-pick +0.253 and bm25 +0.271 — they
-rise **together**, so the fingerprint that compression unlocks is **lexical** (word choice / what's kept).
-The paraphrase-invariant residual stays small in both (+0.062 → +0.044). This is the reframe,
-now clean and at matched K.
+**The comparability fix (fidelity gate).** #1's local models drift on ~1/4 of summaries; a drifted note is
+*different* content, so it is trivially self-identifiable — inflating raw self-pick exactly where drift
+happens. #0 is effectively drift-free (paraphrase). So the parity-correct comparison drops any fact where a
+competitor drifted (n=76/150 survive): e5 **0.498 → 0.697** (ungated was 0.751 — modestly
+inflated). The jump **survives** the gate.
+
+**Read:** 12× more compression lifts self-pick sharply and **both scorers rise together** (gated e5
+0.697, bm25 0.667), so the fingerprint compression unlocks is **lexical** (word choice / what's
+kept); the paraphrase-invariant residual stays small in both (+0.062 → +0.044). Caveat: the recall
+query is written *from* the note it must find, so part of the self-pick is note→query derivation, not voice.
 
 ## 2. Claude-voice homogeneity holds in both datasets — but attenuates under summarization
 
@@ -32,11 +39,13 @@ compression: given room to impose a summary voice, Claude's tiers diverge more t
 1-sentence paraphrase. So the homogeneity is real but partly task-induced, weakening (not proving) the
 harness-artifact reading of the within-Claude null. (#1 Claude = haiku/sonnet, 1 pair; #0 = 3 pairs — opus pending.)
 
-## 3. Size behaves oppositely by task (both lean on the invalid 0.5B rung — flagged)
+## 3. Size: bigger models self-pick more under summarization — but on BOTH scorers (0.5B is invalid)
 
 - #0 paraphrase: e5 self-pick vs log(size) r = **-0.04** (flat; residual is an inverted-U, peak ~3B).
-- #1 summarization: e5 self-pick vs log(size) r = **+0.60** (rises — bigger models write more semantically distinct summaries).
-- Caveat: qwen2.5:0.5b regurgitates (<2B summarization floor, 0004 Part 8); it anchors the small end of both. Trend excluding it is the honest read.
+- #1 summarization: e5 r = **+0.60** including 0.5B; **+0.72** excluding it.
+- **But excluding 0.5B, BM25 also rises: r = +0.37.** So it is *not* a clean lexical→semantic shift — both
+  scorers climb with size; the honest read is bigger models self-pick more, largely lexically.
+- qwen2.5:0.5b regurgitates (<2B summarization floor, 0004 Part 8), so any trend *anchored* on it is unsafe — flagged, not headlined.
 
 ## 3b. Tone-matching is lexical in BOTH datasets (register alignment; chance ¼)
 
