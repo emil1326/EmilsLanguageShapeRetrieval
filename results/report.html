@@ -168,7 +168,8 @@
           <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">self-pick residual (e5&minus;bm25)</td><td style="padding:7px 10px;">+.062</td><td style="padding:7px 10px;">+.044</td><td style="padding:7px 10px;color:var(--muted);">paraphrase-invariant slice: flat &amp; small</td></tr>
           <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">tone-match residual</td><td style="padding:7px 10px;">&minus;.056</td><td style="padding:7px 10px;">&minus;.058</td><td style="padding:7px 10px;color:var(--muted);"><span class="tag lex">lexical</span> in both</td></tr>
           <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">human-vs-AI authorship residual</td><td style="padding:7px 10px;">&minus;.213</td><td style="padding:7px 10px;">&minus;.120</td><td style="padding:7px 10px;color:var(--muted);"><span class="tag lex">lexical</span> in both</td></tr>
-          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">Claude&minus;local style distance</td><td style="padding:7px 10px;">&minus;1.43</td><td style="padding:7px 10px;">&minus;0.53</td><td style="padding:7px 10px;color:var(--muted);">Claude tighter in both; gap shrinks ~63%</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">within-Claude self-recall residual</td><td style="padding:7px 10px;">&minus;.009</td><td style="padding:7px 10px;">&minus;.007</td><td style="padding:7px 10px;color:var(--muted);"><span class="tag nul">null</span> in both (full opus/sonnet/haiku)</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">Claude&minus;local style distance</td><td style="padding:7px 10px;">&minus;1.43</td><td style="padding:7px 10px;">&minus;0.23</td><td style="padding:7px 10px;color:var(--muted);">Claude tighter in both; gap shrinks ~85%</td></tr>
           <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">size trend (e5-self vs log-params)</td><td style="padding:7px 10px;">r=&minus;.04</td><td style="padding:7px 10px;">r=+.60</td><td style="padding:7px 10px;color:var(--muted);">opposite by task (0.5B rung invalid)</td></tr>
           <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">fidelity (Fable-5, faithful rate)</td><td style="padding:7px 10px;color:var(--muted);">n/a (~1&times;)</td><td style="padding:7px 10px;">Claude .95&ndash;.97 &middot; <b style="color:var(--neg)">Llama/Qwen .73</b></td><td style="padding:7px 10px;color:var(--muted);">local models drift under compression</td></tr>
           </tbody>
@@ -285,6 +286,36 @@
       <div class="col">
         <p>Claude&rsquo;s three voices are ~17% closer together than the local models&rsquo; (7.09 vs 8.52). <b>The cause is unresolved</b>: it could be the shared generation harness, or Claude genuinely being one tight family, or both &mdash; and we can&rsquo;t separate them without raw-API access. It&rsquo;s not a flattening, though: a single Claude model moves as far across its own tones (7.74) as the three differ by default.</p>
         <p class="muted">The consequence is asymmetric: the <em>positive</em> result (Qwen, Llama) is on harness-free local models and stands. Only the within-Claude <em>null</em> carries this caveat &mdash; read it as &ldquo;absent <em>or</em> suppressed.&rdquo;</p>
+      </div>
+    </section>
+
+    <!-- Ftone: register alignment -->
+    <section class="finding">
+      <div class="col">
+        <div class="kicker"><span class="n">&#9733;</span><span>Register alignment &middot; both datasets</span></div>
+        <h2 class="serif">Matching a note&rsquo;s register helps you find it &mdash; but it&rsquo;s the words, not the meaning.</h2>
+        <p>Beyond a model&rsquo;s natural voice, we <em>manufacture</em> shape: each Claude tier (opus/sonnet/haiku) writes every note four more times &mdash; <b>formal</b>, <b>casual</b>, <b>terse</b>, and Quebec <b>franglais</b>. Then a register-matched query has to pick its own register&rsquo;s note out of the four (chance &frac14;). Same test on both datasets.</p>
+      </div>
+      <div class="fig reveal">
+        <h3>Register-matched self-pick, e5 vs BM25 &mdash; per register, both datasets</h3>
+        <div class="sub">A tone-X query picking the tone-X note among the 4 registers. Chance = 0.25. Where <b style="color:var(--bm)">BM25</b> &ge; <b style="color:var(--e5)">e5</b>, the match is lexical.</div>
+        <div class="chart-scroll">
+        <table class="mono" style="width:100%;border-collapse:collapse;font-size:13.5px;">
+          <thead><tr style="text-align:left;color:var(--faint);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;">
+            <th style="padding:7px 10px;">register</th><th style="padding:7px 10px;">#0 e5 / bm25</th><th style="padding:7px 10px;">#1 e5 / bm25</th><th style="padding:7px 10px;">reading</th></tr></thead>
+          <tbody>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">formal</td><td style="padding:7px 10px;">.71 / .70</td><td style="padding:7px 10px;">.72 / .74</td><td style="padding:7px 10px;color:var(--muted);">strong, roughly tied</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">casual</td><td style="padding:7px 10px;">.37 / .34</td><td style="padding:7px 10px;">.50 / <b style="color:var(--bm)">.64</b></td><td style="padding:7px 10px;color:var(--muted);">weakest &mdash; casual voices blur together</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">terse</td><td style="padding:7px 10px;"><b style="color:var(--e5)">.25</b> / <b style="color:var(--bm)">.44</b></td><td style="padding:7px 10px;">.65 / .75</td><td style="padding:7px 10px;color:var(--muted);">terse strips meaning &rarr; only words remain</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:7px 10px;">franglais</td><td style="padding:7px 10px;">.64 / .72</td><td style="padding:7px 10px;"><b style="color:var(--e5)">.82</b> / <b style="color:var(--bm)">.86</b></td><td style="padding:7px 10px;color:var(--muted);">strongest &mdash; French tokens are unmistakable</td></tr>
+          <tr style="border-top:1px solid var(--hair);font-weight:600;"><td style="padding:7px 10px;">pooled residual (e5&minus;bm25)</td><td style="padding:7px 10px;">&minus;.056</td><td style="padding:7px 10px;">&minus;.073</td><td style="padding:7px 10px;color:var(--muted);">lexical in both</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <div class="legend"><span><i class="swatch-e5"></i>e5 (meaning)</span><span><i class="swatch-bm"></i>BM25 (words)</span></div>
+      </div>
+      <div class="col">
+        <p>Register-matching clearly aids retrieval &mdash; but on nearly every register the keyword scorer meets or beats the meaning scorer, so the <b>pooled residual is negative in both datasets</b> (&minus;.056, &minus;.073). The semantic retriever <em>discounts</em> the match. <b>Franglais</b> is the most self-contained register (its French tokens are hard to confuse), and <b>terse</b> is where e5 struggles most &mdash; stripping a note to keywords removes exactly the meaning e5 leans on, leaving only the words BM25 reads. Manufactured shape, like the authorial fingerprint, lives in the lexicon.</p>
       </div>
     </section>
 

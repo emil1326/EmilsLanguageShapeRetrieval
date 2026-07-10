@@ -29,15 +29,15 @@ query is written *from* the note it must find, so part of the self-pick is note�
 
 | within-group style distance (z-basis incl. tones, both) | #0 paraphrase | #1 summarization |
 |---|---|---|
-| within-Claude | 7.09 | 8.60 |
-| within-local | 8.52 | 9.13 |
-| Claude − local | **-1.43** (Claude tighter) | **-0.53** (Claude still tighter) |
+| within-Claude | 7.09 | 8.99 |
+| within-local | 8.52 | 9.21 |
+| Claude − local | **-1.43** (Claude tighter) | **-0.23** (Claude still tighter) |
 
 **Read:** the §8.2 caveat — Claude's natural voices cluster more tightly than the locals' — **holds in
-both tasks** (-1.43 → -0.53), but the gap **shrinks by ~63%** under real
+both tasks** (-1.43 → -0.23), but the gap **shrinks by ~84%** under real
 compression: given room to impose a summary voice, Claude's tiers diverge more than they do on a
 1-sentence paraphrase. So the homogeneity is real but partly task-induced, weakening (not proving) the
-harness-artifact reading of the within-Claude null. (#1 Claude = haiku/sonnet, 1 pair; #0 = 3 pairs — opus pending.)
+harness-artifact reading of the within-Claude null. (Full opus/sonnet/haiku tier on both — a fair 3-pair comparison.)
 
 ## 3. Size: bigger models self-pick more under summarization — but on BOTH scorers (0.5B is invalid)
 
@@ -51,13 +51,13 @@ harness-artifact reading of the within-Claude null. (#1 Claude = haiku/sonnet, 1
 
 | tone-match self-pick | #0 paraphrase (passage-q) | #1 summarization (recall-q) |
 |---|---|---|
-| e5 | 0.492 | 0.642 |
-| bm25 | 0.548 | 0.700 |
-| residual (e5−bm25) | **-0.056** [-0.081,-0.031] | **-0.058** [-0.089,-0.027] |
+| e5 | 0.492 | 0.673 |
+| bm25 | 0.548 | 0.746 |
+| residual (e5−bm25) | **-0.056** [-0.081,-0.031] | **-0.073** [-0.098,-0.049] |
 
 **Read:** deliberately matching a note's register raises self-pick, but **bm25 ≥ e5 in both** —
 the semantic embedder *discounts* the match. The residual is near-identical across tasks
-(-0.056 vs -0.058): manufactured shape is lexical regardless of compression. (Query type
+(-0.056 vs -0.073): manufactured shape is lexical regardless of compression. (Query type
 differs — #0 passage-derived, #1 note-recall — so compare the residual sign/size, not the raw rate.)
 
 ## 3c. Fidelity gate (M1, Fable-5 blinded) — the same-content premise is weaker for local models

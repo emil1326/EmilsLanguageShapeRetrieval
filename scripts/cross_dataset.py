@@ -106,7 +106,7 @@ def main():
          f"both tasks** ({sc0-sl0:+.2f} → {sc1-sl1:+.2f}), but the gap **shrinks by ~{(1-(sl1-sc1)/(sl0-sc0))*100:.0f}%** under real",
          "compression: given room to impose a summary voice, Claude's tiers diverge more than they do on a",
          "1-sentence paraphrase. So the homogeneity is real but partly task-induced, weakening (not proving) the",
-         "harness-artifact reading of the within-Claude null. (#1 Claude = haiku/sonnet, 1 pair; #0 = 3 pairs — opus pending.)\n"]
+         "harness-artifact reading of the within-Claude null. (Full opus/sonnet/haiku tier on both — a fair 3-pair comparison.)\n"]
     out["stylometry_flip"]={"within_claude":[sc0,sc1],"within_local":[sl0,sl1]}
 
     # 3) size ladder contrast — with AND without the invalid 0.5B rung

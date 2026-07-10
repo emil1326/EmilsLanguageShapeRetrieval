@@ -34,8 +34,8 @@ ROSTERS = {
     "answersumm": {
         "arms":       ["free", "ctrl"],                              # dual-arm (0004 Part 6)
         "core_local": ["llama3.2:3b", "qwen3.5:4b", "gemma4:e2b"],
-        "claude":     ["haiku", "sonnet"],                           # opus pending (ask-first)
-        "all":        ["llama3.2:3b", "qwen3.5:4b", "gemma4:e2b", "haiku", "sonnet"],
+        "claude":     ["haiku", "sonnet", "opus"],                   # full tier (opus generated 2026-07-10)
+        "all":        ["llama3.2:3b", "qwen3.5:4b", "gemma4:e2b", "haiku", "sonnet", "opus"],
         "ladder":     ["qwen2.5:0.5b", "qwen2.5:1.5b", "qwen2.5:3b", "qwen2.5:7b", "qwen2.5:14b"],
         "tones":      ["formal", "casual", "terse", "franglais"],    # pending generation
         "excluded":   ["qwen3.5:9b"],                                # orphan — never in any competition
