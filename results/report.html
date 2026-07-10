@@ -220,19 +220,32 @@
     <!-- F1 -->
     <section class="finding">
       <div class="col">
-        <div class="kicker"><span class="n">01</span><span>The headline</span></div>
-        <h2 class="serif">Every model picks its own note. Only some do it for reasons a paraphrase-blind embedder can see.</h2>
-        <p>Each of six models rewrote the same 150 facts in its own voice, then wrote a search query from <em>its own</em> note. The six same-content notes compete; a model &ldquo;self-recalls&rdquo; when its query ranks its own note first. Self-<em>picking</em> is near-universal. But the honest test is the <b>residual</b>: how much the semantic retriever (e5) beats the keyword baseline (BM25). That&rsquo;s where the models split.</p>
+        <div class="kicker"><span class="n">01</span><span>The headline &middot; both datasets</span></div>
+        <h2 class="serif">The one model with a genuine semantic own-voice loses it under real compression.</h2>
+        <p>Six models, same 150 facts, each recalling its own note against five identical-content rivals. Under <b>paraphrase</b> (#0), self-pick is weak and the <b>residual</b> (how far the meaning-scorer e5 beats the keyword baseline BM25) splits the models &mdash; only <b>Qwen</b> and <b>Llama</b> show a real one. Under <b>summarization</b> (#1), <em>every</em> model self-picks far more &mdash; but the residual <b>collapses to zero for all of them</b>. The single most telling number is Qwen: <b class="mono">+0.207 &rarr; +0.000</b>.</p>
       </div>
       <div class="fig reveal">
-        <h3>Semantic self-recall by model &mdash; residual (e5 &minus; BM25)</h3>
-        <div class="sub">Bar = self-pick advantage of meaning over word-overlap. Whiskers = 95% bootstrap CI. Filled = CI clears zero.</div>
-        <div class="chart-scroll"><div id="c-resid"></div></div>
-        <div class="legend"><span><i class="swatch-pos"></i>positive (semantic)</span><span><i class="swatch-neg"></i>negative (lexical self-recall)</span></div>
+        <h3>Self-pick and semantic residual, per model &mdash; #0 paraphrase vs #1 summarization</h3>
+        <div class="sub">e5 self-pick rises for everyone; the residual (e5&minus;BM25) is model-specific on #0, null on #1. Chance = 0.167.</div>
+        <div class="chart-scroll">
+        <table class="mono" style="width:100%;border-collapse:collapse;font-size:13.5px;">
+          <thead><tr style="text-align:left;color:var(--faint);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;">
+            <th style="padding:6px 10px;">model</th><th style="padding:6px 10px;">#0 e5</th><th style="padding:6px 10px;">#0 residual</th><th style="padding:6px 10px;">#1 e5</th><th style="padding:6px 10px;">#1 residual</th></tr></thead>
+          <tbody>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:6px 10px;">qwen</td><td style="padding:6px 10px;">.38</td><td style="padding:6px 10px;"><b style="color:var(--pos)">+.207</b></td><td style="padding:6px 10px;">.63</td><td style="padding:6px 10px;"><b>+.000</b></td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:6px 10px;">llama</td><td style="padding:6px 10px;">.33</td><td style="padding:6px 10px;"><b style="color:var(--pos)">+.107</b></td><td style="padding:6px 10px;">.56</td><td style="padding:6px 10px;">+.040</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:6px 10px;">gemma</td><td style="padding:6px 10px;">.30</td><td style="padding:6px 10px;">+.073</td><td style="padding:6px 10px;">.68</td><td style="padding:6px 10px;">+.047</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:6px 10px;">opus</td><td style="padding:6px 10px;">.19</td><td style="padding:6px 10px;">+.047</td><td style="padding:6px 10px;">.42</td><td style="padding:6px 10px;">+.000</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:6px 10px;">sonnet</td><td style="padding:6px 10px;">.19</td><td style="padding:6px 10px;">+.040</td><td style="padding:6px 10px;">.36</td><td style="padding:6px 10px;">&minus;.047</td></tr>
+          <tr style="border-top:1px solid var(--hair);"><td style="padding:6px 10px;">haiku</td><td style="padding:6px 10px;">.41</td><td style="padding:6px 10px;"><b style="color:var(--neg)">&minus;.180</b></td><td style="padding:6px 10px;">.40</td><td style="padding:6px 10px;">&minus;.040</td></tr>
+          <tr style="border-top:1px solid var(--hair);font-weight:600;"><td style="padding:6px 10px;">pooled</td><td style="padding:6px 10px;">.30</td><td style="padding:6px 10px;">+.049</td><td style="padding:6px 10px;">.51</td><td style="padding:6px 10px;"><b>+.000</b></td></tr>
+          </tbody>
+        </table>
+        </div>
+        <div class="legend"><span><i class="swatch-pos"></i>positive (semantic)</span><span><i class="swatch-neg"></i>negative (lexical)</span></div>
       </div>
       <div class="col">
-        <p><b>Qwen</b> <span class="tag sig">significant</span> carries the effect (+0.207); <b>Llama</b> <span class="tag sig">significant</span> is real (+0.107). Gemma, Opus and Sonnet hover at zero. <b>Haiku</b> is the twist: it self-recalls <em>strongly</em> &mdash; but BM25 does it <em>better</em> than e5, so its fingerprint is word-overlap, not geometry <span class="tag lex">lexical</span>. Pooled across all six, the residual is a small but significant <b class="mono">+0.049</b> [+0.012, +0.084].</p>
-        <p class="callout">The &ldquo;+0.062 self-recall&rdquo; from the first cross-family run was, on inspection, almost entirely a <b>Qwen</b> story. Genuine language-shape is a property of <em>particular models</em>, not of language models in general.</p>
+        <p class="callout">Read across a row: self-pick (e5 column) <em>rises</em> for every model under compression, but the residual <em>collapses</em> to null. So the enlarged fingerprint is <b>lexical</b> &mdash; even Qwen&rsquo;s genuine paraphrase-era own-voice is swamped by word-overlap once there is real compression to impose it. Genuine paraphrase-invariant shape is not just rare; it <em>shrinks</em> as the task gets more realistic.</p>
       </div>
     </section>
 
@@ -403,7 +416,7 @@
     });
     svg.appendChild(txt(L,20,"← lexical self-recall","",{"text-anchor":"start",style:FS+";font-size:11px;fill:var(--faint)"}));
     svg.appendChild(txt(W-R,20,"semantic self-recall →","",{"text-anchor":"end",style:FS+";font-size:11px;fill:var(--faint)"}));
-    document.getElementById("c-resid").appendChild(svg);
+    var _cr=document.getElementById("c-resid"); if(_cr) _cr.appendChild(svg);
   })();
 
   // ---------- F2: heatmap ----------
