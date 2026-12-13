@@ -1,0 +1,6 @@
+# Analysis only (CPU). Versions used for paper v2.0, Python 3.11.
+# robustness.py also needs Ollama with `nomic-embed-text` pulled.
+numpy==2.4.6
+torch==2.15.0
+transformers==5.27.1
+sentence-transformers==6.3.0
