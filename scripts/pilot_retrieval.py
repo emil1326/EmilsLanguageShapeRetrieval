@@ -6,15 +6,15 @@ own queries better than other authors' / the human's? Zero downloads, zero GPU.
 """
 import os, json, glob, re, random
 # --- use the already-cached e5-small; never download ---
-os.environ.setdefault("HF_HOME", r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface")
+os.environ.setdefault("HF_HOME", r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface")
 os.environ.setdefault("HF_HUB_OFFLINE", "1")
 os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
-REPO = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval"
+REPO = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval"
 PILOT = os.path.join(REPO, "corpus", "pilot")
-VAULT = r"F:\vsCode\EmilsRecallIndexModelTest\corpus\vault"
+VAULT = r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\corpus\vault"
 KS = [1, 4, 6, 10]
 N_DISTRACT = 150
 
@@ -45,7 +45,7 @@ distract = [{"id": f"D::{os.path.basename(f)}", "text": parse_md(f)}
 
 print(f"loading e5-small (offline, cpu)... facts={len(fact_ids)} distractors={len(distract)}")
 # full model (with weights) is cached under the sibling's sentence-transformers 'sbert' tree
-E5_LOCAL = r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
+E5_LOCAL = r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
 model = SentenceTransformer(E5_LOCAL if os.path.isdir(E5_LOCAL) else "intfloat/multilingual-e5-small", device="cpu")
 enc_p = lambda ts: model.encode(["passage: " + t for t in ts], normalize_embeddings=True, batch_size=32)
 enc_q = lambda ts: model.encode(["query: " + t for t in ts], normalize_embeddings=True, batch_size=32)

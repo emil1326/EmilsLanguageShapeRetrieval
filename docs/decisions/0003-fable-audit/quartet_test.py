@@ -8,11 +8,11 @@ P(other model's query picks B's note) — controls for generically-attractive no
 Ceiling-free, informativeness-free by construction.
 """
 import os, json, random
-os.environ.setdefault("HF_HOME", r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface")
+os.environ.setdefault("HF_HOME", r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface")
 os.environ.setdefault("HF_HUB_OFFLINE", "1"); os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 import numpy as np, re, math
 
-REPO = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval"
+REPO = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval"
 PUB = os.path.join(REPO, "corpus", "public")
 def jl(p): return [json.loads(l) for l in open(p, encoding="utf-8")]
 _w = re.compile(r"\w+", re.UNICODE)
@@ -34,7 +34,7 @@ print(f"facts with all 3 model notes: {len(facts)}")
 
 print("loading e5 (cpu)...", flush=True)
 from sentence_transformers import SentenceTransformer
-local = r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
+local = r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
 e5 = SentenceTransformer(local, device="cpu")
 
 ntexts = [(m, f, nb[m][f]) for m in MODELS for f in facts]

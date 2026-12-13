@@ -5,11 +5,11 @@
 Identical retrieval logic to scripts/retrieval_matrix.py.
 """
 import os, json, re, math
-os.environ.setdefault("HF_HOME", r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface")
+os.environ.setdefault("HF_HOME", r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface")
 os.environ.setdefault("HF_HUB_OFFLINE", "1"); os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 import numpy as np
 
-REPO = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval"
+REPO = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval"
 PUB = os.path.join(REPO, "corpus", "public")
 OUT = os.path.join(REPO, ".audit_tmp")
 def jl(p): return [json.loads(l) for l in open(p, encoding="utf-8")] if os.path.exists(p) else []
@@ -52,7 +52,7 @@ AUTH = [a for a in ["human", "opus", "sonnet", "haiku"] if a in notes_by and a i
 
 print("loading e5-small (offline, cpu)...", flush=True)
 from sentence_transformers import SentenceTransformer
-local=r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
+local=r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
 e5=SentenceTransformer(local if os.path.isdir(local) else "intfloat/multilingual-e5-small", device="cpu")
 
 hard = jl(os.path.join(PUB, "hard_negatives.jsonl"))

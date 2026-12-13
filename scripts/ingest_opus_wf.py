@@ -6,7 +6,7 @@ Writes {fact_id, author:'opus', model_id:'opus', condition, text} rows to local_
 local_recall.jsonl for condition in {free,ctrl,formal,casual,terse,franglais}. Skips existing.
 """
 import json, os, sys
-ROOT = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\answersumm"
+ROOT = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\answersumm"
 CONDS = ["free", "ctrl", "formal", "casual", "terse", "franglais"]
 notes_p, rec_p = os.path.join(ROOT, "local_notes.jsonl"), os.path.join(ROOT, "local_recall.jsonl")
 def jl(p): return [json.loads(l) for l in open(p, encoding="utf-8")] if os.path.exists(p) else []

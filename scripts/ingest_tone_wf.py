@@ -7,7 +7,7 @@ local_recall.jsonl with condition in {formal,casual,terse,franglais}. Skips (fid
 already present, so re-running is safe (never double-writes a relevant result).
 """
 import json, os, sys
-ROOT = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\answersumm"
+ROOT = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\answersumm"
 TONES = ["formal", "casual", "terse", "franglais"]
 data = json.load(open(sys.argv[1], encoding="utf-8"))
 notes_p, rec_p = os.path.join(ROOT, "local_notes.jsonl"), os.path.join(ROOT, "local_recall.jsonl")

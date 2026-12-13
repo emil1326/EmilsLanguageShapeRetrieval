@@ -10,11 +10,11 @@ B) SAME-CONTENT competition matrices (cell = rate query-author picks note-author
 Writes markdown tables to results/matrices.md (+ json). CPU, offline.
 """
 import os, json, re, math, random
-os.environ.setdefault("HF_HOME", r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface")
+os.environ.setdefault("HF_HOME", r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface")
 os.environ.setdefault("HF_HUB_OFFLINE","1"); os.environ.setdefault("TRANSFORMERS_OFFLINE","1")
 import numpy as np
-PUB=r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
-RES=r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\results"
+PUB=r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
+RES=r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval\results"
 def jl(p): return [json.loads(l) for l in open(os.path.join(PUB,p),encoding="utf-8")] if os.path.exists(os.path.join(PUB,p)) else []
 _w=re.compile(r"\w+",re.UNICODE)
 def tok(s): return _w.findall(s.lower())
@@ -58,7 +58,7 @@ def md_table(title, rowlabs, collabs, cells, note=""):
 
 def main():
     from sentence_transformers import SentenceTransformer
-    loc=r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
+    loc=r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
     e5=SentenceTransformer(loc if os.path.isdir(loc) else "intfloat/multilingual-e5-small",device="cpu")
     def qe(t): return e5.encode(["query: "+t],normalize_embeddings=True)[0]
     def pe(ts): return e5.encode(["passage: "+t for t in ts],normalize_embeddings=True,batch_size=64)

@@ -13,11 +13,11 @@ e5 and BM25, and the residual — is any 'queries-its-own-note-better' effect le
 Offline, CPU.
 """
 import os, json, re, math, random
-os.environ.setdefault("HF_HOME", r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface")
+os.environ.setdefault("HF_HOME", r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface")
 os.environ.setdefault("HF_HUB_OFFLINE", "1"); os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 import numpy as np
 
-REPO = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval"
+REPO = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval"
 PUB = os.path.join(REPO, "corpus", "public")
 N_BOOT = 10000; BOOT_SEED = 20260704
 def jl(p): return [json.loads(l) for l in open(p, encoding="utf-8")] if os.path.exists(p) else []
@@ -96,7 +96,7 @@ if __name__=="__main__":
         print("model queries not assembled yet (corpus/public/queries.jsonl empty)."); raise SystemExit(0)
     print("loading e5-small (offline, cpu)...")
     from sentence_transformers import SentenceTransformer
-    local=r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
+    local=r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
     e5=SentenceTransformer(local if os.path.isdir(local) else "intfloat/multilingual-e5-small", device="cpu")
     rec=run(e5)
     print(f"\nauthors: {AUTH}   facts: {len(fact_ids)}   (rows = query-author, cols = note-author)")

@@ -27,12 +27,12 @@ Schema:
 Offline, CPU, zero downloads.
 """
 import os, json, re, math, random
-os.environ.setdefault("HF_HOME", r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface")
+os.environ.setdefault("HF_HOME", r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface")
 os.environ.setdefault("HF_HUB_OFFLINE", "1")
 os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 import numpy as np
 
-REPO = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval"
+REPO = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval"
 CORPUS = os.path.join(REPO, "corpus")
 KS = [1, 5, 10, 20]
 N_BOOT = 10000
@@ -256,7 +256,7 @@ if __name__ == "__main__":
         print("no corpus yet (corpus/notes.jsonl empty) — Phase-E script is ready to run."); raise SystemExit(0)
     print("loading e5-small (offline, cpu)...")
     from sentence_transformers import SentenceTransformer
-    local = r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
+    local = r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
     e5 = SentenceTransformer(local if os.path.isdir(local) else "intfloat/multilingual-e5-small", device="cpu")
 
     records, _ = build_records(e5)

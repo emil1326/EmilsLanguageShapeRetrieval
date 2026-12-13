@@ -6,7 +6,7 @@ Each return = {authors:[...5...], results:[{fid, verdicts:[{faithful,issue} x5]}
 (fact_id,author). Prints per-author faithful rate. analyze.py `fidelity` reads this file -> ledger.
 """
 import json, os, sys
-OUT = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\results\answersumm\fidelity.jsonl"
+OUT = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval\results\answersumm\fidelity.jsonl"
 def jl(p): return [json.loads(l) for l in open(p, encoding="utf-8")] if os.path.exists(p) else []
 have = {(r["fact_id"], r["author"]) for r in jl(OUT)}
 rows = []

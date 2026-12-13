@@ -14,7 +14,7 @@ Writes corpus/public/local_notes.jsonl / local_queries.jsonl with rows:
 import os, json, sys, time, urllib.request, threading
 from concurrent.futures import ThreadPoolExecutor
 
-REPO = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval"
+REPO = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval"
 PUB = os.path.join(REPO, "corpus", "public")
 OLLAMA = "http://localhost:11434/api/generate"
 

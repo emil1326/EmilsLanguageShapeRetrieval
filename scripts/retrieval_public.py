@@ -14,11 +14,11 @@ vocabulary with it -> BM25 will show an advantage; only the e5 RESIDUAL is a sha
 Offline, CPU, zero downloads (e5 from the sibling cache).
 """
 import os, json, re, math, random
-os.environ.setdefault("HF_HOME", r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface")
+os.environ.setdefault("HF_HOME", r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface")
 os.environ.setdefault("HF_HUB_OFFLINE", "1"); os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 import numpy as np
 
-REPO = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval"
+REPO = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval"
 PUB = os.path.join(REPO, "corpus", "public")
 KS = [1, 5, 10, 20]; N_BOOT = 10000; BOOT_SEED = 20260704
 
@@ -118,7 +118,7 @@ if __name__ == "__main__":
         print("no model rewrites yet (corpus/public/notes.jsonl empty) — run assemble first."); raise SystemExit(0)
     print("loading e5-small (offline, cpu)...")
     from sentence_transformers import SentenceTransformer
-    local = r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
+    local = r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
     e5 = SentenceTransformer(local if os.path.isdir(local) else "intfloat/multilingual-e5-small", device="cpu")
     rec = run(e5)
     print(f"\nnote-authors: {authors}   facts: {len(fact_ids)}")

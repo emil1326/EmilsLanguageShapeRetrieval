@@ -13,7 +13,7 @@ Usage:  python scripts/assemble.py <workflow_output.json> [<more.json> ...]
 """
 import os, json, sys
 
-REPO = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval"
+REPO = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval"
 CORPUS = os.path.join(REPO, "corpus")
 # verified 2026-07-04 via run transcripts (see memory); update if tiers are re-pinned
 MODEL_ID = {"opus": "claude-opus-4-8", "sonnet": "claude-sonnet-5",

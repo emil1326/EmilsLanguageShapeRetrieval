@@ -10,11 +10,11 @@ on the SAME recall-query footing (fixing the §6.4 Test-3 mismatch).
 CPU, offline. Needs corpus/public/claude_recall.jsonl (Opus/Sonnet/Haiku own-note queries).
 """
 import os, json, re, math, random
-os.environ.setdefault("HF_HOME", r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface")
+os.environ.setdefault("HF_HOME", r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface")
 os.environ.setdefault("HF_HUB_OFFLINE","1"); os.environ.setdefault("TRANSFORMERS_OFFLINE","1")
 import numpy as np
-PUB=r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
-RES=r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\results"
+PUB=r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
+RES=r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval\results"
 N_BOOT=10000; SEED=int(os.environ.get("BOOT_SEED","20260707"))
 def jl(p): return [json.loads(l) for l in open(os.path.join(PUB,p),encoding="utf-8")] if os.path.exists(os.path.join(PUB,p)) else []
 _w=re.compile(r"\w+",re.UNICODE)
@@ -90,7 +90,7 @@ if __name__=="__main__":
     if "opus" not in RECALL:
         print("claude_recall.jsonl missing — run/assemble the Claude recall workflow first."); raise SystemExit(0)
     from sentence_transformers import SentenceTransformer
-    loc=r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
+    loc=r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
     e5=SentenceTransformer(loc if os.path.isdir(loc) else "intfloat/multilingual-e5-small",device="cpu")
     out={}
     out["all6"]=report(e5, AUTH, LAB, "ALL SIX MODELS self-recall", 1/6)

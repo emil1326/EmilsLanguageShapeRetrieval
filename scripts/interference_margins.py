@@ -8,10 +8,10 @@ For each (author, query-tone X, fact f) we measure, in e5 cosine:
 and the MARGIN = q·gold − max(q·decoy). Small margin + e5 still winning = a real test.
 """
 import os, json, re
-os.environ.setdefault("HF_HOME", r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface")
+os.environ.setdefault("HF_HOME", r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface")
 os.environ.setdefault("HF_HUB_OFFLINE","1"); os.environ.setdefault("TRANSFORMERS_OFFLINE","1")
 import numpy as np
-PUB=r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
+PUB=r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
 def jl(p): return [json.loads(l) for l in open(os.path.join(PUB,p),encoding="utf-8")] if os.path.exists(os.path.join(PUB,p)) else []
 NOTE={}; QUERY={}
 for r in jl("notes.jsonl"):   NOTE.setdefault((r["author"],r["condition"]),{})[r["fact_id"]]=r["text"]
@@ -22,7 +22,7 @@ AUTH=["opus","sonnet","haiku"]; TONES=["formal","casual","terse","franglais"]; N
 if __name__=="__main__":
     import sys; sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     from sentence_transformers import SentenceTransformer
-    loc=r"F:\vsCode\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
+    loc=r"G:\CodeRepos\VSCode\Perso\EmilsRecallIndexModelTest\.cache\huggingface\sbert\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3"
     e5=SentenceTransformer(loc if os.path.isdir(loc) else "intfloat/multilingual-e5-small",device="cpu")
     print("encoding…")
     NE={}; QE={}

@@ -13,7 +13,7 @@ harness normalization. CPU, no embedder.
 """
 import os, json, re
 import numpy as np
-PUB=r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
+PUB=r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
 def jl(p): return [json.loads(l) for l in open(os.path.join(PUB,p),encoding="utf-8")] if os.path.exists(os.path.join(PUB,p)) else []
 _wre=re.compile(r"[A-Za-zÀ-ÿ']+")
 def words(s): return _wre.findall(s.lower())

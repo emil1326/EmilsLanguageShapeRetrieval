@@ -10,7 +10,7 @@
 import json, re, math, random, os
 import numpy as np
 
-REPO = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval"
+REPO = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval"
 OUT = os.path.join(REPO, ".audit_tmp")
 _w = re.compile(r"\w+", re.UNICODE)
 def tok(s): return set(_w.findall(s.lower()))

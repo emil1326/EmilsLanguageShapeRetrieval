@@ -8,7 +8,7 @@
 import json, re, os
 from itertools import combinations
 
-PUB = r"F:\vsCode\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
+PUB = r"G:\CodeRepos\VSCode\Perso\EmilsExperiments\EmilsLanguageShapeRetrieval\corpus\public"
 _w = re.compile(r"\w+", re.UNICODE)
 def tok(s): return set(_w.findall(s.lower()))
 def jl(p): return [json.loads(l) for l in open(p, encoding="utf-8")]
