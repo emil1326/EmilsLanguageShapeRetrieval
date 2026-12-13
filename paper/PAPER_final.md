@@ -265,7 +265,7 @@ The control is close, not perfect. The prompts are identical for #0 and for Opus
 
 ### 4.11 Newer Claude models
 
-The study used Opus 4.8, Sonnet 5 and Haiku 4.5. We repeated the within-Claude comparison with their successors, Opus 5.5, Sonnet 5.5 and Haiku 5.5, through the API as in Section 4.10. Each model received the prompt and effort setting of the model it replaces. Both rosters have K = 3 and use the same facts.
+The study used Opus 4.8, Sonnet 5 and Haiku 4.5. We repeated the within-Claude comparison with their successors, Opus 5.5, Sonnet 5.5 and Haiku 5.5, through the API as in Section 4.10. Each model received the prompt and effort setting of the model it replaces. Haiku 4.5 has no effort setting, so Haiku 5.5 ran at the `high` setting used for Sonnet. Both rosters have K = 3 and use the same facts.
 
 | | previous models | newer models | difference |
 |---|---:|---:|---:|
