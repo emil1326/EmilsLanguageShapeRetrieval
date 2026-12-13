@@ -8,12 +8,13 @@
 | `englib.py` | Paths, BM25, bootstrap, e5. The repo and cache paths are at the top: change them for your machine. |
 | `analyze.py` | The whole metric set for one dataset, with every roster pinned. Writes the ledger. |
 | `robustness.py` | Second embedder (nomic through Ollama), fact-clustered intervals, direct contrasts, BM25 ties. |
+| `harness_control.py` | Claude Code notes against bare API notes. |
 | `cross_dataset.py` | Puts the two datasets side by side. |
 | `analysis_interference.py`, `interference_margins.py` | The tone-as-a-hazard test. |
 
 ## Generation
 
-`engine.py` and `gen_engine.py` build the AnswerSumm corpus and run the local models through Ollama. `gen_local.py` did the same for MS MARCO. The `build_*_wf.py` and `ingest_*_wf.py` pairs produce the Claude notes and the fidelity verdicts. You don't need any of it to reproduce the analysis, since the corpus is committed.
+`engine.py` and `gen_engine.py` build the AnswerSumm corpus and run the local models through Ollama. `gen_local.py` did the same for MS MARCO. `gen_claude_api.py` writes `corpus/claude_api/` through the Anthropic API: without `--run` it only prints the number of calls and the estimated cost, and it reads the key from `ANTHROPIC_API_KEY`. The `build_*_wf.py` and `ingest_*_wf.py` pairs produce the Claude notes and the fidelity verdicts. You don't need any of it to reproduce the analysis, since the corpus is committed.
 
 ## Earlier stages
 

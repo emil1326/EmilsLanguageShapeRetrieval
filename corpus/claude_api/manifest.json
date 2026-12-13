@@ -1,0 +1,150 @@
+{
+ "generated": "2026-12-13",
+ "api": "Message Batches",
+ "sdk": "anthropic 2.20.0",
+ "system_prompt": null,
+ "tools": null,
+ "temperature": "not set (rejected by Opus 4.8 and Sonnet 5); API default",
+ "cost_usd": 4.67,
+ "prompts_sha256": "5e3a519cb8a792e184a8f0c25a8a88ba4f5c0806a145323825836b95d89eb4f0",
+ "groups": {
+  "notes0-opus": {
+   "calls": 1,
+   "answered": 1,
+   "input_tokens": 20555,
+   "output_tokens": 18215,
+   "models_returned": [
+    "claude-opus-4-8"
+   ],
+   "model": "claude-opus-4-8",
+   "max_tokens": 64000,
+   "thinking": {
+    "type": "adaptive"
+   },
+   "effort": "high"
+  },
+  "notes0-sonnet": {
+   "calls": 1,
+   "answered": 1,
+   "input_tokens": 20555,
+   "output_tokens": 15849,
+   "models_returned": [
+    "claude-sonnet-5"
+   ],
+   "model": "claude-sonnet-5",
+   "max_tokens": 64000,
+   "thinking": {
+    "type": "adaptive"
+   },
+   "effort": "high"
+  },
+  "notes0-haiku": {
+   "calls": 1,
+   "answered": 1,
+   "input_tokens": 15144,
+   "output_tokens": 12589,
+   "models_returned": [
+    "claude-haiku-4-5-20251001"
+   ],
+   "model": "claude-haiku-4-5-20251001",
+   "max_tokens": 64000,
+   "thinking": {
+    "type": "enabled",
+    "budget_tokens": 8000
+   },
+   "effort": "not supported by this model"
+  },
+  "as-opus": {
+   "calls": 150,
+   "answered": 150,
+   "input_tokens": 377129,
+   "output_tokens": 138892,
+   "models_returned": [
+    "claude-opus-4-8"
+   ],
+   "model": "claude-opus-4-8",
+   "max_tokens": 16000,
+   "thinking": {
+    "type": "adaptive"
+   },
+   "effort": "low"
+  },
+  "as-sonnet": {
+   "calls": 150,
+   "answered": 150,
+   "input_tokens": 318029,
+   "output_tokens": 62020,
+   "models_returned": [
+    "claude-sonnet-5"
+   ],
+   "model": "claude-sonnet-5",
+   "max_tokens": 16000,
+   "thinking": {
+    "type": "adaptive"
+   },
+   "effort": "high"
+  },
+  "as-haiku": {
+   "calls": 150,
+   "answered": 150,
+   "input_tokens": 240156,
+   "output_tokens": 264741,
+   "models_returned": [
+    "claude-haiku-4-5-20251001"
+   ],
+   "model": "claude-haiku-4-5-20251001",
+   "max_tokens": 16000,
+   "thinking": {
+    "type": "enabled",
+    "budget_tokens": 8000
+   },
+   "effort": "not supported by this model"
+  },
+  "recall0-opus": {
+   "calls": 1,
+   "answered": 1,
+   "input_tokens": 17090,
+   "output_tokens": 4812,
+   "models_returned": [
+    "claude-opus-4-8"
+   ],
+   "model": "claude-opus-4-8",
+   "max_tokens": 64000,
+   "thinking": {
+    "type": "adaptive"
+   },
+   "effort": "high"
+  },
+  "recall0-sonnet": {
+   "calls": 1,
+   "answered": 1,
+   "input_tokens": 14709,
+   "output_tokens": 4544,
+   "models_returned": [
+    "claude-sonnet-5"
+   ],
+   "model": "claude-sonnet-5",
+   "max_tokens": 64000,
+   "thinking": {
+    "type": "adaptive"
+   },
+   "effort": "high"
+  },
+  "recall0-haiku": {
+   "calls": 1,
+   "answered": 1,
+   "input_tokens": 6790,
+   "output_tokens": 6044,
+   "models_returned": [
+    "claude-haiku-4-5-20251001"
+   ],
+   "model": "claude-haiku-4-5-20251001",
+   "max_tokens": 64000,
+   "thinking": {
+    "type": "enabled",
+    "budget_tokens": 8000
+   },
+   "effort": "not supported by this model"
+  }
+ }
+}

@@ -5,3 +5,4 @@ torch==2.15.0
 transformers==5.27.1
 sentence-transformers==6.3.0
 pyarrow==26.0.1   # scripts/fetch_msmarco.py
+anthropic==2.20.0   # scripts/gen_claude_api.py only
