@@ -346,7 +346,11 @@ def tone_alignment(ds):
 
 # ---------------------------------------------------------------- M1 fidelity (Fable-5 blinded judge)
 def fidelity(ds):
-    path=os.path.join(englib.results_root(ds),"fidelity.jsonl"); rows=englib.jl(path)
+    # #0's verdicts live in fidelity_public.jsonl with a `keep` flag; results/fidelity.jsonl is the older
+    # skeleton corpus and has no `faithful` field, so reading it here used to crash the #0 run.
+    fname="fidelity_public.jsonl" if ds in englib.BASELINE else "fidelity.jsonl"
+    path=os.path.join(englib.results_root(ds),fname); rows=englib.jl(path)
+    for r in rows: r.setdefault("faithful",r.get("keep"))
     if not rows: print(f"\n=== fidelity · {ds}: no fidelity.jsonl yet (run the Fable judge) ==="); return
     from collections import defaultdict
     agg=defaultdict(lambda:[0,0])
@@ -358,10 +362,10 @@ def fidelity(ds):
         if a not in agg: continue
         ok,n=agg[a]; ok_all+=ok; n_all+=n; rate=ok/max(1,n)
         print(f"  {LAB.get(a,a):>7}: {ok}/{n} faithful ({rate:.3f})")
-        emit(ds,"fidelity","core",arm,0,0,"faithful_rate",LAB.get(a,a),(rate,rate,rate),n,["fidelity.jsonl"])
+        emit(ds,"fidelity","core",arm,0,0,"faithful_rate",LAB.get(a,a),(rate,rate,rate),n,[fname])
     if n_all:
         pr=ok_all/n_all; print(f"  POOLED : {ok_all}/{n_all} ({pr:.3f})")
-        emit(ds,"fidelity","core",arm,0,0,"faithful_rate","pooled",(pr,pr,pr),n_all,["fidelity.jsonl"])
+        emit(ds,"fidelity","core",arm,0,0,"faithful_rate","pooled",(pr,pr,pr),n_all,[fname])
 
 # ---------------------------------------------------------------- driver
 ALL={"compression":compression,"stylometry":stylometry,"divergence":divergence,"authorship":authorship,

@@ -32,7 +32,12 @@ def gci(L,metric,roster,arm,scorer,subject="pooled"):
 
 def spearman(x,y):
     x=np.asarray(x,float); y=np.asarray(y,float)
-    rx=np.argsort(np.argsort(x)); ry=np.argsort(np.argsort(y))
+    # average ranks over ties: self-pick per fact only takes the values 0, 1/3, 2/3, 1, so an
+    # argsort(argsort()) rank orders the ties arbitrarily and makes rho depend on row order
+    def rank(v):
+        _,inv,cnt=np.unique(v,return_inverse=True,return_counts=True); end=np.cumsum(cnt)
+        return (end-(cnt-1)/2.0)[inv]
+    rx=rank(x); ry=rank(y)
     if np.std(rx)==0 or np.std(ry)==0: return float("nan")
     return float(np.corrcoef(rx,ry)[0,1])
 

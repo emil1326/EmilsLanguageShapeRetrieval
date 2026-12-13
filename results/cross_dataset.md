@@ -91,7 +91,7 @@ and is a caveat on their self-pick: part of a local model's self-recall is recal
 
 | relation | Spearman ρ | reading |
 |---|---|---|
-| compression ratio → e5 self-pick | -0.12 | do harder-compressed facts self-pick more? |
-| compression ratio → bm25 self-pick | -0.12 | lexical version |
-| e5 self-pick ↔ bm25 self-pick (per fact) | +0.38 | do both scorers pick the *same* facts' notes? high ρ = one shared (lexical) signal |
+| compression ratio → e5 self-pick | -0.11 | do harder-compressed facts self-pick more? |
+| compression ratio → bm25 self-pick | -0.09 | lexical version |
+| e5 self-pick ↔ bm25 self-pick (per fact) | +0.37 | do both scorers pick the *same* facts' notes? high ρ = one shared (lexical) signal |
 
