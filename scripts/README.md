@@ -1,20 +1,19 @@
 # scripts/
 
-The pipeline. Empty until Phase 1 — code lands as each phase needs it, so nothing here is speculative scaffolding.
+## Analysis (what the paper uses)
 
-Planned modules (names may shift as they're built):
+| Script | Does |
+|---|---|
+| `englib.py` | Paths, BM25, bootstrap, e5. The repo and cache paths are at the top: change them for your machine. |
+| `analyze.py` | The whole metric set for one dataset, with every roster pinned. Writes the ledger. |
+| `robustness.py` | Second embedder (nomic through Ollama), fact-clustered intervals, direct contrasts, BM25 ties. |
+| `cross_dataset.py` | Puts the two datasets side by side. |
+| `analysis_interference.py`, `interference_margins.py` | The tone-as-a-hazard test. |
 
-| Script | Phase | Does |
-|--------|-------|------|
-| `gen_corpus.py` | 1, 3 | each author rewrites each skeleton → note + query, blind, low-temp, with provenance |
-| `fidelity.py` | 1, 3 | per-item content-fidelity check against the skeleton (non-author judge); reports drop rate |
-| `distractors.py` | 2 | build + hardness-calibrate the fixed distractor pool |
-| `retrieve.py` | 2, 4 | embed via `e5-small` (`query:`/`passage:` prefixes), fill the N×N HIT@k / MRR matrix |
-| `stylometry.py` | 4 | function-word / length / punctuation / TTR → model×model shape-distance matrix |
-| `analyze.py` | 4 | diagonal gap, fact-level paired bootstrap CIs, heatmap, mixed-effects summary |
-| `decompose.py` | 5 | normalization ladder; re-measure the gap per rung |
-| `reshape_test.py` | 6 | facet-preserving reshaping (shape-vs-facet) |
-| `migration.py` | 7 | H2 migration drop + second-embedder / second-axis robustness |
-| `shape_cards.py` | 8 | per-model shape cards for `results/shape-cards/` |
+## Generation
 
-Generation mechanism (see `design/preregistration.md` §1, §3): Claude authors run on Emil's **subscription** — current tiers via Claude Code subagents (`opus`/`sonnet`/`haiku`/`fable`), older versions via a session `/model` switch — and locals via **Ollama**. Each author gets a minimal "rewrite this fact in your natural style" prompt; **only the final prose is captured** (never reasoning). Because generation isn't bit-deterministic, the committed `corpus/` is the source of truth — these scripts regenerate it only on explicit request, small batches with a checkpoint per author/version. Note `gen_corpus.py` orchestrates the subscription generation (subagents / prompting the switched-in session model), not API calls. Dependencies pinned in `requirements.txt` (+ a DirectML variant for the AMD GPU) when the first script lands.
+`engine.py` and `gen_engine.py` build the AnswerSumm corpus and run the local models through Ollama. `gen_local.py` did the same for MS MARCO. The `build_*_wf.py` and `ingest_*_wf.py` pairs produce the Claude notes and the fidelity verdicts. You don't need any of it to reproduce the analysis, since the corpus is committed.
+
+## Earlier stages
+
+`analysis_answersumm*.py`, `analysis_quartet.py`, `analysis_selfrecall.py`, `analysis_size.py`, `stylometry.py`, `matrix_full.py`, `retrieval*.py`, `pilot_retrieval.py` and `assemble.py` came before `analyze.py`. They're kept because the decision log refers to them.

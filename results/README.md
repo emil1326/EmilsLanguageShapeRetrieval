@@ -1,13 +1,15 @@
 # results/
 
-Metrics and figures — tracked in git. Empty until Phase 4. Planned contents:
+| File | What it is | Made by |
+|---|---|---|
+| `metrics.jsonl` | Ledger for #0 (paraphrase), one row per number | `scripts/analyze.py msmarco` |
+| `answersumm/metrics.jsonl` | Ledger for #1 (summarization) | `scripts/analyze.py answersumm` |
+| `robustness.md`, `robustness.jsonl` | Second embedder, intervals that resample facts, direct contrasts, BM25 ties | `scripts/robustness.py` |
+| `cross_dataset.md`, `cross_dataset.json` | The two datasets side by side (e5 and BM25) | `scripts/cross_dataset.py` |
+| `analysis_interference.json` | Can a matching tone hide the right note? | `scripts/analysis_interference.py` |
+| `fidelity_public.jsonl`, `answersumm/fidelity.jsonl` | Blinded fidelity verdicts for #0 and #1 | Claude Fable 5 as judge |
+| `reconciliation.md` | Every number recomputed after the third audit (July 2026) | |
 
-- `matrix/` — the N×N HIT@k / MRR cells (+ human query row), per embedder.
-- `heatmap.*` — the diagonal-vs-off-diagonal picture; the shape of the matrix is itself a result.
-- `diagonal_gap.json` — the primary estimand: same-vs-cross HIT gap per rank, with fact-level bootstrap CIs.
-- `decomposition.*` — gap remaining after each normalization rung (Phase 5).
-- `shape_vs_facet.json` — reshaping-test survival/collapse (Phase 6).
-- `migration.json` — H2 drop (pp) + second-embedder / second-axis robustness (Phase 7).
-- `shape-cards/` — one card per model: function-word fingerprint, sentence-length distribution, punctuation rates, hedging tics, structural habits, with real note/query examples (Phase 8).
+The other files (`report*.html`, `matrices.md`, `retrieval_*`, `analysis_*`, `pilot/`) belong to earlier stages and are kept for the record. Where they disagree with [`../paper/PAPER_final.md`](../paper/PAPER_final.md), the final paper is right.
 
-Numbers here are the source; [`../paper/PAPER.md`](../paper/PAPER.md) is the narration. Anything headline carries a CI.
+In the ledgers, the interval of a `pooled` row resamples author-by-fact trials. The final paper uses the intervals from `robustness.jsonl`, which resample whole facts.

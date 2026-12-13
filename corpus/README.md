@@ -1,14 +1,32 @@
 # corpus/
 
-The content-fixed dataset — **tracked in git on purpose** (it's the study's data artifact, not build output; see [`../docs/decisions/0001-architecture-and-recentering.md`](../docs/decisions/0001-architecture-and-recentering.md)).
+The data behind the paper, tracked in git on purpose. Generation isn't deterministic, so these files are the reference and the analysis reproduces from them.
 
-Planned contents (`pilot/skeletons.jsonl` already drafted):
+## The two datasets in the paper
 
-- `skeletons.jsonl` — the **K ≈ 500** neutral fact skeletons (`fact_id`, `cluster`, `fact`, `detail` — no style). **Derived from the sibling repo's vault** (`EmilsRecallIndexModelTest/corpus/vault/`) by stripping real notes to neutral form. The content held fixed.
-- `notes.jsonl` / `model_queries.jsonl` — every author's note / recall query per skeleton, provenance `fact_id`, `author`, `condition`, `kind`. **`condition`** is a real study variable for the Claude authors: `default` (native voice, generated in the clean-room with the user style guide excluded) vs `custom-lang` (generated with a user's `CLAUDE.md` style guide present — a common real setup). Files `notes.custom-lang.jsonl` / `model_queries.custom-lang.jsonl` hold the `custom-lang` batch; the plain files hold `default`. See `design/preregistration.md` §3.
-- `human_queries.jsonl` — the human's two variants per fact (`human-recall` terse, `human-prompt` full prompt-as-query — Emil's real voice), for the `human`/`both` recaller facts only.
-- `distractors.jsonl` — the fixed distractor pool (hardness calibrated in Phase 2; likely unused vault notes, which are semantically adjacent), held constant across all cells.
-- `fidelity.jsonl` — per-item content-fidelity verdicts (blinded Fable-5 judge) + the drop record.
-- `pilot/` — the Phase 1–2 mini corpus (12 vault-derived skeletons) used to de-risk the pivot and calibrate distractors.
+| Folder | Task | Facts | Source |
+|---|---|---:|---|
+| `public/` | #0, paraphrase | 150 | [MS MARCO v1.1](https://microsoft.github.io/msmarco/) |
+| `answersumm/` | #1, summarization | 150 | [AnswerSumm](https://huggingface.co/datasets/alexfabbri/answersumm), 28 StackExchange communities |
 
-Every row is stamped with enough provenance to trace it back to a skeleton and an author. Facts are neutral skeletons stripped from Emil's own notes; no raw private note text ships here (the sibling vault it derives from is separately Emil's).
+Main files:
+
+- `passages.jsonl`, `sources.jsonl`: the source text, the real question and the human note.
+- `notes.jsonl`, `local_notes.jsonl`: one note per author, fact and `condition`. On #0 the Claude notes are in `notes.jsonl`. On #1 every author is in `local_notes.jsonl`.
+- `claude_recall.jsonl`, `local_recall.jsonl`: each author's recall query, written from its own note.
+- `queries.jsonl`, `local_queries.jsonl` (#0 only): queries written from the source instead.
+- `keypoints.jsonl` (#1 only): the shared key points used by the `ctrl` arm.
+- `distractors.jsonl`, `hard_negatives.jsonl` (#0 only): pools from an earlier test that the paper no longer uses.
+
+`condition` is the arm (`default`, `free`, `ctrl`) or the register (`formal`, `casual`, `terse`, `franglais`). Notes are only ever appended. Rosters are pinned in `scripts/analyze.py`.
+
+## Earlier material
+
+The files at the root of this folder and in `pilot/` come from the first design, which used neutral fact skeletons. The paper doesn't use them.
+
+## Third-party terms
+
+The source texts are not covered by this repository's license.
+
+- **MS MARCO**: Microsoft provides it for non-commercial research purposes only, without extending any license, and notes that it may not own the rights in the documents. Read the [terms](https://microsoft.github.io/msmarco/) before reusing `public/`.
+- **AnswerSumm**: CC BY-SA 4.0 according to its [dataset card](https://huggingface.co/datasets/alexfabbri/answersumm), built from a StackExchange data dump. The sources, questions and reference summaries in `answersumm/` stay under those terms. Credit: Fabbri et al., 2021, [arXiv:2111.06474](https://arxiv.org/abs/2111.06474).

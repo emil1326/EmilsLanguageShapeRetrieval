@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Language-Shape and Retrieval: Does a Model Retrieve Its Own Writing Better, and What Is That Made Of?"
+title: "Does a Model Retrieve Its Own Notes? Authorial Voice versus Word Overlap in Embedding Retrieval"
 message: "If you use this work, please cite it."
 type: software
 authors:
@@ -8,15 +8,14 @@ authors:
     alias: emil1326
 repository-code: "https://github.com/emil1326/EmilsLanguageShapeRetrieval"
 abstract: >-
-  A reproducible experiment testing whether retrieval by a fixed third-party embedder
-  (multilingual-e5-small) succeeds more when the note-author and the query-author are the
-  same model (or same family), holding semantic content fixed across authors via neutral fact
-  skeletons. The primary estimand is the same-author vs cross-author retrieval gap (the
-  "diagonal"); further arms decompose which surface features carry the advantage (normalization
-  ladder), separate genuine surface-shape alignment from same-mind facet re-selection, and
-  quantify the continuity cost of author-model migration for a persistent personal-memory system.
-  Includes preregistered hypotheses, fact-level paired-bootstrap significance, an independent
-  (non-embedder) stylometric shape axis, and an honest null-reporting protocol.
+  A reproducible experiment testing whether a language model retrieves its own notes more easily than
+  notes with the same content written by another author, with a fixed third-party embedder. Each author's
+  recall query must pick its own note among same-content notes, and every embedding score is compared with
+  BM25 on identical texts. Run on a paraphrase task (MS MARCO) and a summarization task (AnswerSumm),
+  with two embedders (multilingual-e5-small and nomic-embed-text). Self-retrieval is well above chance and
+  rises strongly for summaries, but the rise is lexical: BM25 rises as much. The semantic residual is small,
+  depends on the author model, and does not measurably grow with compression. Matching a register or
+  sharing a human author is rewarded less by the embedders than by BM25.
 keywords:
   - retrieval
   - embedding retrieval
@@ -25,7 +24,7 @@ keywords:
   - language shape
   - author-model bias
   - evaluation confound
-  - model migration
+  - BM25
 license: CC-BY-NC-4.0
-date-released: 2026-07-02
-version: "0.1-scaffold"
+date-released: 2026-12-13
+version: "2.0"
