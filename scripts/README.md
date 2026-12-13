@@ -9,6 +9,7 @@
 | `analyze.py` | The whole metric set for one dataset, with every roster pinned. Writes the ledger. |
 | `robustness.py` | Second embedder (nomic through Ollama), fact-clustered intervals, direct contrasts, BM25 ties. |
 | `harness_control.py` | Claude Code notes against bare API notes. |
+| `newer_models.py` | The previous Claude models against the 5.5 ones, with and without Fable 5.2. |
 | `cross_dataset.py` | Puts the two datasets side by side. |
 | `analysis_interference.py`, `interference_margins.py` | The tone-as-a-hazard test. |
 

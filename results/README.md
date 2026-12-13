@@ -6,6 +6,7 @@
 | `answersumm/metrics.jsonl` | Ledger for #1 (summarization) | `scripts/analyze.py answersumm` |
 | `robustness.md`, `robustness.jsonl` | Second embedder, intervals that resample facts, direct contrasts, BM25 ties | `scripts/robustness.py` |
 | `harness_control.md`, `harness_control.jsonl` | The Claude notes from Claude Code against the same ones from the bare API | `scripts/harness_control.py` |
+| `newer_models.md`, `newer_models.jsonl` | Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.2 against the previous models | `scripts/newer_models.py` |
 | `cross_dataset.md`, `cross_dataset.json` | The two datasets side by side (e5 and BM25) | `scripts/cross_dataset.py` |
 | `analysis_interference.json` | Can a matching tone hide the right note? | `scripts/analysis_interference.py` |
 | `fidelity_public.jsonl`, `answersumm/fidelity.jsonl` | Blinded fidelity verdicts for #0 and #1 | Claude Fable 5 as judge |

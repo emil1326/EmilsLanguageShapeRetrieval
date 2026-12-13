@@ -18,7 +18,7 @@ Main files:
 - `keypoints.jsonl` (#1 only): the shared key points used by the `ctrl` arm.
 - `distractors.jsonl`, `hard_negatives.jsonl` (#0 only): pools from an earlier test that the paper no longer uses. Not in the repo either: `python scripts/fetch_msmarco.py --pools` rebuilds them (about 217 MB to download).
 
-`claude_api/` holds Claude notes and recall queries for both datasets, generated straight through the Anthropic API with no system prompt. `manifest.json` has the exact model IDs, settings and cost. They're a control: the main results use the files above.
+`claude_api/` holds Claude notes and recall queries for both datasets, generated straight through the Anthropic API with no system prompt. It has the three models of the study plus Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.2. `manifest.json` has the exact model IDs, settings and cost. They're a control: the main results use the files above.
 
 `condition` is the arm (`default`, `free`, `ctrl`) or the register (`formal`, `casual`, `terse`, `franglais`). Notes are only ever appended. Rosters are pinned in `scripts/analyze.py`.
 

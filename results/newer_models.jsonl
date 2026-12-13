@@ -1,0 +1,212 @@
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "pooled", "scorer": "e5", "value": 0.4356, "ci_lo": 0.3978, "ci_hi": 0.4733, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "pooled", "scorer": "nomic", "value": 0.4644, "ci_lo": 0.4244, "ci_hi": 0.5022, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "pooled", "scorer": "bm25", "value": 0.4444, "ci_lo": 0.4089, "ci_hi": 0.48, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "pooled", "scorer": "res_e5", "value": -0.0089, "ci_lo": -0.0533, "ci_hi": 0.0356, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "pooled", "scorer": "res_nomic", "value": 0.02, "ci_lo": -0.0244, "ci_hi": 0.0622, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Opus 4.8", "scorer": "e5", "value": 0.3333, "ci_lo": 0.26, "ci_hi": 0.4067, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Opus 4.8", "scorer": "nomic", "value": 0.32, "ci_lo": 0.2467, "ci_hi": 0.3933, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Opus 4.8", "scorer": "bm25", "value": 0.3067, "ci_lo": 0.2333, "ci_hi": 0.38, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Opus 4.8", "scorer": "res_e5", "value": 0.0267, "ci_lo": -0.0667, "ci_hi": 0.12, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Opus 4.8", "scorer": "res_nomic", "value": 0.0133, "ci_lo": -0.0733, "ci_hi": 0.1, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Sonnet 5", "scorer": "e5", "value": 0.3667, "ci_lo": 0.2867, "ci_hi": 0.4467, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Sonnet 5", "scorer": "nomic", "value": 0.4133, "ci_lo": 0.3333, "ci_hi": 0.4933, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Sonnet 5", "scorer": "bm25", "value": 0.3067, "ci_lo": 0.2333, "ci_hi": 0.38, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Sonnet 5", "scorer": "res_e5", "value": 0.06, "ci_lo": -0.0333, "ci_hi": 0.1467, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Sonnet 5", "scorer": "res_nomic", "value": 0.1067, "ci_lo": 0.0133, "ci_hi": 0.1933, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Haiku 4.5", "scorer": "e5", "value": 0.6067, "ci_lo": 0.5267, "ci_hi": 0.6867, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Haiku 4.5", "scorer": "nomic", "value": 0.66, "ci_lo": 0.58, "ci_hi": 0.7333, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Haiku 4.5", "scorer": "bm25", "value": 0.72, "ci_lo": 0.6467, "ci_hi": 0.7933, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Haiku 4.5", "scorer": "res_e5", "value": -0.1133, "ci_lo": -0.2133, "ci_hi": -0.0133, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "previous", "subject": "Haiku 4.5", "scorer": "res_nomic", "value": -0.06, "ci_lo": -0.16, "ci_hi": 0.04, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "pooled", "scorer": "e5", "value": 0.3844, "ci_lo": 0.3511, "ci_hi": 0.4178, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "pooled", "scorer": "nomic", "value": 0.38, "ci_lo": 0.3467, "ci_hi": 0.4133, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "pooled", "scorer": "bm25", "value": 0.3911, "ci_lo": 0.3622, "ci_hi": 0.4222, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "pooled", "scorer": "res_e5", "value": -0.0067, "ci_lo": -0.0444, "ci_hi": 0.0311, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "pooled", "scorer": "res_nomic", "value": -0.0111, "ci_lo": -0.0533, "ci_hi": 0.0267, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Opus 5.5", "scorer": "e5", "value": 0.4, "ci_lo": 0.32, "ci_hi": 0.48, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Opus 5.5", "scorer": "nomic", "value": 0.3333, "ci_lo": 0.26, "ci_hi": 0.4133, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Opus 5.5", "scorer": "bm25", "value": 0.3733, "ci_lo": 0.2933, "ci_hi": 0.4533, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Opus 5.5", "scorer": "res_e5", "value": 0.0267, "ci_lo": -0.08, "ci_hi": 0.1333, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Opus 5.5", "scorer": "res_nomic", "value": -0.04, "ci_lo": -0.1533, "ci_hi": 0.0733, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "e5", "value": 0.38, "ci_lo": 0.3, "ci_hi": 0.46, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "nomic", "value": 0.3933, "ci_lo": 0.3133, "ci_hi": 0.4733, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "bm25", "value": 0.4, "ci_lo": 0.32, "ci_hi": 0.48, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "res_e5", "value": -0.02, "ci_lo": -0.12, "ci_hi": 0.08, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "res_nomic", "value": -0.0067, "ci_lo": -0.1067, "ci_hi": 0.0933, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Haiku 5.5", "scorer": "e5", "value": 0.3733, "ci_lo": 0.2933, "ci_hi": 0.4467, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Haiku 5.5", "scorer": "nomic", "value": 0.4133, "ci_lo": 0.3333, "ci_hi": 0.4933, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Haiku 5.5", "scorer": "bm25", "value": 0.4, "ci_lo": 0.32, "ci_hi": 0.48, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Haiku 5.5", "scorer": "res_e5", "value": -0.0267, "ci_lo": -0.1333, "ci_hi": 0.0733, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer", "subject": "Haiku 5.5", "scorer": "res_nomic", "value": 0.0133, "ci_lo": -0.0867, "ci_hi": 0.1067, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "pooled", "scorer": "e5", "value": 0.2933, "ci_lo": 0.265, "ci_hi": 0.3217, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "pooled", "scorer": "nomic", "value": 0.2833, "ci_lo": 0.2567, "ci_hi": 0.3083, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "pooled", "scorer": "bm25", "value": 0.2883, "ci_lo": 0.2667, "ci_hi": 0.3117, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "pooled", "scorer": "res_e5", "value": 0.005, "ci_lo": -0.025, "ci_hi": 0.035, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "pooled", "scorer": "res_nomic", "value": -0.005, "ci_lo": -0.0367, "ci_hi": 0.025, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "e5", "value": 0.3, "ci_lo": 0.2267, "ci_hi": 0.3733, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "nomic", "value": 0.2267, "ci_lo": 0.16, "ci_hi": 0.2933, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "bm25", "value": 0.3067, "ci_lo": 0.2333, "ci_hi": 0.38, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "res_e5", "value": -0.0067, "ci_lo": -0.1067, "ci_hi": 0.0933, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "res_nomic", "value": -0.08, "ci_lo": -0.18, "ci_hi": 0.02, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "e5", "value": 0.32, "ci_lo": 0.2467, "ci_hi": 0.3933, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "nomic", "value": 0.3667, "ci_lo": 0.2933, "ci_hi": 0.4467, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "bm25", "value": 0.34, "ci_lo": 0.2667, "ci_hi": 0.4133, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "res_e5", "value": -0.02, "ci_lo": -0.1133, "ci_hi": 0.08, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "res_nomic", "value": 0.0267, "ci_lo": -0.0733, "ci_hi": 0.1267, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "e5", "value": 0.3067, "ci_lo": 0.2333, "ci_hi": 0.38, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "nomic", "value": 0.36, "ci_lo": 0.2867, "ci_hi": 0.44, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "bm25", "value": 0.3467, "ci_lo": 0.2733, "ci_hi": 0.4267, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "res_e5", "value": -0.04, "ci_lo": -0.14, "ci_hi": 0.0533, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "res_nomic", "value": 0.0133, "ci_lo": -0.0867, "ci_hi": 0.1067, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "e5", "value": 0.2467, "ci_lo": 0.18, "ci_hi": 0.3133, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "nomic", "value": 0.18, "ci_lo": 0.12, "ci_hi": 0.24, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "bm25", "value": 0.16, "ci_lo": 0.1, "ci_hi": 0.22, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "res_e5", "value": 0.0867, "ci_lo": 0.0, "ci_hi": 0.1733, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "res_nomic", "value": 0.02, "ci_lo": -0.0533, "ci_hi": 0.1, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "pooled", "scorer": "e5", "value": 0.5778, "ci_lo": 0.54, "ci_hi": 0.6156, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "pooled", "scorer": "nomic", "value": 0.5756, "ci_lo": 0.5333, "ci_hi": 0.6178, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "pooled", "scorer": "bm25", "value": 0.5622, "ci_lo": 0.5222, "ci_hi": 0.6044, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "pooled", "scorer": "res_e5", "value": 0.0156, "ci_lo": -0.0267, "ci_hi": 0.06, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "pooled", "scorer": "res_nomic", "value": 0.0133, "ci_lo": -0.0333, "ci_hi": 0.06, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Opus 4.8", "scorer": "e5", "value": 0.56, "ci_lo": 0.48, "ci_hi": 0.64, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Opus 4.8", "scorer": "nomic", "value": 0.4933, "ci_lo": 0.4133, "ci_hi": 0.5733, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Opus 4.8", "scorer": "bm25", "value": 0.5533, "ci_lo": 0.4733, "ci_hi": 0.6333, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Opus 4.8", "scorer": "res_e5", "value": 0.0067, "ci_lo": -0.0933, "ci_hi": 0.1, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Opus 4.8", "scorer": "res_nomic", "value": -0.06, "ci_lo": -0.1467, "ci_hi": 0.0267, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Sonnet 5", "scorer": "e5", "value": 0.5267, "ci_lo": 0.4467, "ci_hi": 0.6067, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Sonnet 5", "scorer": "nomic", "value": 0.6, "ci_lo": 0.52, "ci_hi": 0.68, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Sonnet 5", "scorer": "bm25", "value": 0.5333, "ci_lo": 0.4533, "ci_hi": 0.6133, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Sonnet 5", "scorer": "res_e5", "value": -0.0067, "ci_lo": -0.0933, "ci_hi": 0.08, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Sonnet 5", "scorer": "res_nomic", "value": 0.0667, "ci_lo": -0.02, "ci_hi": 0.1533, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Haiku 4.5", "scorer": "e5", "value": 0.6467, "ci_lo": 0.5667, "ci_hi": 0.72, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Haiku 4.5", "scorer": "nomic", "value": 0.6333, "ci_lo": 0.5533, "ci_hi": 0.7067, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Haiku 4.5", "scorer": "bm25", "value": 0.6, "ci_lo": 0.52, "ci_hi": 0.68, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Haiku 4.5", "scorer": "res_e5", "value": 0.0467, "ci_lo": -0.0467, "ci_hi": 0.14, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "previous", "subject": "Haiku 4.5", "scorer": "res_nomic", "value": 0.0333, "ci_lo": -0.06, "ci_hi": 0.1267, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "pooled", "scorer": "e5", "value": 0.5133, "ci_lo": 0.4711, "ci_hi": 0.5556, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "pooled", "scorer": "nomic", "value": 0.5289, "ci_lo": 0.4889, "ci_hi": 0.5689, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "pooled", "scorer": "bm25", "value": 0.5178, "ci_lo": 0.4778, "ci_hi": 0.5578, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "pooled", "scorer": "res_e5", "value": -0.0044, "ci_lo": -0.0533, "ci_hi": 0.0444, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "pooled", "scorer": "res_nomic", "value": 0.0111, "ci_lo": -0.0378, "ci_hi": 0.06, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Opus 5.5", "scorer": "e5", "value": 0.4467, "ci_lo": 0.3667, "ci_hi": 0.5267, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Opus 5.5", "scorer": "nomic", "value": 0.4867, "ci_lo": 0.4067, "ci_hi": 0.5667, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Opus 5.5", "scorer": "bm25", "value": 0.4533, "ci_lo": 0.3733, "ci_hi": 0.5333, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Opus 5.5", "scorer": "res_e5", "value": -0.0067, "ci_lo": -0.1, "ci_hi": 0.0867, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Opus 5.5", "scorer": "res_nomic", "value": 0.0333, "ci_lo": -0.06, "ci_hi": 0.1267, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "e5", "value": 0.4933, "ci_lo": 0.4133, "ci_hi": 0.5733, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "nomic", "value": 0.5333, "ci_lo": 0.4533, "ci_hi": 0.6133, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "bm25", "value": 0.48, "ci_lo": 0.4, "ci_hi": 0.56, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "res_e5", "value": 0.0133, "ci_lo": -0.08, "ci_hi": 0.1067, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "res_nomic", "value": 0.0533, "ci_lo": -0.04, "ci_hi": 0.14, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Haiku 5.5", "scorer": "e5", "value": 0.6, "ci_lo": 0.52, "ci_hi": 0.68, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Haiku 5.5", "scorer": "nomic", "value": 0.5667, "ci_lo": 0.4867, "ci_hi": 0.6467, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Haiku 5.5", "scorer": "bm25", "value": 0.62, "ci_lo": 0.54, "ci_hi": 0.6933, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Haiku 5.5", "scorer": "res_e5", "value": -0.02, "ci_lo": -0.1067, "ci_hi": 0.0667, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer", "subject": "Haiku 5.5", "scorer": "res_nomic", "value": -0.0533, "ci_lo": -0.14, "ci_hi": 0.0333, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "pooled", "scorer": "e5", "value": 0.4367, "ci_lo": 0.3983, "ci_hi": 0.475, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "pooled", "scorer": "nomic", "value": 0.4383, "ci_lo": 0.405, "ci_hi": 0.4717, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "pooled", "scorer": "bm25", "value": 0.4333, "ci_lo": 0.3967, "ci_hi": 0.47, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "pooled", "scorer": "res_e5", "value": 0.0033, "ci_lo": -0.0433, "ci_hi": 0.05, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "pooled", "scorer": "res_nomic", "value": 0.005, "ci_lo": -0.04, "ci_hi": 0.05, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "e5", "value": 0.3667, "ci_lo": 0.2933, "ci_hi": 0.4467, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "nomic", "value": 0.38, "ci_lo": 0.3067, "ci_hi": 0.46, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "bm25", "value": 0.3267, "ci_lo": 0.2533, "ci_hi": 0.4, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "res_e5", "value": 0.04, "ci_lo": -0.0533, "ci_hi": 0.1333, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "res_nomic", "value": 0.0533, "ci_lo": -0.04, "ci_hi": 0.1467, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "e5", "value": 0.4267, "ci_lo": 0.3467, "ci_hi": 0.5067, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "nomic", "value": 0.4267, "ci_lo": 0.3467, "ci_hi": 0.5067, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "bm25", "value": 0.42, "ci_lo": 0.34, "ci_hi": 0.5, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "res_e5", "value": 0.0067, "ci_lo": -0.0933, "ci_hi": 0.1067, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "res_nomic", "value": 0.0067, "ci_lo": -0.0867, "ci_hi": 0.1, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "e5", "value": 0.5267, "ci_lo": 0.4467, "ci_hi": 0.6067, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "nomic", "value": 0.4667, "ci_lo": 0.3867, "ci_hi": 0.5467, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "bm25", "value": 0.54, "ci_lo": 0.46, "ci_hi": 0.62, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "res_e5", "value": -0.0133, "ci_lo": -0.1067, "ci_hi": 0.0733, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "res_nomic", "value": -0.0733, "ci_lo": -0.1667, "ci_hi": 0.02, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "e5", "value": 0.4267, "ci_lo": 0.3467, "ci_hi": 0.5067, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "nomic", "value": 0.48, "ci_lo": 0.4, "ci_hi": 0.56, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "bm25", "value": 0.4467, "ci_lo": 0.3667, "ci_hi": 0.5267, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "res_e5", "value": -0.02, "ci_lo": -0.12, "ci_hi": 0.0867, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "res_nomic", "value": 0.0333, "ci_lo": -0.0733, "ci_hi": 0.1333, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "pooled", "scorer": "e5", "value": 0.4756, "ci_lo": 0.4356, "ci_hi": 0.5133, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "pooled", "scorer": "nomic", "value": 0.4911, "ci_lo": 0.4533, "ci_hi": 0.5289, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "pooled", "scorer": "bm25", "value": 0.4867, "ci_lo": 0.4489, "ci_hi": 0.5244, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "pooled", "scorer": "res_e5", "value": -0.0111, "ci_lo": -0.06, "ci_hi": 0.0356, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "pooled", "scorer": "res_nomic", "value": 0.0044, "ci_lo": -0.04, "ci_hi": 0.0489, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Opus 4.8", "scorer": "e5", "value": 0.3533, "ci_lo": 0.28, "ci_hi": 0.4267, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Opus 4.8", "scorer": "nomic", "value": 0.3267, "ci_lo": 0.2533, "ci_hi": 0.4, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Opus 4.8", "scorer": "bm25", "value": 0.3, "ci_lo": 0.2267, "ci_hi": 0.3733, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Opus 4.8", "scorer": "res_e5", "value": 0.0533, "ci_lo": -0.0467, "ci_hi": 0.1467, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Opus 4.8", "scorer": "res_nomic", "value": 0.0267, "ci_lo": -0.0733, "ci_hi": 0.12, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Sonnet 5", "scorer": "e5", "value": 0.5333, "ci_lo": 0.4533, "ci_hi": 0.6133, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Sonnet 5", "scorer": "nomic", "value": 0.62, "ci_lo": 0.54, "ci_hi": 0.7, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Sonnet 5", "scorer": "bm25", "value": 0.6667, "ci_lo": 0.5933, "ci_hi": 0.74, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Sonnet 5", "scorer": "res_e5", "value": -0.1333, "ci_lo": -0.2133, "ci_hi": -0.0533, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Sonnet 5", "scorer": "res_nomic", "value": -0.0467, "ci_lo": -0.1333, "ci_hi": 0.04, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Haiku 4.5", "scorer": "e5", "value": 0.54, "ci_lo": 0.46, "ci_hi": 0.62, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Haiku 4.5", "scorer": "nomic", "value": 0.5267, "ci_lo": 0.4467, "ci_hi": 0.6067, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Haiku 4.5", "scorer": "bm25", "value": 0.4933, "ci_lo": 0.4133, "ci_hi": 0.5733, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Haiku 4.5", "scorer": "res_e5", "value": 0.0467, "ci_lo": -0.0533, "ci_hi": 0.14, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "previous", "subject": "Haiku 4.5", "scorer": "res_nomic", "value": 0.0333, "ci_lo": -0.06, "ci_hi": 0.1267, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "pooled", "scorer": "e5", "value": 0.4667, "ci_lo": 0.4267, "ci_hi": 0.5067, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "pooled", "scorer": "nomic", "value": 0.4133, "ci_lo": 0.3733, "ci_hi": 0.4533, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "pooled", "scorer": "bm25", "value": 0.4422, "ci_lo": 0.4044, "ci_hi": 0.48, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "pooled", "scorer": "res_e5", "value": 0.0244, "ci_lo": -0.0222, "ci_hi": 0.0733, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "pooled", "scorer": "res_nomic", "value": -0.0289, "ci_lo": -0.0733, "ci_hi": 0.0156, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Opus 5.5", "scorer": "e5", "value": 0.4133, "ci_lo": 0.34, "ci_hi": 0.4933, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Opus 5.5", "scorer": "nomic", "value": 0.36, "ci_lo": 0.2867, "ci_hi": 0.44, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Opus 5.5", "scorer": "bm25", "value": 0.3867, "ci_lo": 0.3132, "ci_hi": 0.4667, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Opus 5.5", "scorer": "res_e5", "value": 0.0267, "ci_lo": -0.06, "ci_hi": 0.1133, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Opus 5.5", "scorer": "res_nomic", "value": -0.0267, "ci_lo": -0.12, "ci_hi": 0.0667, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "e5", "value": 0.4333, "ci_lo": 0.3533, "ci_hi": 0.5133, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "nomic", "value": 0.4, "ci_lo": 0.32, "ci_hi": 0.48, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "bm25", "value": 0.3067, "ci_lo": 0.2333, "ci_hi": 0.38, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "res_e5", "value": 0.1267, "ci_lo": 0.0333, "ci_hi": 0.22, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Sonnet 5.5", "scorer": "res_nomic", "value": 0.0933, "ci_lo": 0.0, "ci_hi": 0.1867, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Haiku 5.5", "scorer": "e5", "value": 0.5533, "ci_lo": 0.48, "ci_hi": 0.6333, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Haiku 5.5", "scorer": "nomic", "value": 0.48, "ci_lo": 0.4, "ci_hi": 0.56, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Haiku 5.5", "scorer": "bm25", "value": 0.6333, "ci_lo": 0.5533, "ci_hi": 0.7133, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Haiku 5.5", "scorer": "res_e5", "value": -0.08, "ci_lo": -0.1733, "ci_hi": 0.0133, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer", "subject": "Haiku 5.5", "scorer": "res_nomic", "value": -0.1533, "ci_lo": -0.2467, "ci_hi": -0.06, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "pooled", "scorer": "e5", "value": 0.375, "ci_lo": 0.3433, "ci_hi": 0.4083, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "pooled", "scorer": "nomic", "value": 0.3233, "ci_lo": 0.29, "ci_hi": 0.36, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "pooled", "scorer": "bm25", "value": 0.3567, "ci_lo": 0.3233, "ci_hi": 0.39, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "pooled", "scorer": "res_e5", "value": 0.0183, "ci_lo": -0.02, "ci_hi": 0.0567, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "pooled", "scorer": "res_nomic", "value": -0.0333, "ci_lo": -0.0717, "ci_hi": 0.0033, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "e5", "value": 0.3067, "ci_lo": 0.2333, "ci_hi": 0.38, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "nomic", "value": 0.3, "ci_lo": 0.2267, "ci_hi": 0.3733, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "bm25", "value": 0.2667, "ci_lo": 0.2, "ci_hi": 0.34, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "res_e5", "value": 0.04, "ci_lo": -0.04, "ci_hi": 0.12, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Opus 5.5", "scorer": "res_nomic", "value": 0.0333, "ci_lo": -0.06, "ci_hi": 0.1267, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "e5", "value": 0.36, "ci_lo": 0.28, "ci_hi": 0.44, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "nomic", "value": 0.28, "ci_lo": 0.2067, "ci_hi": 0.3533, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "bm25", "value": 0.1733, "ci_lo": 0.1133, "ci_hi": 0.2333, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "res_e5", "value": 0.1867, "ci_lo": 0.0933, "ci_hi": 0.28, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Sonnet 5.5", "scorer": "res_nomic", "value": 0.1067, "ci_lo": 0.02, "ci_hi": 0.1867, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "e5", "value": 0.4333, "ci_lo": 0.36, "ci_hi": 0.5133, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "nomic", "value": 0.3667, "ci_lo": 0.2933, "ci_hi": 0.4467, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "bm25", "value": 0.5467, "ci_lo": 0.4667, "ci_hi": 0.6267, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "res_e5", "value": -0.1133, "ci_lo": -0.2067, "ci_hi": -0.02, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Haiku 5.5", "scorer": "res_nomic", "value": -0.18, "ci_lo": -0.2733, "ci_hi": -0.0867, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "e5", "value": 0.4, "ci_lo": 0.32, "ci_hi": 0.48, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "nomic", "value": 0.3467, "ci_lo": 0.2733, "ci_hi": 0.42, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "bm25", "value": 0.44, "ci_lo": 0.36, "ci_hi": 0.52, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "res_e5", "value": -0.04, "ci_lo": -0.14, "ci_hi": 0.0667, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer + fable", "subject": "Fable 5.2", "scorer": "res_nomic", "value": -0.0933, "ci_lo": -0.1933, "ci_hi": 0.0067, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer - previous", "subject": "pooled", "scorer": "e5", "value": -0.0511, "ci_lo": -0.1, "ci_hi": 0.0, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer - previous", "subject": "pooled", "scorer": "nomic", "value": -0.0844, "ci_lo": -0.1356, "ci_hi": -0.0356, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer - previous", "subject": "pooled", "scorer": "bm25", "value": -0.0533, "ci_lo": -0.1022, "ci_hi": -0.0044, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer - previous", "subject": "pooled", "scorer": "res_e5", "value": 0.0022, "ci_lo": -0.0578, "ci_hi": 0.06, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer - previous", "subject": "pooled", "scorer": "res_nomic", "value": -0.0311, "ci_lo": -0.0911, "ci_hi": 0.0289, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer - previous", "subject": "pooled", "scorer": "e5", "value": -0.0644, "ci_lo": -0.12, "ci_hi": -0.0089, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer - previous", "subject": "pooled", "scorer": "nomic", "value": -0.0467, "ci_lo": -0.1022, "ci_hi": 0.0089, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer - previous", "subject": "pooled", "scorer": "bm25", "value": -0.0444, "ci_lo": -0.1022, "ci_hi": 0.0133, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer - previous", "subject": "pooled", "scorer": "res_e5", "value": -0.02, "ci_lo": -0.0867, "ci_hi": 0.0444, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer - previous", "subject": "pooled", "scorer": "res_nomic", "value": -0.0022, "ci_lo": -0.0622, "ci_hi": 0.06, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer - previous", "subject": "pooled", "scorer": "e5", "value": -0.0089, "ci_lo": -0.0644, "ci_hi": 0.0511, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer - previous", "subject": "pooled", "scorer": "nomic", "value": -0.0778, "ci_lo": -0.1356, "ci_hi": -0.0222, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer - previous", "subject": "pooled", "scorer": "bm25", "value": -0.0444, "ci_lo": -0.0956, "ci_hi": 0.0089, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer - previous", "subject": "pooled", "scorer": "res_e5", "value": 0.0356, "ci_lo": -0.0289, "ci_hi": 0.1022, "n_facts": 150}
+{"dataset": "answersumm", "arm": "ctrl", "roster": "newer - previous", "subject": "pooled", "scorer": "res_nomic", "value": -0.0333, "ci_lo": -0.0978, "ci_hi": 0.0289, "n_facts": 150}
+{"dataset": "msmarco", "arm": "default", "roster": "newer - previous", "subject": "style distance", "scorer": "z_distance", "value": -2.7138, "ci_lo": -3.1979, "ci_hi": -2.2363, "n_facts": 150}
+{"dataset": "answersumm", "arm": "free", "roster": "newer - previous", "subject": "style distance", "scorer": "z_distance", "value": -0.8826, "ci_lo": -1.3297, "ci_hi": -0.4278, "n_facts": 150}
