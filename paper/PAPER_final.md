@@ -274,11 +274,12 @@ We did not test whether changing the author model harms an existing memory. The 
 
 ## 7. Reproducibility
 
-All notes, queries and judgments are committed. Generation is not deterministic, so the corpus is the reference and the analysis reproduces from it.
+All notes, recall queries and judgments are committed. The 150 MS MARCO passages are referenced by identifier and rebuilt by a script that checks each one against a hash. Generation is not deterministic, so the corpus is the reference and the analysis reproduces from it.
 
 | Step | Command | Output |
 |---|---|---|
 | Install | `pip install -r requirements.txt` | |
+| Fetch the MS MARCO passages | `python scripts/fetch_msmarco.py` | `corpus/public/passages.jsonl` |
 | Main ledger | `python scripts/analyze.py msmarco`, then `python scripts/analyze.py answersumm` | `results/metrics.jsonl`, `results/answersumm/metrics.jsonl` |
 | Relation between tasks | `python scripts/cross_dataset.py` | `results/cross_dataset.md` |
 | Second embedder, clustered intervals, contrasts | `python scripts/robustness.py` (needs Ollama with `nomic-embed-text`) | `results/robustness.md`, `results/robustness.jsonl` |

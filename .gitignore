@@ -38,3 +38,6 @@ tmp/
 # output. See docs/decisions/0001 for why the corpus is a versioned artifact.
 
 .audit_tmp
+
+# MS MARCO source passages: rebuilt by scripts/fetch_msmarco.py from passages.ids.jsonl
+corpus/public/passages.jsonl

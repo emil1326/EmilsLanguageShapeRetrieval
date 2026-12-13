@@ -58,10 +58,14 @@ The migration question (do old notes get harder to find when you swap the model 
 
 ## Run it
 
-Everything's committed: notes, queries, judgments. So you can redo the analysis without generating anything.
+The notes, queries and judgments are all committed, so you can redo the analysis without generating anything. The only thing missing is the 150 MS MARCO passages: the repo just has their IDs, and `fetch_msmarco.py` downloads them (about 21 MB) and checks each one.
 
 ```powershell
 pip install -r requirements.txt
+```
+
+```powershell
+python scripts/fetch_msmarco.py
 ```
 
 ```powershell

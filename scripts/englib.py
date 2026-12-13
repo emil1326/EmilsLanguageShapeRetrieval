@@ -72,4 +72,7 @@ def e5():
 def enc_q(t):               return e5().encode(["query: "+t], normalize_embeddings=True)[0]
 def enc_p(ts, batch=64):    return e5().encode(["passage: "+t for t in ts], normalize_embeddings=True, batch_size=batch)
 
-def facts(ds=None):         return [r["fact_id"] for r in load(ds, "passages.jsonl")]
+def facts(ds=None):
+    rows = load(ds, "passages.jsonl")
+    if not rows: raise SystemExit(f"{os.path.join(corpus_root(ds), 'passages.jsonl')} is missing. For MS MARCO, run: python scripts/fetch_msmarco.py")
+    return [r["fact_id"] for r in rows]

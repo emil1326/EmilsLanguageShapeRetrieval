@@ -11,7 +11,7 @@ The data behind the paper, tracked in git on purpose. Generation isn't determini
 
 Main files:
 
-- `passages.jsonl`, `sources.jsonl`: the source text, the real question and the human note.
+- `passages.jsonl`, `sources.jsonl`: the source text, the real question and the human note. For #0, `passages.jsonl` isn't in the repo: `passages.ids.jsonl` says where each passage is in MS MARCO, and `python scripts/fetch_msmarco.py` rebuilds the file and checks every hash.
 - `notes.jsonl`, `local_notes.jsonl`: one note per author, fact and `condition`. On #0 the Claude notes are in `notes.jsonl`. On #1 every author is in `local_notes.jsonl`.
 - `claude_recall.jsonl`, `local_recall.jsonl`: each author's recall query, written from its own note.
 - `queries.jsonl`, `local_queries.jsonl` (#0 only): queries written from the source instead.
@@ -28,5 +28,5 @@ The files at the root of this folder and in `pilot/` come from the first design,
 
 The source texts are not covered by this repository's license.
 
-- **MS MARCO**: Microsoft provides it for non-commercial research purposes only, without extending any license, and notes that it may not own the rights in the documents. Read the [terms](https://microsoft.github.io/msmarco/) before reusing `public/`.
+- **MS MARCO**: Microsoft provides it for non-commercial research purposes only, without extending any license, and notes that it may not own the rights in the documents. The 150 source passages are downloaded, not shipped. `distractors.jsonl` and `hard_negatives.jsonl` still contain MS MARCO passages. Read the [terms](https://microsoft.github.io/msmarco/) before reusing `public/`.
 - **AnswerSumm**: CC BY-SA 4.0 according to its [dataset card](https://huggingface.co/datasets/alexfabbri/answersumm), built from a StackExchange data dump. The sources, questions and reference summaries in `answersumm/` stay under those terms. Credit: Fabbri et al., 2021, [arXiv:2111.06474](https://arxiv.org/abs/2111.06474).
