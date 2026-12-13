@@ -39,5 +39,7 @@ tmp/
 
 .audit_tmp
 
-# MS MARCO source passages: rebuilt by scripts/fetch_msmarco.py from passages.ids.jsonl
+# MS MARCO texts: rebuilt by scripts/fetch_msmarco.py from the matching *.ids.jsonl
 corpus/public/passages.jsonl
+corpus/public/distractors.jsonl
+corpus/public/hard_negatives.jsonl

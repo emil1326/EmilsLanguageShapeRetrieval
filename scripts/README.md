@@ -4,7 +4,7 @@
 
 | Script | Does |
 |---|---|
-| `fetch_msmarco.py` | Downloads the 150 MS MARCO passages from their IDs. Run it once, before anything on #0. |
+| `fetch_msmarco.py` | Downloads the 150 MS MARCO passages from their IDs. Run it once, before anything on #0. Add `--pools` for the older retrieval scripts. |
 | `englib.py` | Paths, BM25, bootstrap, e5. The repo and cache paths are at the top: change them for your machine. |
 | `analyze.py` | The whole metric set for one dataset, with every roster pinned. Writes the ledger. |
 | `robustness.py` | Second embedder (nomic through Ollama), fact-clustered intervals, direct contrasts, BM25 ties. |
