@@ -30,7 +30,7 @@ So there's a small "voice" signal left over, it depends on the model (Qwen and L
 
 The second embedder was worth it, honestly. With e5 alone I'd have told you the signal vanishes in summaries. nomic doesn't agree.
 
-I also wondered if Claude Code itself was making the Claude models sound alike, so I redid their notes straight through the API ([`harness_control.md`](results/harness_control.md)), then again with Opus 5.5, Sonnet 5.5 and Haiku 5.5 ([`newer_models.md`](results/newer_models.md)). Same story both times: pooled together, there's nothing measurable left once you take out the shared words.
+The notes by Claude models were written through Claude Code, so I also generated them straight through the API as a control ([`harness_control.md`](results/harness_control.md)), then again with Opus 5.5, Sonnet 5.5 and Haiku 5.5 ([`newer_models.md`](results/newer_models.md)). In both cases, with the three Claude models pooled, the residual isn't measurably different from zero.
 
 ## Where this came from
 
