@@ -265,13 +265,13 @@ The control is close, not perfect. The prompts are identical for #0 and for Opus
 
 ### 4.11 Newer Claude models
 
-The study used Opus 4.8, Sonnet 5 and Haiku 4.5. We repeated the within-Claude comparison with their successors, Opus 5.5, Sonnet 5.5 and Haiku 5.5, through the API as in Section 4.10. Each model received the prompt and effort setting of the model it replaces. Haiku 4.5 has no effort setting, so Haiku 5.5 ran at the `high` setting used for Sonnet. Both rosters have K = 3 and use the same facts.
+The study used Opus 4.8, Sonnet 5 and Haiku 4.5. We repeated the within-Claude comparison with their successors, Opus 5.5, Sonnet 5.5 and Haiku 5.5, through the API as in Section 4.10. Each model received the prompt and effort setting of the model it replaces. Haiku 4.5 has no effort setting, so Haiku 5.5 ran at the `high` setting used for Sonnet. Both rosters have K = 3 and use the same facts. The previous models' notes are the API notes of Section 4.10. On #1 they are compared here on all 150 facts, against 149 in Section 4.10, so their values differ slightly between the two tables.
 
 | | previous models | newer models | difference |
 |---|---:|---:|---:|
 | #0, self-pick e5 | 0.436 | 0.384 | −0.051 [−0.100, +0.000] |
-| #0, residual e5 | −0.009 [−0.053, +0.036] | −0.009 [−0.047, +0.029] | +0.000 [−0.060, +0.058] |
-| #0, residual nomic | +0.020 [−0.024, +0.062] | −0.013 [−0.056, +0.027] | −0.033 [−0.093, +0.027] |
+| #0, residual e5 | −0.009 [−0.053, +0.036] | −0.007 [−0.044, +0.031] | +0.002 [−0.058, +0.060] |
+| #0, residual nomic | +0.020 [−0.024, +0.062] | −0.011 [−0.053, +0.027] | −0.031 [−0.091, +0.029] |
 | #1 free, self-pick e5 | 0.578 | 0.513 | −0.064 [−0.120, −0.009] |
 | #1 free, residual e5 | +0.016 [−0.027, +0.060] | −0.004 [−0.053, +0.044] | −0.020 [−0.087, +0.044] |
 | #1 free, residual nomic | +0.013 [−0.033, +0.060] | +0.011 [−0.038, +0.060] | −0.002 [−0.062, +0.060] |
@@ -329,7 +329,7 @@ All notes, recall queries and judgments are committed. The 150 MS MARCO passages
 | Harness control | `python scripts/harness_control.py` | `results/harness_control.md`, `results/harness_control.jsonl` |
 | Newer Claude models | `python scripts/newer_models.py` | `results/newer_models.md`, `results/newer_models.jsonl` |
 
-For this version, all 238 existing rows of the two ledgers were recomputed from the committed corpus and matched. The design went through three adversarial audits, recorded in [`docs/decisions/`](../docs/decisions/). The repository root and the e5 cache path are constants at the top of `scripts/englib.py`.
+For this version, all 238 existing rows of the two ledgers were recomputed from the committed corpus and matched. The design went through three adversarial audits, recorded in [`docs/decisions/`](../docs/decisions/). Commit hashes cited in the drafts and ledgers changed in December 2026; [`paper/README.md`](README.md) gives the new ones. The repository root and the e5 cache path are constants at the top of `scripts/englib.py`.
 
 **Data terms.** MS MARCO is provided for non-commercial research. AnswerSumm is distributed under CC BY-SA 4.0 and derives from StackExchange. See [`corpus/README.md`](../corpus/README.md).
 

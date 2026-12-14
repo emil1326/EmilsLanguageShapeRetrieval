@@ -30,6 +30,8 @@ So there's a small "voice" signal left over, it depends on the model (Qwen and L
 
 The second embedder was worth it, honestly. With e5 alone I'd have told you the signal vanishes in summaries. nomic doesn't agree.
 
+I also wondered if Claude Code itself was making the Claude models sound alike, so I redid their notes straight through the API ([`harness_control.md`](results/harness_control.md)), then again with Opus 5.5, Sonnet 5.5 and Haiku 5.5 ([`newer_models.md`](results/newer_models.md)). Same story both times: pooled together, there's nothing measurable left once you take out the shared words.
+
 ## Where this came from
 
 This started from one observation, not a theory. When Claude (Opus) writes notes into a memory system and then Opus later queries that memory to pull them back, retrieval works noticeably better than when a *different* model asks for the same thing. Same stored notes, same retriever, only the asker changes — and the asker that also wrote the notes wins. The numbers that kicked it off were tiny, all one model family, so suggestive at best: a note queried by its own author hit the top far more often than the same note queried by another model, and a human asking for it did worst of all.
@@ -87,10 +89,11 @@ The last one needs [Ollama](https://ollama.com) running with `nomic-embed-text` 
 | Path | What's in it |
 |------|--------------|
 | [`paper/PAPER_final.md`](paper/PAPER_final.md) | The paper. Start here. |
-| `paper/PAPER.md`, `PAPER_clean.md`, `PAPER_bare.md` | The three earlier drafts, kept as they were. Some of their claims are corrected in the final one (Appendix B). |
+| `paper/PAPER.md`, `PAPER_clean.md`, `PAPER_bare.md` | The three earlier drafts, kept as they were. Some of their claims are corrected in the final one (Appendix B). [`paper/README.md`](paper/README.md) says what changed around them, commit hashes included. |
 | `results/` | The metric ledgers, the cross-dataset relation, the robustness pass. The HTML reports match the old drafts. |
 | `corpus/` | Sources, notes and queries. `public/` is MS MARCO, `answersumm/` is AnswerSumm. |
 | `scripts/` | Generation and analysis. |
+| [`docs/`](docs/README.md) | The original brief, concept and roadmap, all from before the data. |
 | [`docs/decisions/`](docs/decisions/) | The decision log and the three audits, including everything that turned out to be wrong. |
 | [`design/`](design/) | The original preregistration draft. The study moved away from it, the paper says how. |
 

@@ -14,4 +14,6 @@
 
 The other files (`report*.html`, `matrices.md`, `retrieval_*`, `analysis_*`, `pilot/`) belong to earlier stages and are kept for the record. Where they disagree with [`../paper/PAPER_final.md`](../paper/PAPER_final.md), the final paper is right.
 
+The `git` field of the ledgers and the hash in `reconciliation.md` are from before the December 2026 history rewrite. [`../paper/README.md`](../paper/README.md) maps them to today's commits.
+
 In the ledgers, the interval of a `pooled` row resamples author-by-fact trials. The final paper uses the intervals from `robustness.jsonl`, which resample whole facts.

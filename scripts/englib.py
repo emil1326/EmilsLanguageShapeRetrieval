@@ -3,6 +3,8 @@
 Primitives (BM25, boot, rank_of, e5 prefixes/constants) are copied BYTE-IDENTICAL from the
 original standalone scripts so that retrofitting dataset #0 through this library reproduces
 the frozen numbers exactly (see 0004 Part 7). Do not "improve" the math here.
+One exception, 2026-12-14: BM25.scores sums in a fixed order and rounds to 12 decimals, so that a tie always goes
+to the first author listed. Every committed row of the ledgers and control files recomputes to the same value.
 
 Dataset naming: #0 baseline lives in corpus/public (unchanged); every new dataset lives in
 corpus/<name>/. Results: #0 stays flat in results/ (back-compat with the paper); new datasets
@@ -45,13 +47,13 @@ class BM25:
         s.idf={w: math.log(1+(s.N-n+0.5)/(n+0.5)) for w,n in df.items()}
     def scores(s, q):
         out=np.zeros(s.N)
-        for w in set(q):
+        for w in sorted(set(q)):      # fixed order + rounding: without them, exact ties flip with Python's hash seed
             idf=s.idf.get(w)
             if idf is None: continue
             for i in range(s.N):
                 f=s.tf[i].get(w,0)
                 if f: out[i]+=idf*(f*(s.k1+1))/(f+s.k1*(1-s.b+s.b*s.len[i]/s.avgdl))
-        return out
+        return np.round(out, 12)
 
 def rank_of(sc, pos):       return int(np.where(np.argsort(-sc, kind="stable")==pos)[0][0])+1
 
